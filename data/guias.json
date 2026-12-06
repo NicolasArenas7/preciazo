@@ -1,28 +1,518 @@
 [
-  {
-    "slug": "como-saber-si-una-oferta-es-real",
-    "titulo": "Cómo saber si una oferta es real",
-    "resumen": "Cinco comprobaciones rápidas antes de pagar, para no caer en descuentos inflados.",
-    "emoji": "🔎",
-    "secciones": [
-      { "h": "Compara el precio entre tiendas", "p": "Un descuento del 50 % no significa nada si otra tienda vende el mismo producto más barato sin promoción. Mira siempre el precio final en al menos tres tiendas antes de decidir: lo que importa es cuánto pagas, no el porcentaje tachado." },
-      { "h": "Desconfía del precio normal", "p": "El precio de referencia lo define cada tienda y a veces se sube pocos días antes de un evento para que el descuento parezca mayor. Si puedes, revisa cuánto costaba el producto semanas atrás." },
-      { "h": "Fíjate en el modelo exacto", "p": "Dos televisores casi iguales pueden diferir en una letra del código y en varias prestaciones. Compara el código de modelo completo, no solo la marca y el tamaño." },
-      { "h": "Suma el despacho y el medio de pago", "p": "Muchas ofertas exigen la tarjeta de la tienda o cobran un despacho alto a regiones. Calcula el total con el medio de pago que realmente vas a usar." },
-      { "h": "Revisa garantía y devolución", "p": "En Chile tienes garantía legal de seis meses para productos nuevos. Confirma quién vende el producto, sobre todo en marketplaces, y cuál es la política de cambios." }
-    ]
-  },
-  {
-    "slug": "como-elegir-un-refrigerador-eficiente",
-    "titulo": "Cómo elegir un refrigerador eficiente",
-    "resumen": "Capacidad, tipo de frío y consumo: lo que de verdad pesa en la cuenta de la luz.",
-    "emoji": "🧊",
-    "secciones": [
-      { "h": "Calcula la capacidad que necesitas", "p": "Como referencia, una o dos personas suelen arreglárselas con 200 a 280 litros; una familia de cuatro, con 350 a 450 litros. Un refrigerador demasiado grande gasta energía enfriando espacio vacío." },
-      { "h": "Frío directo o No Frost", "p": "El frío directo es más barato y consume menos, pero forma hielo y hay que descongelarlo. El No Frost distribuye el frío con ventilador, no forma escarcha y mantiene la temperatura más pareja." },
-      { "h": "Lee la etiqueta de eficiencia", "p": "La etiqueta indica el consumo mensual en kWh. Multiplícalo por el valor del kWh de tu boleta y sabrás cuánto te costará al mes: en diez años de uso, esa diferencia puede superar la del precio de compra." },
-      { "h": "Motor inverter", "p": "Los compresores inverter regulan su velocidad en vez de encenderse y apagarse, por lo que son más silenciosos y suelen consumir menos. Normalmente compensan el mayor precio inicial." },
-      { "h": "Mide antes de comprar", "p": "Mide el espacio, las puertas por donde debe pasar y deja unos centímetros libres detrás y a los lados para la ventilación." }
-    ]
-  }
+ {
+  "slug": "como-saber-si-una-oferta-es-real",
+  "titulo": "Cómo saber si una oferta es real",
+  "resumen": "Cinco comprobaciones rápidas antes de pagar, para no caer en descuentos inflados.",
+  "emoji": "🔎",
+  "secciones": [
+   {
+    "h": "Compara el precio entre tiendas",
+    "p": "Un descuento del 50 % no significa nada si otra tienda vende el mismo producto más barato sin promoción. Mira siempre el precio final en al menos tres tiendas antes de decidir: lo que importa es cuánto pagas, no el porcentaje tachado."
+   },
+   {
+    "h": "Desconfía del precio normal",
+    "p": "El precio de referencia lo define cada tienda y a veces se sube pocos días antes de un evento para que el descuento parezca mayor. Si puedes, revisa cuánto costaba el producto semanas atrás."
+   },
+   {
+    "h": "Fíjate en el modelo exacto",
+    "p": "Dos televisores casi iguales pueden diferir en una letra del código y en varias prestaciones. Compara el código de modelo completo, no solo la marca y el tamaño."
+   },
+   {
+    "h": "Suma el despacho y el medio de pago",
+    "p": "Muchas ofertas exigen la tarjeta de la tienda o cobran un despacho alto a regiones. Calcula el total con el medio de pago que realmente vas a usar."
+   },
+   {
+    "h": "Revisa garantía y devolución",
+    "p": "En Chile tienes garantía legal de seis meses para productos nuevos. Confirma quién vende el producto, sobre todo en marketplaces, y cuál es la política de cambios."
+   }
+  ]
+ },
+ {
+  "slug": "como-elegir-un-refrigerador-eficiente",
+  "titulo": "Cómo elegir un refrigerador eficiente",
+  "resumen": "Capacidad, tipo de frío y consumo: lo que de verdad pesa en la cuenta de la luz.",
+  "emoji": "🧊",
+  "secciones": [
+   {
+    "h": "Calcula la capacidad que necesitas",
+    "p": "Como referencia, una o dos personas suelen arreglárselas con 200 a 280 litros; una familia de cuatro, con 350 a 450 litros. Un refrigerador demasiado grande gasta energía enfriando espacio vacío."
+   },
+   {
+    "h": "Frío directo o No Frost",
+    "p": "El frío directo es más barato y consume menos, pero forma hielo y hay que descongelarlo. El No Frost distribuye el frío con ventilador, no forma escarcha y mantiene la temperatura más pareja."
+   },
+   {
+    "h": "Lee la etiqueta de eficiencia",
+    "p": "La etiqueta indica el consumo mensual en kWh. Multiplícalo por el valor del kWh de tu boleta y sabrás cuánto te costará al mes: en diez años de uso, esa diferencia puede superar la del precio de compra."
+   },
+   {
+    "h": "Motor inverter",
+    "p": "Los compresores inverter regulan su velocidad en vez de encenderse y apagarse, por lo que son más silenciosos y suelen consumir menos. Normalmente compensan el mayor precio inicial."
+   },
+   {
+    "h": "Mide antes de comprar",
+    "p": "Mide el espacio, las puertas por donde debe pasar y deja unos centímetros libres detrás y a los lados para la ventilación."
+   }
+  ],
+  "categoria": "refrigeracion"
+ },
+ {
+  "slug": "como-elegir-un-smart-tv",
+  "titulo": "Cómo elegir un Smart TV sin pagar de más",
+  "resumen": "Qué significan LED, QLED y OLED, qué prestaciones importan de verdad y cuáles son solo publicidad.",
+  "emoji": "📺",
+  "categoria": "televisores",
+  "secciones": [
+   {
+    "h": "Parte por el tipo de panel",
+    "p": "Los televisores LED son los más baratos y sirven bien para una pieza iluminada. Los QLED y Mini LED son también LED, pero con una capa que mejora el color y el brillo: se notan en un living con mucha luz. Los OLED no tienen luz de fondo, cada punto se enciende solo, y por eso muestran negros reales y mejor contraste, ideal para ver películas de noche. Cuestan más y brillan menos que un buen Mini LED."
+   },
+   {
+    "h": "La resolución ya no es el problema",
+    "p": "Sobre las 43 pulgadas casi todo lo que se vende es 4K, y es suficiente. El 8K cuesta mucho más y casi no hay contenido que lo aproveche. En televisores chicos, de 32 pulgadas, HD o Full HD están bien porque a esa distancia el ojo no distingue más detalle."
+   },
+   {
+    "h": "Mira los hercios reales",
+    "p": "La frecuencia de actualización indica cuántas imágenes por segundo muestra la pantalla. 60 Hz bastan para series y noticias. Si ves mucho deporte o juegas con una consola nueva, busca 120 Hz reales. Ojo con los nombres comerciales que anuncian cifras infladas: la ficha técnica debe decir la frecuencia nativa del panel."
+   },
+   {
+    "h": "El sistema operativo importa más de lo que parece",
+    "p": "Google TV, Tizen de Samsung, webOS de LG y Roku TV tienen las aplicaciones más usadas en Chile. La diferencia está en la rapidez del menú y en cuántos años recibirá actualizaciones. Si el televisor es de una marca poco conocida y su sistema es lento, siempre puedes conectarle un dispositivo externo, pero es un gasto extra que conviene sumar al precio."
+   },
+   {
+    "h": "Cuenta las conexiones",
+    "p": "Revisa cuántas entradas HDMI trae y si alguna es HDMI 2.1, que es la que necesitan las consolas actuales para 4K a 120 Hz. Si vas a conectar una barra de sonido, busca la entrada marcada como eARC. Tres entradas HDMI suelen ser el mínimo cómodo para decodificador, consola y barra."
+   },
+   {
+    "h": "Compara el código de modelo",
+    "p": "Dos televisores de la misma marca y tamaño pueden diferir en una letra del código y en varias prestaciones. Antes de comparar precios entre tiendas, confirma que el código sea exactamente el mismo. En nuestras fichas agrupamos los precios por ese código para que la comparación sea justa."
+   }
+  ]
+ },
+ {
+  "slug": "que-tamano-de-televisor-comprar",
+  "titulo": "Qué tamaño de televisor comprar según tu espacio",
+  "resumen": "Una regla simple con la distancia al sillón para no quedarte corto ni comprar una pantalla que no cabe.",
+  "emoji": "📏",
+  "categoria": "televisores",
+  "secciones": [
+   {
+    "h": "Mide la distancia desde donde te sientas",
+    "p": "El tamaño correcto depende de qué tan lejos ves la pantalla, no del tamaño de la pieza. Mide en metros desde el sillón o la cama hasta donde irá el televisor. Con ese número puedes elegir sin adivinar."
+   },
+   {
+    "h": "La regla práctica para 4K",
+    "p": "Como referencia aproximada: a 1,5 metros funciona bien una pantalla de 43 a 50 pulgadas; a 2 metros, de 55 a 65; a 2,5 metros, de 65 a 75; y sobre 3 metros, 75 o más. Son rangos orientativos: si dudas entre dos tamaños y el presupuesto alcanza, casi nadie se arrepiente de haber elegido el más grande."
+   },
+   {
+    "h": "Las pulgadas miden la diagonal",
+    "p": "Una pulgada son 2,54 centímetros y la medida es de esquina a esquina. Un televisor de 55 pulgadas mide cerca de 123 cm de ancho y 70 cm de alto; uno de 65, cerca de 145 cm de ancho. Revisa el ancho en la ficha antes de comprar, porque es lo que decide si cabe en tu mueble."
+   },
+   {
+    "h": "Revisa el mueble y las patas",
+    "p": "Muchos televisores grandes traen dos patas en los extremos en vez de una base central. Si tu mueble es más angosto que la pantalla, no va a caber aunque el ancho total parezca suficiente. La ficha técnica indica la separación entre patas. Si lo vas a colgar, confirma el peso y la medida VESA para comprar el soporte correcto."
+   },
+   {
+    "h": "Piensa en la altura",
+    "p": "El centro de la pantalla debería quedar más o menos a la altura de tus ojos cuando estás sentado. Colgarlo muy arriba, sobre una chimenea por ejemplo, cansa el cuello y empeora la imagen en paneles con ángulo de visión limitado."
+   },
+   {
+    "h": "Compara precio por pulgada",
+    "p": "En eventos de ofertas es común que un modelo de 65 pulgadas quede a poca distancia del mismo modelo en 55. Mira los dos tamaños antes de decidir: a veces la diferencia es menor que lo que costaría cambiar el televisor en dos años."
+   }
+  ]
+ },
+ {
+  "slug": "que-refrigerador-comprar-segun-tu-familia",
+  "titulo": "Qué refrigerador comprar según tu familia y tu cocina",
+  "resumen": "Capacidad en litros, tipos de refrigerador y las medidas que debes tomar antes de comprar.",
+  "emoji": "🧊",
+  "categoria": "refrigeracion",
+  "secciones": [
+   {
+    "h": "Calcula los litros que necesitas",
+    "p": "Como guía aproximada, una o dos personas se arreglan con 200 a 300 litros; tres o cuatro, con 300 a 400; y cinco o más, con 400 litros hacia arriba. Si cocinas para toda la semana o compras una vez al mes, sube un tramo. La ficha técnica indica la capacidad total y cuánto corresponde al congelador."
+   },
+   {
+    "h": "Elige el formato",
+    "p": "El modelo con congelador arriba es el más económico. El de congelador abajo deja lo que más usas a la altura de la vista. El side by side tiene dos puertas verticales y mucho espacio, pero las repisas son angostas y cuesta guardar fuentes grandes. Los de puerta francesa combinan repisas anchas con congelador en cajón, y son los más caros."
+   },
+   {
+    "h": "No frost o frío directo",
+    "p": "Los refrigeradores no frost no forman hielo, así que no hay que descongelarlos, y enfrían de forma más pareja. Los de frío directo son más baratos y silenciosos, pero acumulan escarcha en el congelador y hay que descongelarlos cada cierto tiempo. Para uso diario en una casa, no frost suele compensar la diferencia de precio."
+   },
+   {
+    "h": "Mide el espacio y el camino",
+    "p": "Mide el ancho, el alto y el fondo del lugar donde irá, y deja unos centímetros libres atrás y a los lados para que ventile. Mide también las puertas, pasillos y el ascensor por donde tiene que pasar: los side by side superan los 90 cm de ancho y no siempre entran en un departamento."
+   },
+   {
+    "h": "Motor inverter y consumo",
+    "p": "El refrigerador está encendido todo el año, por lo que su consumo pesa en la cuenta de la luz. Los motores inverter regulan su velocidad en vez de prender y apagar, gastan menos y hacen menos ruido. Compara el consumo anual en kWh que aparece en la etiqueta de eficiencia energética, no solo la letra."
+   },
+   {
+    "h": "Extras que suben el precio",
+    "p": "El dispensador de agua y hielo es cómodo, pero ocupa espacio interior y algunos modelos requieren conexión a la red de agua. Las pantallas y la conexión wifi encarecen el equipo sin enfriar mejor. Decide primero capacidad, formato y consumo, y deja los extras para el final."
+   }
+  ]
+ },
+ {
+  "slug": "como-elegir-una-lavadora",
+  "titulo": "Cómo elegir una lavadora: carga, kilos y funciones",
+  "resumen": "Carga frontal o superior, cuántos kilos necesitas y qué funciones valen la pena.",
+  "emoji": "🧺",
+  "categoria": "lavado",
+  "secciones": [
+   {
+    "h": "Carga frontal o superior",
+    "p": "Las lavadoras de carga frontal usan menos agua, cuidan mejor la ropa y centrifugan más fuerte, por lo que la ropa sale más seca. Sus ciclos son más largos y hay que agacharse para cargarlas. Las de carga superior son más baratas, más rápidas y permiten agregar ropa a mitad de ciclo, pero gastan más agua y son más bruscas con las telas."
+   },
+   {
+    "h": "Cuántos kilos necesitas",
+    "p": "Los kilos indican cuánta ropa seca cabe por carga. Como referencia, una o dos personas se arreglan con 6 a 8 kg; tres o cuatro, con 9 a 11 kg; y cinco o más, con 12 kg hacia arriba. Si lavas frazadas o plumones en casa, busca al menos 10 kg en carga frontal o más en carga superior."
+   },
+   {
+    "h": "Revoluciones del centrifugado",
+    "p": "Las revoluciones por minuto indican la fuerza del centrifugado. Entre 1.000 y 1.200 rpm la ropa sale bastante seca y se seca rápido en el tendedero. Más de 1.400 rpm solo se nota si usas secadora después. En invierno, o si vives en un departamento sin logia, un buen centrifugado ahorra mucho tiempo de secado."
+   },
+   {
+    "h": "Motor inverter",
+    "p": "Los motores inverter, que algunas marcas llaman direct drive, no usan correa. Hacen menos ruido, vibran menos y suelen tener garantía de motor más larga. Si la lavadora va cerca de un dormitorio o la usas de noche, es la prestación que más vas a agradecer."
+   },
+   {
+    "h": "Medidas y conexiones",
+    "p": "Las lavadoras frontales miden cerca de 60 cm de ancho, pero el fondo varía bastante según los kilos. Mide el espacio y considera la apertura de la puerta. Confirma que tengas llave de agua, desagüe y un enchufe con tierra cerca. Si irá bajo un mesón, revisa el alto total."
+   },
+   {
+    "h": "Funciones que sirven y funciones que no",
+    "p": "El lavado rápido, el inicio diferido y el ciclo con vapor son útiles en el día a día. Las decenas de programas especiales y el control desde el celular rara vez se usan después del primer mes. No pagues un tramo más de precio solo por ellos."
+   }
+  ]
+ },
+ {
+  "slug": "lavadora-secadora-o-equipos-separados",
+  "titulo": "¿Lavadora secadora o dos equipos separados?",
+  "resumen": "Cuándo conviene el equipo dos en uno, qué limitaciones tiene y cuánto gasta al secar.",
+  "emoji": "♨️",
+  "categoria": "lavado",
+  "secciones": [
+   {
+    "h": "Qué es una lavadora secadora",
+    "p": "Es un solo equipo de carga frontal que lava y después seca en el mismo tambor. Su gran ventaja es el espacio: ocupa lo mismo que una lavadora normal. Por eso es la opción habitual en departamentos donde no cabe una secadora aparte ni hay dónde tender."
+   },
+   {
+    "h": "Seca menos de lo que lava",
+    "p": "Estos equipos traen dos cifras, por ejemplo 14/8 kg: lava 14 kilos, pero seca 8. Si llenas el tambor al lavar, tendrás que sacar parte de la ropa antes de secar. Para hacer el ciclo completo sin intervenir, carga solo los kilos de secado."
+   },
+   {
+    "h": "El ciclo completo es largo",
+    "p": "Lavar y secar una carga puede tomar entre tres y seis horas según el programa y la cantidad de ropa. Con dos equipos separados puedes lavar una segunda carga mientras se seca la primera. Si en tu casa se lava mucho, esa diferencia se nota cada semana."
+   },
+   {
+    "h": "Cuánto gasta al secar",
+    "p": "El secado es la parte que más electricidad consume. Los equipos con bomba de calor gastan bastante menos que los de condensación tradicional, pero son más caros. Revisa el consumo por ciclo en la etiqueta y úsalo de noche si tienes tarifa horaria."
+   },
+   {
+    "h": "Cuándo conviene cada opción",
+    "p": "Elige la lavadora secadora si el espacio es tu principal límite, viven una o dos personas o solo necesitas secar en invierno. Elige equipos separados si tienes dónde ponerlos, lavas varias cargas por semana o quieres secar cargas completas. Las secadoras suelen poder apilarse sobre la lavadora con un kit."
+   },
+   {
+    "h": "Cuidados que alargan su vida",
+    "p": "Limpia el filtro de pelusas con la frecuencia que indica el manual y deja la puerta entreabierta después de usarla para que se seque la goma. La pelusa acumulada es la causa más común de que el secado tarde cada vez más."
+   }
+  ]
+ },
+ {
+  "slug": "freidora-de-aire-que-mirar-antes-de-comprar",
+  "titulo": "Freidora de aire: qué mirar antes de comprar",
+  "resumen": "Litros, potencia y tipo de canasto: lo que define si la vas a usar todos los días o va a quedar guardada.",
+  "emoji": "🍟",
+  "categoria": "cocina",
+  "secciones": [
+   {
+    "h": "Cómo funciona",
+    "p": "Una freidora de aire es un horno pequeño con un ventilador potente que mueve aire muy caliente alrededor de la comida. No fríe: hornea rápido y dora con poco aceite. Sirve muy bien para papas, pollo, empanadas y recalentar; no reemplaza una fritura profunda ni un horno grande."
+   },
+   {
+    "h": "Elige los litros por personas",
+    "p": "Como referencia aproximada, de 2 a 3,5 litros alcanza para una o dos personas; de 4 a 5,5 litros, para tres o cuatro; y de 6 litros hacia arriba, para familias o para cocinar un pollo entero. Los litros miden el canasto completo, pero la comida debe ir en una capa sin amontonar, así que el espacio útil es menor."
+   },
+   {
+    "h": "Potencia y consumo",
+    "p": "La mayoría se mueve entre 1.400 y 2.000 watts. Más potencia calienta más rápido, lo que importa en canastos grandes. Aunque el número parezca alto, se usa por pocos minutos, por lo que suele gastar menos que encender el horno eléctrico para una porción pequeña."
+   },
+   {
+    "h": "Canasto, bandeja o doble cajón",
+    "p": "El canasto con cajón es el más común y fácil de sacudir a mitad de cocción. Los modelos tipo horno con bandejas permiten cocinar en niveles, pero ocupan más mesón. Los de doble cajón cocinan dos preparaciones a la vez con tiempos distintos, útil si preparas el acompañamiento junto con el plato principal."
+   },
+   {
+    "h": "Limpieza",
+    "p": "Vas a lavarla después de cada uso, así que revisa que el canasto y la rejilla sean desmontables y aptos para lavavajillas si tienes uno. El antiadherente dura más si no usas esponjas metálicas ni aerosoles de aceite, que dejan una capa pegajosa."
+   },
+   {
+    "h": "Mide el mesón",
+    "p": "Las freidoras grandes son altas y necesitan espacio libre atrás para la salida de aire caliente. Mide el lugar donde quedará, incluido el alto bajo los muebles de cocina. Si hay que sacarla de un mueble cada vez, lo más probable es que termines usándola poco."
+   }
+  ]
+ },
+ {
+  "slug": "como-elegir-un-microondas",
+  "titulo": "Cómo elegir un microondas",
+  "resumen": "Litros, potencia, grill e inverter: qué necesitas si solo calientas y qué cambia si además cocinas.",
+  "emoji": "🍲",
+  "categoria": "cocina",
+  "secciones": [
+   {
+    "h": "Capacidad en litros",
+    "p": "Los microondas de 20 litros sirven para calentar un plato y son los más compactos. Entre 23 y 28 litros cabe una fuente mediana y es el tamaño más cómodo para una familia. Sobre 30 litros caben fuentes grandes. Más que los litros, revisa el diámetro del plato giratorio: es lo que define qué recipientes entran."
+   },
+   {
+    "h": "Potencia",
+    "p": "La potencia de salida va normalmente de 700 a 1.000 watts o más. Con más potencia la comida se calienta más rápido y parejo. Las instrucciones de los alimentos envasados suelen suponer 800 watts o más, así que con un equipo de 700 tendrás que sumar tiempo."
+   },
+   {
+    "h": "Mecánico o digital",
+    "p": "Los modelos mecánicos, de dos perillas, son baratos y duran, pero no permiten tiempos exactos. Los digitales tienen programas, descongelado por peso y botón de inicio rápido. Si lo usan personas mayores o niños, un panel simple con pocos botones es mejor que uno lleno de funciones."
+   },
+   {
+    "h": "Grill y convección",
+    "p": "El grill agrega una resistencia que dora por arriba: sirve para gratinar o tostar. Los modelos con convección además funcionan como horno pequeño. Son útiles si no tienes horno, pero cuestan más y ocupan más espacio. Si ya tienes horno o freidora de aire, probablemente no los necesites."
+   },
+   {
+    "h": "Tecnología inverter",
+    "p": "Un microondas común regula la potencia prendiendo y apagando a máxima fuerza. Uno inverter entrega potencia continua más baja, por lo que descongela y calienta de forma más pareja, sin bordes cocidos y centro frío. Se nota sobre todo al descongelar carne."
+   },
+   {
+    "h": "Dónde va a quedar",
+    "p": "Mide el espacio y deja libres las rejillas de ventilación, que suelen estar atrás o a un costado. No lo encierres en un mueble si no es un modelo empotrable. Un interior con recubrimiento liso es mucho más fácil de limpiar que uno pintado común."
+   }
+  ]
+ },
+ {
+  "slug": "como-elegir-un-aire-acondicionado",
+  "titulo": "Cómo elegir un aire acondicionado",
+  "resumen": "Cuántos BTU necesitas, por qué conviene inverter y qué considerar de la instalación.",
+  "emoji": "❄️",
+  "categoria": "climatizacion",
+  "secciones": [
+   {
+    "h": "Split o portátil",
+    "p": "El split tiene una unidad interior y otra exterior unidas por cañerías. Es más silencioso, eficiente y potente, pero requiere instalación por un técnico. El portátil se enchufa y saca el aire caliente por una manguera hacia una ventana: no necesita obra, pero hace más ruido, enfría menos y gasta más. Si puedes instalar un split, casi siempre es la mejor compra."
+   },
+   {
+    "h": "Calcula los BTU",
+    "p": "Los BTU miden la capacidad de enfriar. Una regla aproximada es calcular entre 600 y 700 BTU por metro cuadrado: 9.000 BTU para una pieza de hasta unos 15 m², 12.000 para unos 20 m² y 18.000 para cerca de 30 m². Sube un tramo si el espacio recibe sol de tarde, tiene techo alto o es un último piso."
+   },
+   {
+    "h": "Ni corto ni sobrado",
+    "p": "Un equipo chico para el espacio funciona sin parar y no alcanza la temperatura. Uno demasiado grande enfría de golpe, se apaga y vuelve a prender, lo que gasta más y deja el ambiente húmedo. Vale la pena medir la pieza antes de comprar."
+   },
+   {
+    "h": "Inverter y eficiencia",
+    "p": "Los equipos inverter regulan la velocidad del compresor en vez de prenderlo y apagarlo. Gastan bastante menos, hacen menos ruido y mantienen la temperatura más estable. Cuestan más al comprarlos, pero si lo vas a usar todo el verano la diferencia se recupera en la cuenta de la luz."
+   },
+   {
+    "h": "Frío y calor",
+    "p": "Muchos split funcionan también como calefacción, y lo hacen con buen rendimiento porque mueven calor en vez de generarlo. Si buscas una alternativa a la estufa para el invierno, confirma que el modelo sea frío-calor y revisa hasta qué temperatura exterior funciona bien."
+   },
+   {
+    "h": "Suma la instalación",
+    "p": "El precio de la tienda normalmente no incluye la instalación, que depende de los metros de cañería, la altura y si hay que perforar muros. En edificios, consulta antes el reglamento de copropiedad sobre dónde puede ir la unidad exterior. Pide el costo de instalación antes de decidir entre dos modelos."
+   }
+  ]
+ },
+ {
+  "slug": "aspiradora-robot-o-inalambrica",
+  "titulo": "¿Aspiradora robot o inalámbrica? Cuál te conviene",
+  "resumen": "Qué hace bien cada una, qué mirar en la ficha técnica y por qué muchas casas terminan con las dos.",
+  "emoji": "🧹",
+  "categoria": "aseo",
+  "secciones": [
+   {
+    "h": "Qué hace bien cada una",
+    "p": "La aspiradora robot mantiene el piso limpio todos los días sin que hagas nada, pero no sube escaleras ni limpia sillones, rincones o el auto. La inalámbrica de mano limpia a fondo y llega a todos lados, pero hay que pasarla. No compiten: una mantiene y la otra limpia en profundidad."
+   },
+   {
+    "h": "Navegación del robot",
+    "p": "Los robots más baratos se mueven al azar y dejan zonas sin pasar. Los que tienen navegación láser o con cámara hacen un mapa de la casa, limpian en líneas ordenadas y permiten marcar zonas prohibidas desde el celular. Es la diferencia que más se nota en el uso diario."
+   },
+   {
+    "h": "Succión y pascales",
+    "p": "La fuerza de succión de los robots se informa en pascales. Para piso flotante, cerámica o porcelanato basta una cifra moderada; las alfombras y el pelo de mascotas piden más. Las cifras muy altas son un buen argumento de venta, pero importa igual el diseño del cepillo."
+   },
+   {
+    "h": "Base de vaciado y trapeado",
+    "p": "Algunos robots traen una base que vacía sola el depósito durante semanas: útil si tienes mascotas. La función de trapeado va desde un paño húmedo que arrastra, que solo repasa, hasta mopas giratorias que realmente limpian. Si tienes muchas alfombras, busca que levante la mopa al pasar sobre ellas."
+   },
+   {
+    "h": "Autonomía de la inalámbrica",
+    "p": "Revisa cuántos minutos dura la batería en potencia normal y en potencia máxima, que suele ser mucho menos. Para un departamento bastan 30 a 40 minutos. Importa si la batería es removible, porque es la pieza que primero se desgasta, y cuánto pesa el equipo en la mano."
+   },
+   {
+    "h": "Repuestos y servicio",
+    "p": "Filtros, cepillos y baterías se cambian con el tiempo. Antes de comprar una marca poco conocida, confirma que se vendan repuestos en Chile. Un equipo barato sin repuestos termina siendo más caro que uno de marca con servicio técnico."
+   }
+  ]
+ },
+ {
+  "slug": "como-elegir-un-notebook",
+  "titulo": "Cómo elegir un notebook según para qué lo usarás",
+  "resumen": "Procesador, memoria, disco y pantalla explicados en simple, con mínimos recomendados por tipo de uso.",
+  "emoji": "💻",
+  "categoria": "tecnologia",
+  "secciones": [
+   {
+    "h": "Define el uso primero",
+    "p": "Para clases, correo, planillas y video basta un equipo básico. Para programar, editar fotos o trabajar con muchas ventanas conviene un tramo medio. Para edición de video, diseño 3D o juegos necesitas tarjeta de video dedicada. Comprar por encima de tu uso es la forma más común de pagar de más."
+   },
+   {
+    "h": "Memoria RAM",
+    "p": "La memoria RAM define cuántas cosas puedes tener abiertas sin que el equipo se ponga lento. Hoy 8 GB es el mínimo razonable y 16 GB es lo cómodo para varios años. Revisa si la memoria se puede ampliar: en muchos equipos delgados viene soldada y lo que compras es lo que tendrás siempre."
+   },
+   {
+    "h": "Disco SSD",
+    "p": "Un disco SSD hace que el equipo encienda y abra programas en segundos. Evita los equipos que solo traen disco duro mecánico. De 256 GB sirve si guardas tus archivos en la nube; con 512 GB tienes holgura. Los modelos con almacenamiento eMMC de 64 o 128 GB son lentos y se llenan rápido."
+   },
+   {
+    "h": "Procesador",
+    "p": "Dentro de cada marca hay familias básicas, medias y altas, y generaciones que cambian cada año. Un procesador de gama media de una generación reciente suele rendir mejor que uno de gama alta de hace varios años. Busca el modelo exacto en la ficha y compara, en vez de fiarte solo del nombre de la familia."
+   },
+   {
+    "h": "Pantalla",
+    "p": "Pide al menos resolución Full HD y panel IPS, que se ve bien desde los lados y tiene mejores colores. Entre 13 y 14 pulgadas el equipo es liviano para trasladar; 15,6 pulgadas es cómodo si lo usas siempre en un escritorio. El brillo importa si trabajas cerca de una ventana."
+   },
+   {
+    "h": "Detalles que se notan después",
+    "p": "Revisa el peso, la duración de batería que declaran, si el teclado trae la letra ñ, cuántos puertos USB tiene y si incluye el sistema operativo. Dos notebooks de la misma línea pueden tener procesador, memoria y disco distintos: compara siempre el código de modelo completo antes de comparar precios."
+   }
+  ]
+ },
+ {
+  "slug": "como-elegir-audifonos-bluetooth",
+  "titulo": "Cómo elegir audífonos bluetooth",
+  "resumen": "Formato, cancelación de ruido, batería y micrófono: qué priorizar según dónde los vas a usar.",
+  "emoji": "🎧",
+  "categoria": "tecnologia",
+  "secciones": [
+   {
+    "h": "Elige el formato",
+    "p": "Los audífonos intraurales, pequeños y con estuche de carga, son los más cómodos para llevar y hacer deporte. Los de cintillo que cubren la oreja suenan más lleno, aíslan mejor y su batería dura mucho más, pero abultan. Los abiertos, que no tapan el oído, permiten escuchar el entorno y son más seguros para correr o andar en bicicleta."
+   },
+   {
+    "h": "Cancelación de ruido",
+    "p": "La cancelación activa usa micrófonos para reducir el ruido constante, como el de un bus, el metro o un avión. Funciona menos con voces y ruidos repentinos. Si los usas en el transporte o en una oficina abierta, es la función que más cambia la experiencia. El modo ambiente hace lo contrario: deja pasar el sonido para que escuches sin sacártelos."
+   },
+   {
+    "h": "Batería",
+    "p": "En los intraurales revisa dos cifras: las horas de los audífonos por carga y las horas totales con el estuche. La cancelación de ruido reduce esa duración. Los de cintillo suelen superar con holgura un día completo de uso. La carga rápida, que da una hora de uso con pocos minutos enchufados, es muy práctica."
+   },
+   {
+    "h": "Micrófono para llamadas",
+    "p": "Si los vas a usar para reuniones, busca opiniones sobre cómo se escucha tu voz, sobre todo en la calle. La cantidad de micrófonos no garantiza buena calidad. La conexión multipunto permite tenerlos enlazados al computador y al celular al mismo tiempo."
+   },
+   {
+    "h": "Resistencia al agua",
+    "p": "La clasificación IP indica cuánto resisten. IPX4 soporta sudor y salpicaduras, suficiente para entrenar. Cifras mayores resisten lluvia o inmersión breve. Si no tienen clasificación, no los uses para hacer deporte."
+   },
+   {
+    "h": "Compatibilidad",
+    "p": "Todos los audífonos bluetooth funcionan con cualquier celular, pero algunas funciones solo se activan dentro de la misma marca, como el cambio automático entre dispositivos. Si tu celular y tu computador son de marcas distintas, prioriza modelos con multipunto estándar."
+   }
+  ]
+ },
+ {
+  "slug": "cuando-conviene-comprar-cyber-black-friday",
+  "titulo": "Cyber y Black Friday: cuándo conviene comprar",
+  "resumen": "Cómo prepararte para los eventos de ofertas en Chile y distinguir una rebaja real de una inflada.",
+  "emoji": "🗓️",
+  "secciones": [
+   {
+    "h": "Los eventos del año",
+    "p": "En Chile los grandes eventos de comercio electrónico son los Cyber, que se realizan dos veces al año, y el Black Friday a fines de noviembre. Además hay ventas especiales antes del Día de la Madre, del Padre, del Niño y de Navidad. Las fechas exactas se anuncian cada año, así que conviene confirmarlas con anticipación."
+   },
+   {
+    "h": "Anota el precio antes del evento",
+    "p": "La mejor defensa contra un descuento inflado es saber cuánto costaba el producto. Elige lo que quieres comprar y anota su precio unas semanas antes. En nuestras fichas guardamos el precio que vemos cada día, para que puedas revisar si la oferta es realmente más baja que antes."
+   },
+   {
+    "h": "Compara entre tiendas el mismo día",
+    "p": "Durante un evento, la misma lavadora puede tener diferencias de decenas de miles de pesos entre una tienda y otra. Compara el código de modelo exacto y fíjate en el precio final, no en el porcentaje de descuento."
+   },
+   {
+    "h": "Mira el medio de pago",
+    "p": "Muchos de los mejores precios exigen la tarjeta de la tienda. Si no la tienes, ese precio no es el tuyo. En este sitio mostramos el precio con cualquier medio de pago, para que la comparación sea pareja."
+   },
+   {
+    "h": "Prepara la compra",
+    "p": "Crea tu cuenta en las tiendas antes del evento, deja guardada la dirección y revisa el costo y el plazo de despacho a tu comuna. Los productos con más descuento se agotan en las primeras horas, y perder minutos en un formulario puede dejarte sin stock."
+   },
+   {
+    "h": "No todo es más barato",
+    "p": "Hay productos que bajan más fuera de los eventos, por ejemplo cuando una marca renueva su línea y liquida los modelos del año anterior. Si no tienes apuro, seguir el precio durante algunas semanas suele dar mejor resultado que comprar el primer día de un evento."
+   }
+  ]
+ },
+ {
+  "slug": "garantia-legal-y-derecho-a-retracto",
+  "titulo": "Garantía legal y derecho a retracto: lo básico antes de comprar",
+  "resumen": "Qué puedes exigir si un producto sale malo y cuándo puedes arrepentirte de una compra por internet en Chile.",
+  "emoji": "🛡️",
+  "secciones": [
+   {
+    "h": "La garantía legal",
+    "p": "En Chile los productos nuevos tienen una garantía legal de seis meses desde que los recibes. Si en ese plazo el producto falla, viene incompleto o no sirve para lo que fue vendido, puedes elegir entre que lo reparen gratis, que lo cambien o que te devuelvan el dinero. La elección es tuya, no de la tienda."
+   },
+   {
+    "h": "Guarda la boleta",
+    "p": "Para ejercer la garantía necesitas acreditar la compra. Sirve la boleta, la factura o el comprobante electrónico que llega al correo. Guarda también el número de pedido y, si puedes, fotos del producto y del embalaje al recibirlo."
+   },
+   {
+    "h": "Derecho a retracto en compras por internet",
+    "p": "En las compras a distancia, como las hechas por internet, por regla general puedes arrepentirte dentro de diez días desde que recibes el producto, sin dar motivos. El producto debe devolverse en buen estado. Hay excepciones según el tipo de producto, así que revisa las condiciones que informa la tienda antes de pagar."
+   },
+   {
+    "h": "Garantía del fabricante y garantía extendida",
+    "p": "La garantía que ofrece la marca, por ejemplo de uno o dos años, se suma a la legal y no la reemplaza. La garantía extendida es un servicio pagado aparte: antes de contratarla, lee qué cubre, qué excluye y quién responde, porque muchas veces no la da la tienda sino una aseguradora."
+   },
+   {
+    "h": "Cuidado en los marketplaces",
+    "p": "En los grandes sitios conviven productos vendidos por la tienda y por terceros. Revisa quién es el vendedor, desde dónde despacha y cómo se gestionan las devoluciones. Un producto importado por un tercero puede no tener servicio técnico de la marca en Chile."
+   },
+   {
+    "h": "Si la tienda no responde",
+    "p": "Reclama primero por los canales de la tienda y guarda el número del caso. Si no hay solución, puedes ingresar un reclamo en el Servicio Nacional del Consumidor, SERNAC, que es gratuito. Esta guía es un resumen informativo y no reemplaza la información oficial: confirma los detalles vigentes en sernac.cl."
+   }
+  ]
+ },
+ {
+  "slug": "como-leer-la-etiqueta-de-eficiencia-energetica",
+  "titulo": "Cómo leer la etiqueta de eficiencia energética",
+  "resumen": "Qué significan la letra y los kWh, y cómo estimar cuánto te costará un electrodoméstico en la cuenta de la luz.",
+  "emoji": "⚡",
+  "secciones": [
+   {
+    "h": "Qué muestra la etiqueta",
+    "p": "La etiqueta de eficiencia energética es obligatoria en Chile para varios electrodomésticos, como refrigeradores, lavadoras, televisores y equipos de aire acondicionado. Tiene una escala de letras y colores, del verde al rojo, y datos de consumo. Permite comparar dos equipos del mismo tipo antes de comprar."
+   },
+   {
+    "h": "La letra sirve para comparar, no para sumar",
+    "p": "La letra indica qué tan eficiente es un equipo frente a otros de su misma categoría y tamaño. Un refrigerador grande con buena letra puede gastar más que uno chico con letra peor, simplemente porque enfría más litros. Además, la escala no es igual para todos los productos, así que compara siempre entre equipos del mismo tipo."
+   },
+   {
+    "h": "El dato clave son los kWh",
+    "p": "El número más útil es el consumo de energía, que se expresa en kWh por mes, por año o por ciclo según el producto. Ese es el dato que termina en tu cuenta. Entre dos equipos parecidos, el que tiene menos kWh gasta menos, cualquiera sea su letra."
+   },
+   {
+    "h": "Cómo estimar el costo",
+    "p": "Busca en tu boleta de electricidad cuánto pagas por cada kWh y multiplícalo por el consumo de la etiqueta. Si un refrigerador consume 30 kWh al mes y tu kWh cuesta 200 pesos, son unos 6.000 pesos mensuales. Usa el valor de tu propia boleta, porque la tarifa cambia según la comuna y la compañía."
+   },
+   {
+    "h": "Dónde más conviene fijarse",
+    "p": "La eficiencia pesa más en los equipos que están siempre encendidos o que gastan mucho: refrigerador, aire acondicionado, secadora y calefacción. En un equipo que usas pocos minutos al día, como un microondas o un hervidor, la diferencia en la cuenta es pequeña."
+   },
+   {
+    "h": "Cuándo pagar más por eficiencia",
+    "p": "Calcula la diferencia de consumo anual entre dos modelos y compárala con la diferencia de precio. Si el equipo más eficiente se paga solo en tres o cuatro años y dura diez, conviene. Si la diferencia de precio es muy grande y el ahorro es mínimo, el modelo más barato es la mejor compra."
+   }
+  ]
+ }
 ]
