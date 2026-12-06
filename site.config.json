@@ -17,6 +17,7 @@
     { "slug": "cocina", "nombre": "Cocina", "emoji": "🍳", "tono": 35 },
     { "slug": "climatizacion", "nombre": "Climatización", "emoji": "❄️", "tono": 215 },
     { "slug": "aseo", "nombre": "Aseo del hogar", "emoji": "🧹", "tono": 130 },
-    { "slug": "tecnologia", "nombre": "Tecnología", "emoji": "💻", "tono": 285 }
+    { "slug": "tecnologia", "nombre": "Tecnología", "emoji": "💻", "tono": 285 },
+    { "slug": "computacion", "nombre": "Computación y gamer", "emoji": "🖥️", "tono": 320 }
   ]
 }

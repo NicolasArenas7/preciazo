@@ -141,7 +141,13 @@ def paris(q):
 TIENDAS = [falabella, paris, sodimac]
 
 # ---------- Reconocer el mismo modelo en distintas tiendas ----------
-UNIDAD = re.compile(r"^\d+(GB|TB|BTU|KG|LT|LITRO|RPM|MAH|HZ|CM|MM|ML|PULG|WATT|MP|GR|PCS|PZ|UHD|FHD|HD|IN|QLED|OLED|LED|PA|KPA|W|V|HRS?|H)\w*$")
+UNIDAD = re.compile(r"^\d+(GB|TB|MB|MHZ|MTS?|MBPS|DPI|PPM|RMS|LTS|BTU|KG|LT|LITRO|RPM|MAH|HZ|CM|MM|ML|PULG|WATT|MP|GR|PCS|PZ|UHD|FHD|HD|IN|QLED|OLED|LED|PA|KPA|W|V|HRS?|H)\w*$")
+
+
+# Nombres de chip, zócalo o chipset: los comparten productos distintos, no identifican un modelo.
+GENERICO = re.compile(r"^(RTX|GTX|RX|LGA|AM)\d+\w*$|^[ABHXZ]\d{3}M?$|^DDR\d")
+# Artículos que no son el producto nuevo.
+DESCARTE = re.compile(r"open\s*box|reacondicionad|refurbished|usad[oa]\b|segunda mano", re.I)
 
 
 def plano(s):
@@ -152,7 +158,7 @@ def plano(s):
 def es_modelo(k):
     return (
         5 <= len(k) <= 20 and sum(c.isdigit() for c in k) >= 2 and sum(c.isalpha() for c in k) >= 2
-        and not UNIDAD.match(k) and not re.match(r"^\d+X\d+", k)
+        and not UNIDAD.match(k) and not GENERICO.match(k) and not re.match(r"^\d+X\d+", k)
     )
 
 
@@ -182,6 +188,8 @@ def pulgadas(art):
 def agrupar(articulos):
     por_clave = {}
     for a in articulos:
+        if DESCARTE.search(a["nombre"]):
+            continue
         for k in claves(a):
             por_clave.setdefault(k, []).append(a)
     grupos, usados = [], set()
