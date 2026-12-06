@@ -25,6 +25,7 @@ def leer(ruta):
 cfg = leer("site.config.json")
 tiendas = leer("data/tiendas.json")
 guias = leer("data/guias.json")
+historial = leer("data/historial.json") if (RAIZ / "data/historial.json").exists() else {}
 cats = {c["slug"]: c for c in cfg["categorias"]}
 ads = cfg["adsense"]
 HOY = datetime.date.today()
@@ -89,6 +90,50 @@ def fecha(iso):
 
 
 # ---------- Componentes ----------
+def guias_de(cat, r, titulo="Guías para elegir mejor"):
+    """Guías de compra relacionadas con una categoría."""
+    lista = [g for g in guias if g.get("categoria") == cat]
+    if not lista:
+        return ""
+    items = "".join(
+        f'<a class="guia-card" href="{r}guias/{g["slug"]}.html"><span aria-hidden="true">{g["emoji"]}</span><h3>{esc(g["titulo"])}</h3><p>{esc(g["resumen"])}</p></a>'
+        for g in lista
+    )
+    return f'<section><div class="titulo"><h2>{titulo}</h2></div><div class="guias">{items}</div></section>'
+
+
+def historial_html(p):
+    """Precio más bajo de cada día en que se revisó el producto."""
+    puntos = [(datetime.date.fromisoformat(d), v) for d, v in historial.get(p["id"], [])]
+    if not puntos:
+        return ""
+    desde = puntos[0][0].strftime("%d-%m-%Y")
+    if len(puntos) < 2:
+        cuerpo = f"<p>Seguimos el precio de este producto desde el {desde}, cuando costaba {clp(puntos[0][1])}. A medida que lo revisemos cada día, aquí verás el precio más bajo y el más alto que hayamos visto.</p>"
+    else:
+        bajo = min(puntos, key=lambda x: x[1])
+        alto = max(puntos, key=lambda x: x[1])
+        hoy = puntos[-1][1]
+        if hoy <= bajo[1]:
+            frase = f"El precio actual es el más bajo que hemos visto desde el {desde}."
+        else:
+            frase = f"El precio actual está {clp(hoy - bajo[1])} sobre el más bajo que hemos visto, el {bajo[0].strftime('%d-%m-%Y')}."
+        dias = max((puntos[-1][0] - puntos[0][0]).days, 1)
+        rango = max(alto[1] - bajo[1], 1)
+        xy = [(round((d - puntos[0][0]).days / dias * 600, 1), round(105 - (v - bajo[1]) / rango * 90, 1)) for d, v in puntos]
+        # Línea escalonada: el precio se mantiene hasta el siguiente cambio.
+        trazo = [xy[0]]
+        for a, c in zip(xy, xy[1:]):
+            trazo += [(c[0], a[1]), c]
+        linea = " ".join(f"{x},{y}" for x, y in trazo)
+        cuerpo = f"""<p>{frase}</p>
+<svg class="hist-svg" viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Precio entre el {desde} y el {puntos[-1][0].strftime('%d-%m-%Y')}: mínimo {clp(bajo[1])}, máximo {clp(alto[1])}"><polyline points="{linea}"/></svg>
+<dl class="specs"><div><dt>Más bajo visto</dt><dd>{clp(bajo[1])} · {bajo[0].strftime('%d-%m-%Y')}</dd></div>
+<div><dt>Más alto visto</dt><dd>{clp(alto[1])} · {alto[0].strftime('%d-%m-%Y')}</dd></div>
+<div><dt>Días revisados</dt><dd>{len(puntos)} desde el {desde}</dd></div></dl>"""
+    return f'<section><div class="titulo"><h2>Historial de precios</h2></div><div class="hist">{cuerpo}<p class="visto">Mejor precio que encontramos cada día entre las tiendas que revisamos, sin tarjetas de tienda.</p></div></section>'
+
+
 def anuncio(nombre, clase=""):
     slot = ads["slots"].get(nombre)
     if ads["client"] and slot:
@@ -250,7 +295,7 @@ def inicio(r):
     )
     guias_html = "".join(
         f'<a class="guia-card" href="{r}guias/{g["slug"]}.html"><span aria-hidden="true">{g["emoji"]}</span><h3>{esc(g["titulo"])}</h3><p>{esc(g["resumen"])}</p></a>'
-        for g in guias
+        for g in guias[:6]
     )
     return f"""<section class="hero">
   <div class="hero-txt">
@@ -300,7 +345,8 @@ for c in cfg["categorias"]:
 {barra(lista)}
 {grilla(lista, r)}
 {VACIO}
-{anuncio('superior')}"""
+{anuncio('superior')}
+{guias_de(c["slug"], r)}"""
 
     pagina(
         f"categoria/{c['slug']}.html",
@@ -352,8 +398,10 @@ for p in productos:
   <div class="titulo"><h2>Compara en {len(p['ofertas'])} tiendas</h2></div>
   <ul class="ofertas">{filas}</ul>
 </section>
+{historial_html(p)}
 {anuncio('producto')}
 <section><div class="titulo"><h2>Características</h2></div><dl class="specs">{specs}</dl></section>
+{guias_de(p["categoria"], r, "Antes de comprar")}
 {rel_html}"""
 
     ld = None
@@ -388,11 +436,23 @@ pagina("guias/index.html", f"Guías de compra | {cfg['nombre']}", "Guías y cons
 for g in guias:
     def cuerpo_guia(r, g=g):
         secciones = "".join(f"<h2>{esc(s['h'])}</h2><p>{esc(s['p'])}</p>" for s in g["secciones"])
+        c = cats.get(g.get("categoria"))
+        if c:
+            boton = f'<a class="btn" href="{r}categoria/{c["slug"]}.html">Ver ofertas en {esc(c["nombre"])}</a>'
+        else:
+            boton = f'<a class="btn" href="{r}index.html#ofertas">Ver las ofertas de hoy</a>'
+        i = guias.index(g)
+        vecinas = [guias[(i + k) % len(guias)] for k in (1, 2, 3)]
+        otras = "".join(
+            f'<a class="guia-card" href="{r}guias/{o["slug"]}.html"><span aria-hidden="true">{o["emoji"]}</span><h3>{esc(o["titulo"])}</h3><p>{esc(o["resumen"])}</p></a>'
+            for o in vecinas
+        )
         return f"""<nav class="migas" aria-label="Ruta"><a href="{r}index.html">Inicio</a> › <a href="{r}guias/index.html">Guías</a> › <span>{esc(g['titulo'])}</span></nav>
 <article class="texto"><h1>{esc(g['titulo'])}</h1><p class="lead">{esc(g['resumen'])}</p>
 {secciones}
 {anuncio('guia')}
-<p><a class="btn" href="{r}index.html#ofertas">Ver las ofertas de hoy</a></p></article>"""
+<p>{boton}</p></article>
+<section><div class="titulo"><h2>Otras guías</h2><a href="{r}guias/index.html">Ver todas →</a></div><div class="guias">{otras}</div></section>"""
 
     pagina(f"guias/{g['slug']}.html", f"{g['titulo']} | {cfg['nombre']}", g["resumen"], cuerpo_guia)
 

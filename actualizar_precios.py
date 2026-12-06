@@ -231,6 +231,20 @@ def a_producto(clave, grupo, consulta):
     }
 
 
+def registrar_historial(productos):
+    """Anota en data/historial.json el mejor precio de hoy de cada producto."""
+    archivo = RAIZ / "data/historial.json"
+    historial = json.loads(archivo.read_text(encoding="utf-8")) if archivo.exists() else {}
+    hoy = datetime.date.today().isoformat()
+    for p in productos:
+        if not p["ofertas"]:
+            continue
+        puntos = [x for x in historial.get(p["id"], []) if x[0] != hoy]
+        puntos.append([hoy, min(o["precio"] for o in p["ofertas"])])
+        historial[p["id"]] = puntos[-365:]
+    archivo.write_text(json.dumps(historial, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
 def main():
     consultas = json.loads((RAIZ / "data/consultas.json").read_text(encoding="utf-8"))
     archivo = RAIZ / "data/productos.json"
@@ -254,6 +268,7 @@ def main():
         raise SystemExit(f"Solo se encontraron {len(nuevos)} productos (había {antes}): parece un bloqueo o un cambio en una tienda. No se modifica data/productos.json")
     archivo.write_text(json.dumps(manuales + list(nuevos.values()), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"\nGuardados {len(nuevos)} productos con precio real (+ {len(manuales)} manuales).")
+    registrar_historial(manuales + list(nuevos.values()))
 
 
 if __name__ == "__main__":

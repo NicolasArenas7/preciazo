@@ -49,7 +49,7 @@ AdSense revisa el sitio ya publicado, así que el orden es: publicar → solicit
 
 Para ver dónde irían los anuncios antes de tener el ID, pon `adsense.mostrarEspacios` en `true`. No publiques con esa opción activa.
 
-Lo que más pesa en la aprobación es el contenido propio. Hoy hay dos guías en `data/guias.json`; conviene tener varias más antes de solicitar, porque un sitio que solo lista productos de otras tiendas suele ser rechazado por "contenido de poco valor".
+Lo que más pesa en la aprobación es el contenido propio. Hoy hay 16 guías en `data/guias.json` y cada ficha muestra su historial de precios. Aun así puede haber rechazo, porque un sitio que solo lista productos de otras tiendas suele ser rechazado por "contenido de poco valor".
 
 ## 4. Después de publicar
 
