@@ -1,0 +1,260 @@
+#!/usr/bin/env python3
+"""Actualiza data/productos.json con precios reales leídos de las tiendas.
+
+Para cada búsqueda de data/consultas.json consulta el listado público de cada
+tienda, reconoce el mismo modelo en dos o más tiendas y guarda sus precios.
+
+- Respeta el robots.txt de cada tienda y espera entre peticiones.
+- Se identifica con su propio User-Agent; si una tienda bloquea el acceso, se omite.
+- Los productos agregados a mano (sin "auto": true) no se tocan.
+
+Uso:  python3 actualizar_precios.py && python3 build.py
+"""
+import datetime
+import json
+import re
+import time
+import unicodedata
+import urllib.error
+import urllib.request
+import urllib.robotparser
+from pathlib import Path
+from urllib.parse import quote, urlsplit
+
+RAIZ = Path(__file__).resolve().parent
+UA = "price-checker/0.1"
+PAUSA = 2.5          # segundos entre peticiones a una misma tienda
+MAX_POR_CONSULTA = 8  # productos que se conservan por búsqueda
+MAX_RAZON = 1.5      # si una tienda cobra 50 % más que otra, se asume que no es el mismo producto
+
+_ultimo, _robots = {}, {}
+
+
+def bajar(url):
+    """Devuelve el HTML de la URL, o None si no está permitido o falla."""
+    host = urlsplit(url).netloc
+    if host not in _robots:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            req = urllib.request.Request(f"https://{host}/robots.txt", headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                rp.parse(r.read().decode("utf-8", "replace").splitlines())
+        except Exception:
+            rp.parse([])
+        _robots[host] = rp
+    if not _robots[host].can_fetch(UA, url):
+        print(f"   robots.txt no permite {url}")
+        return None
+    espera = PAUSA - (time.time() - _ultimo.get(host, 0))
+    if espera > 0:
+        time.sleep(espera)
+    _ultimo[host] = time.time()
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-CL"})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return r.read().decode("utf-8", "replace")
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        print(f"   sin acceso a {host}: {e}")
+        return None
+
+
+def numero(v):
+    if isinstance(v, list):
+        v = v[0] if v else 0
+    if isinstance(v, (int, float)):
+        return int(v)
+    return int(re.sub(r"\D", "", str(v)) or 0)
+
+
+def next_data(h):
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
+    try:
+        return json.loads(m.group(1))["props"]["pageProps"] if m else {}
+    except (ValueError, KeyError):
+        return {}
+
+
+def precios_grupo_falabella(prices):
+    """(precio sin tarjeta de la tienda, precio normal). El precio con tarjeta CMR se ignora."""
+    vals = []
+    for p in prices or []:
+        v = numero(p.get("priceWithoutFormatting") or p.get("price"))
+        if v:
+            vals.append((str(p.get("type", "")).lower(), v))
+    sin_tarjeta = [v for t, v in vals if "cmr" not in t]
+    if not sin_tarjeta:
+        return None, None
+    return min(sin_tarjeta), max(v for _, v in vals)
+
+
+def foto(urls):
+    """Primera foto del artículo, en tamaño de tarjeta."""
+    if isinstance(urls, str):
+        urls = [urls]
+    u = next((x for x in urls or [] if isinstance(x, str) and x.startswith("https://")), "")
+    if u.startswith("https://media.falabella.com/") and u.endswith("/public"):
+        u = u[: -len("public")] + "w=480,h=480,fit=pad"
+    return u
+
+
+# ---------- Una función por tienda: búsqueda -> lista de artículos ----------
+def falabella(q):
+    h = bajar("https://www.falabella.com/falabella-cl/search?Ntt=" + quote(q))
+    for r in (next_data(h).get("results") or []) if h else []:
+        precio, normal = precios_grupo_falabella(r.get("prices"))
+        if precio and r.get("url"):
+            yield dict(tienda="falabella", nombre=r.get("displayName", ""), marca=r.get("brand", ""), url=r["url"], precio=precio, normal=normal, imagen=foto(r.get("mediaUrls")))
+
+
+def sodimac(q):
+    h = bajar("https://www.sodimac.cl/sodimac-cl/search?Ntt=" + quote(q))
+    datos = (next_data(h).get("searchProps") or {}).get("searchData") or {} if h else {}
+    for r in datos.get("results") or []:
+        precio, normal = precios_grupo_falabella(r.get("prices"))
+        if precio and r.get("skuId"):
+            specs = {x["key"]: x["value"] for x in (r.get("highlights") or [])[:5] if x.get("key") and x.get("value")}
+            yield dict(
+                tienda="sodimac", nombre=r.get("displayName", ""), marca=r.get("brand", ""), modelo=r.get("model", ""),
+                url="https://www.sodimac.cl/sodimac-cl/search?Ntt=" + quote(str(r["skuId"])), precio=precio, normal=normal, specs=specs, imagen=foto(r.get("mediaUrls")),
+            )
+
+
+def paris(q):
+    h = bajar("https://www.paris.cl/search/?q=" + quote(q))
+    for m in re.finditer(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', h or "", re.S):
+        try:
+            ld = json.loads(m.group(1))
+        except ValueError:
+            continue
+        if not isinstance(ld, dict) or not isinstance(ld.get("mainEntity"), dict):
+            continue
+        for el in ld["mainEntity"].get("itemListElement") or []:
+            it = el.get("item") or {}
+            oferta = it.get("offers") or {}
+            if isinstance(oferta, list):
+                oferta = oferta[0] if oferta else {}
+            precio = numero(oferta.get("price"))
+            if precio and it.get("url"):
+                yield dict(tienda="paris", nombre=it.get("name", ""), marca=(it.get("brand") or {}).get("name", ""), url=it["url"], precio=precio, normal=None, imagen=foto(it.get("image")))
+
+
+TIENDAS = [falabella, paris, sodimac]
+
+# ---------- Reconocer el mismo modelo en distintas tiendas ----------
+UNIDAD = re.compile(r"^\d+(GB|TB|BTU|KG|LT|LITRO|RPM|MAH|HZ|CM|MM|ML|PULG|WATT|MP|GR|PCS|PZ|UHD|FHD|HD|IN|QLED|OLED|LED|PA|KPA|W|V|HRS?|H)\w*$")
+
+
+def plano(s):
+    s = unicodedata.normalize("NFD", str(s)).encode("ascii", "ignore").decode()
+    return re.sub(r"[^A-Z0-9]", "", s.upper())
+
+
+def es_modelo(k):
+    return (
+        5 <= len(k) <= 20 and sum(c.isdigit() for c in k) >= 2 and sum(c.isalpha() for c in k) >= 2
+        and not UNIDAD.match(k) and not re.match(r"^\d+X\d+", k)
+    )
+
+
+def claves(art):
+    """Códigos de modelo que aparecen en el nombre, el enlace o el campo modelo."""
+    ruta = urlsplit(art["url"]).path if art["tienda"] != "sodimac" else ""
+    out = set()
+    for texto in (art["nombre"], ruta, art.get("modelo", "")):
+        toks = [plano(t) for t in re.split(r"[\s\-_/]+", texto) if plano(t)]
+        for i, t in enumerate(toks):
+            if es_modelo(t):
+                out.add(t)
+            # "NA231-00" llega partido en dos: se vuelve a unir
+            if i + 1 < len(toks) and any(c.isdigit() for c in t) and toks[i + 1].isdigit() and len(toks[i + 1]) <= 3:
+                if es_modelo(t + toks[i + 1]):
+                    out.add(t + toks[i + 1])
+    if art.get("modelo") and es_modelo(plano(art["modelo"])):
+        out.add(plano(art["modelo"]))
+    return out
+
+
+def pulgadas(art):
+    m = re.search(r"(\d{2,3})\s*(?:\"|''|”|´´|pulg)", art["nombre"], re.I)
+    return m.group(1) if m else None
+
+
+def agrupar(articulos):
+    por_clave = {}
+    for a in articulos:
+        for k in claves(a):
+            por_clave.setdefault(k, []).append(a)
+    grupos, usados = [], set()
+    orden = sorted(por_clave.items(), key=lambda kv: (-len({a["tienda"] for a in kv[1]}), -len(kv[0])))
+    for clave, arts in orden:
+        una_por_tienda = {}
+        for a in arts:
+            if id(a) not in usados:
+                una_por_tienda.setdefault(a["tienda"], a)
+        g = list(una_por_tienda.values())
+        marcas = {plano(a["marca"]) for a in g if a["marca"]}
+        precios = [a["precio"] for a in g]
+        tamanos = {pulgadas(a) for a in g} - {None}
+        if len(g) < 2 or len(marcas) > 1 or len(tamanos) > 1 or max(precios) > MAX_RAZON * min(precios):
+            continue
+        usados.update(id(a) for a in g)
+        grupos.append((clave, g))
+    return grupos
+
+
+def slug(s):
+    s = unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def a_producto(clave, grupo, consulta):
+    por_tienda = {a["tienda"]: a for a in grupo}
+    base = por_tienda.get("paris") or por_tienda.get("sodimac") or grupo[0]
+    marca = next((a["marca"] for a in grupo if a["marca"]), "").strip()
+    marca = marca.upper() if len(marca) <= 3 else marca.title()
+    nombre = " ".join(base["nombre"].split())
+    if nombre.isupper():
+        nombre = nombre.title()
+    if marca and plano(marca) not in plano(nombre):
+        nombre += " " + marca
+    if clave not in plano(nombre):
+        nombre += " " + clave
+    specs = next((a["specs"] for a in grupo if a.get("specs")), {}) or {"Modelo": clave}
+    return {
+        "id": slug(f"{marca}-{clave}"), "auto": True, "nombre": nombre, "marca": marca or "Otras marcas",
+        "modelo": clave, "categoria": consulta["categoria"], "emoji": consulta["emoji"],
+        # La foto se enlaza desde el servidor de la tienda; no se copia al sitio.
+        "imagen": next((por_tienda[t]["imagen"] for t in ("falabella", "sodimac", "paris") if t in por_tienda and por_tienda[t].get("imagen")), ""),
+        "precioNormal": max([a["normal"] or 0 for a in grupo] + [a["precio"] for a in grupo]),
+        "actualizado": datetime.date.today().isoformat(), "specs": specs,
+        "ofertas": [{"tienda": a["tienda"], "precio": a["precio"], "url": a["url"]} for a in sorted(grupo, key=lambda a: a["precio"])],
+    }
+
+
+def main():
+    consultas = json.loads((RAIZ / "data/consultas.json").read_text(encoding="utf-8"))
+    archivo = RAIZ / "data/productos.json"
+    manuales = [p for p in json.loads(archivo.read_text(encoding="utf-8")) if not p.get("auto")] if archivo.exists() else []
+    nuevos = {}
+    for c in consultas:
+        articulos = []
+        for tienda in TIENDAS:
+            encontrados = list(tienda(c["consulta"]))
+            articulos += encontrados
+            print(f"{c['consulta']:28} {tienda.__name__:10} {len(encontrados):3} artículos")
+        productos = [a_producto(k, g, c) for k, g in agrupar(articulos)]
+        productos.sort(key=lambda p: -(1 - p["ofertas"][0]["precio"] / p["precioNormal"]))
+        for p in productos[:MAX_POR_CONSULTA]:
+            nuevos.setdefault(p["id"], p)
+        print(f"{'':28} → {len(productos)} modelos en 2 o más tiendas")
+    if not nuevos:
+        raise SystemExit("No se encontró ningún producto: no se modifica data/productos.json")
+    antes = len(json.loads(archivo.read_text(encoding="utf-8"))) - len(manuales) if archivo.exists() else 0
+    if len(nuevos) < antes / 2:
+        raise SystemExit(f"Solo se encontraron {len(nuevos)} productos (había {antes}): parece un bloqueo o un cambio en una tienda. No se modifica data/productos.json")
+    archivo.write_text(json.dumps(manuales + list(nuevos.values()), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"\nGuardados {len(nuevos)} productos con precio real (+ {len(manuales)} manuales).")
+
+
+if __name__ == "__main__":
+    main()

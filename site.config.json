@@ -1,0 +1,22 @@
+{
+  "nombre": "Preciazo",
+  "lema": "Las mejores ofertas en electrodomésticos y hogar de Chile",
+  "descripcion": "Comparamos precios de electrodomésticos, tecnología y hogar en las principales tiendas de Chile para que encuentres la mejor oferta en segundos.",
+  "url": "https://nicolasarenas7.github.io/preciazo",
+  "contacto": "contacto@tudominio.cl",
+  "modoDemo": false,
+  "adsense": {
+    "client": "",
+    "mostrarEspacios": false,
+    "slots": { "superior": "", "listado": "", "producto": "", "guia": "" }
+  },
+  "categorias": [
+    { "slug": "televisores", "nombre": "Televisores", "emoji": "📺", "tono": 250 },
+    { "slug": "refrigeracion", "nombre": "Refrigeración", "emoji": "🧊", "tono": 195 },
+    { "slug": "lavado", "nombre": "Lavado y secado", "emoji": "🧺", "tono": 170 },
+    { "slug": "cocina", "nombre": "Cocina", "emoji": "🍳", "tono": 35 },
+    { "slug": "climatizacion", "nombre": "Climatización", "emoji": "❄️", "tono": 215 },
+    { "slug": "aseo", "nombre": "Aseo del hogar", "emoji": "🧹", "tono": 130 },
+    { "slug": "tecnologia", "nombre": "Tecnología", "emoji": "💻", "tono": 285 }
+  ]
+}
