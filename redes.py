@@ -166,7 +166,7 @@ h1{{font-weight:700;font-size:44px;line-height:1.12;letter-spacing:-.02em;margin
   margin-bottom:10px}}
 footer{{display:flex;justify-content:space-between;align-items:center;background:#f0401f;color:#fff;
   margin:0 -56px -56px;padding:30px 56px;font-weight:700;font-size:32px}}
-footer small{{font-weight:500;font-size:24px;opacity:.9}}
+footer small{{flex:none;white-space:nowrap;font-weight:500;font-size:24px;opacity:.9}}
 </style></head><body>
 <header><div class="logo"><i>%</i>{esc(cfg["nombre"])}</div><div class="dia">Oferta del día · {dia}</div></header>
 <div class="media">{media}<div class="badge">-{p["dcto"]}%</div></div>
