@@ -1,0 +1,28 @@
+[
+  {
+    "slug": "como-saber-si-una-oferta-es-real",
+    "titulo": "Cómo saber si una oferta es real",
+    "resumen": "Cinco comprobaciones rápidas antes de pagar, para no caer en descuentos inflados.",
+    "emoji": "🔎",
+    "secciones": [
+      { "h": "Compara el precio entre tiendas", "p": "Un descuento del 50 % no significa nada si otra tienda vende el mismo producto más barato sin promoción. Mira siempre el precio final en al menos tres tiendas antes de decidir: lo que importa es cuánto pagas, no el porcentaje tachado." },
+      { "h": "Desconfía del precio normal", "p": "El precio de referencia lo define cada tienda y a veces se sube pocos días antes de un evento para que el descuento parezca mayor. Si puedes, revisa cuánto costaba el producto semanas atrás." },
+      { "h": "Fíjate en el modelo exacto", "p": "Dos televisores casi iguales pueden diferir en una letra del código y en varias prestaciones. Compara el código de modelo completo, no solo la marca y el tamaño." },
+      { "h": "Suma el despacho y el medio de pago", "p": "Muchas ofertas exigen la tarjeta de la tienda o cobran un despacho alto a regiones. Calcula el total con el medio de pago que realmente vas a usar." },
+      { "h": "Revisa garantía y devolución", "p": "En Chile tienes garantía legal de seis meses para productos nuevos. Confirma quién vende el producto, sobre todo en marketplaces, y cuál es la política de cambios." }
+    ]
+  },
+  {
+    "slug": "como-elegir-un-refrigerador-eficiente",
+    "titulo": "Cómo elegir un refrigerador eficiente",
+    "resumen": "Capacidad, tipo de frío y consumo: lo que de verdad pesa en la cuenta de la luz.",
+    "emoji": "🧊",
+    "secciones": [
+      { "h": "Calcula la capacidad que necesitas", "p": "Como referencia, una o dos personas suelen arreglárselas con 200 a 280 litros; una familia de cuatro, con 350 a 450 litros. Un refrigerador demasiado grande gasta energía enfriando espacio vacío." },
+      { "h": "Frío directo o No Frost", "p": "El frío directo es más barato y consume menos, pero forma hielo y hay que descongelarlo. El No Frost distribuye el frío con ventilador, no forma escarcha y mantiene la temperatura más pareja." },
+      { "h": "Lee la etiqueta de eficiencia", "p": "La etiqueta indica el consumo mensual en kWh. Multiplícalo por el valor del kWh de tu boleta y sabrás cuánto te costará al mes: en diez años de uso, esa diferencia puede superar la del precio de compra." },
+      { "h": "Motor inverter", "p": "Los compresores inverter regulan su velocidad en vez de encenderse y apagarse, por lo que son más silenciosos y suelen consumir menos. Normalmente compensan el mayor precio inicial." },
+      { "h": "Mide antes de comprar", "p": "Mide el espacio, las puertas por donde debe pasar y deja unos centímetros libres detrás y a los lados para la ventilación." }
+    ]
+  }
+]

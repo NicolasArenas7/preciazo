@@ -1,0 +1,17 @@
+[
+  { "consulta": "smart tv 55", "categoria": "televisores", "emoji": "📺" },
+  { "consulta": "smart tv 65", "categoria": "televisores", "emoji": "📺" },
+  { "consulta": "refrigerador no frost", "categoria": "refrigeracion", "emoji": "🧊" },
+  { "consulta": "refrigerador side by side", "categoria": "refrigeracion", "emoji": "🧊" },
+  { "consulta": "lavadora carga frontal", "categoria": "lavado", "emoji": "🧺" },
+  { "consulta": "lavadora secadora", "categoria": "lavado", "emoji": "🧺" },
+  { "consulta": "freidora de aire", "categoria": "cocina", "emoji": "🍟" },
+  { "consulta": "microondas", "categoria": "cocina", "emoji": "🍲" },
+  { "consulta": "hervidor electrico", "categoria": "cocina", "emoji": "☕" },
+  { "consulta": "aire acondicionado split", "categoria": "climatizacion", "emoji": "❄️" },
+  { "consulta": "ventilador pedestal", "categoria": "climatizacion", "emoji": "🌬️" },
+  { "consulta": "aspiradora robot", "categoria": "aseo", "emoji": "🤖" },
+  { "consulta": "aspiradora inalambrica", "categoria": "aseo", "emoji": "🧹" },
+  { "consulta": "notebook", "categoria": "tecnologia", "emoji": "💻" },
+  { "consulta": "audifonos bluetooth", "categoria": "tecnologia", "emoji": "🎧" }
+]
