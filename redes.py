@@ -86,8 +86,17 @@ def elegir(productos, cuantas, historial):
     return elegidos
 
 
+FOTOS = {}
+
+
 def foto(p):
     """Descarga la foto en mayor tamaño y la devuelve lista para incrustar."""
+    if p["id"] not in FOTOS:
+        FOTOS[p["id"]] = bajar_foto(p)
+    return FOTOS[p["id"]]
+
+
+def bajar_foto(p):
     url = p.get("imagen")
     if not url:
         return ""
@@ -177,14 +186,14 @@ footer small{{flex:none;white-space:nowrap;font-weight:500;font-size:24px;opacit
 </body></html>"""
 
 
-def dibujar(html_path, png_path):
+def dibujar(html_path, png_path, alto=1350):
     chrome = next((c for c in CHROME if Path(c).exists()), None)
     if not chrome:
         return False
     with tempfile.TemporaryDirectory() as perfil:
         orden = [
             chrome, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-first-run",
-            "--force-device-scale-factor=1", "--window-size=1080,1350", "--virtual-time-budget=8000",
+            "--force-device-scale-factor=1", "--window-size=1080," + str(alto), "--virtual-time-budget=8000",
             "--user-data-dir=" + perfil, "--screenshot=" + str(png_path), html_path.as_uri(),
         ]
         try:
@@ -194,15 +203,108 @@ def dibujar(html_path, png_path):
     return png_path.exists()
 
 
+ESTILO_VIDEO = """
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:"Bricolage Grotesque","Arial Black",Arial,sans-serif;color:#17151f;background:#f6f3ec;
+  padding:250px 90px 430px;display:flex;flex-direction:column;justify-content:center;gap:44px}
+.oscuro{background:#17151f;color:#f4f1ea}
+.naranja{background:#f0401f;color:#fff}
+.logo{position:absolute;top:150px;left:90px;display:flex;align-items:center;gap:16px;font-weight:800;font-size:46px;letter-spacing:-.03em}
+.logo i{display:grid;place-items:center;width:62px;height:62px;border-radius:18px;background:#f0401f;color:#fff;font-style:normal;font-size:38px;rotate:-8deg}
+.naranja .logo i{background:#fff;color:#f0401f}
+.sobre{font-weight:700;font-size:38px;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.giga{font-weight:800;font-size:330px;line-height:.85;letter-spacing:-.06em;color:#d6fb41}
+h1{font-weight:800;font-size:92px;line-height:1.02;letter-spacing:-.035em}
+h2{font-weight:700;font-size:54px;line-height:1.12;letter-spacing:-.02em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.caja{position:relative;background:#fff;border-radius:52px;height:800px;flex:none;box-shadow:0 24px 60px -28px rgb(23 21 31/.35)}
+.caja img{position:absolute;inset:7%;width:86%;height:86%;object-fit:contain}
+.caja .emoji{position:absolute;inset:0;display:grid;place-items:center;font-size:340px}
+.badge{position:absolute;top:-30px;right:-24px;background:#d6fb41;color:#1c2400;font-weight:800;font-size:120px;line-height:1;padding:24px 36px;border-radius:42px;rotate:6deg;letter-spacing:-.04em}
+.antes{font-weight:500;font-size:52px;opacity:.7;text-decoration:line-through}
+.precio{font-weight:800;font-size:196px;line-height:.9;letter-spacing:-.05em}
+.pildora{align-self:flex-start;background:#d6fb41;color:#1c2400;font-weight:700;font-size:46px;padding:22px 38px;border-radius:99px}
+.fila{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:34px;padding:38px 44px;font-weight:700;font-size:54px}
+.fila b{font-weight:800;letter-spacing:-.03em}
+.fila.mejor{background:#17151f;color:#fff}
+.fila.mejor small{display:block;font-size:30px;font-weight:700;color:#d6fb41;letter-spacing:.06em;text-transform:uppercase}
+.nota{font-weight:500;font-size:34px;opacity:.75;line-height:1.3}
+"""
+FUENTE = '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=block" rel="stylesheet">'
+
+
+def escenas(p):
+    """Las cinco pantallas del video (1080 x 1920) y cuántos segundos dura cada una.
+
+    El contenido queda lejos de los bordes, donde TikTok e Instagram ponen sus botones.
+    """
+    src = foto(p)
+    media = f'<img src="{src}" alt="">' if src else f'<span class="emoji">{p["emoji"]}</span>'
+    t = tiendas[p["mejor"]["tienda"]]["nombre"]
+    dia = f"{HOY.day} {MESES[HOY.month - 1]}"
+    logo = f'<div class="logo"><i>%</i>{esc(cfg["nombre"])}</div>'
+    filas = ""
+    for i, o in enumerate(p["ofertas"][:4]):
+        nombre = esc(tiendas[o["tienda"]]["nombre"])
+        if i == 0:
+            filas += f'<div class="fila mejor"><span><small>Mejor precio</small>{nombre}</span><b>{clp(o["precio"])}</b></div>'
+        else:
+            filas += f'<div class="fila"><span>{nombre}</span><b>{clp(o["precio"])}</b></div>'
+    n = len(p["ofertas"])
+    cuerpos = [
+        ("oscuro", f'<div class="sobre">Oferta del día · {dia}</div><div class="giga">-{p["dcto"]}%</div><h1>en {esc(p["marca"])}</h1>', 1.8),
+        ("", f'<div class="caja">{media}<div class="badge">-{p["dcto"]}%</div></div><h2>{esc(p["nombre"])}</h2>', 2.8),
+        ("naranja", f'<div class="antes">Precio normal {clp(p["normal"])}</div><div class="sobre">Hoy</div><div class="precio">{clp(p["mejor"]["precio"])}</div><div class="pildora">en {esc(t)}</div>', 2.8),
+        ("", f'<h1>Lo comparamos en {n} tiendas</h1>{filas}<div class="nota">Precios con cualquier medio de pago.</div>', 3.2),
+        ("oscuro", f'<h1>Compara antes de comprar</h1><div class="pildora">Link en el perfil 👆</div><div class="nota">{esc(DOMINIO)}<br>Precio visto el {HOY.strftime("%d-%m-%Y")}. Puede cambiar o agotarse.</div>', 2.6),
+    ]
+    return [
+        (f'<!doctype html><html lang="es"><head><meta charset="utf-8">{FUENTE}<style>{ESTILO_VIDEO}</style></head><body class="{clase}">{logo}{cuerpo}</body></html>', dur)
+        for clase, cuerpo, dur in cuerpos
+    ]
+
+
+def armador():
+    """Compila video.swift la primera vez (o si cambió). Devuelve la ruta o None."""
+    fuente, binario = RAIZ / "video.swift", REDES / ".video"
+    if not fuente.exists() or not shutil.which("swiftc"):
+        return None
+    if not binario.exists() or binario.stat().st_mtime < fuente.stat().st_mtime:
+        r = subprocess.run(["swiftc", "-O", "-swift-version", "5", str(fuente), "-o", str(binario)], capture_output=True, text=True)
+        if r.returncode != 0:
+            print("  No se pudo compilar video.swift: " + r.stderr.strip()[-300:])
+            return None
+    return binario
+
+
+def hacer_video(p, n, carpeta, tmp, binario):
+    """Dibuja las escenas y las une en un MP4 vertical sin sonido."""
+    orden = [str(binario), str(carpeta / f"{n}-{p['id']}.mp4")]
+    for k, (pagina, dur) in enumerate(escenas(p), 1):
+        fuente = Path(tmp) / f"{n}-escena{k}.html"
+        png = Path(tmp) / f"{n}-escena{k}.png"
+        fuente.write_text(pagina, encoding="utf-8")
+        if not dibujar(fuente, png, alto=1920):
+            return ""
+        orden += [str(png), str(dur)]
+    r = subprocess.run(orden, capture_output=True, text=True, timeout=180)
+    if r.returncode != 0:
+        print("  No se pudo armar el video: " + r.stderr.strip()[-300:])
+        return ""
+    return Path(orden[1]).name
+
+
 def visor(carpeta, posts):
     """Página local para ver las imágenes y copiar los textos con un clic."""
     bloques = []
-    for n, (p, txt, img) in enumerate(posts, 1):
+    for n, (p, txt, img, vid) in enumerate(posts, 1):
         if img:
             cuadro = f'<a href="{carpeta.name}/{img}" download><img src="{carpeta.name}/{img}" alt=""></a>'
         else:
             cuadro = '<p class="falta">Sin imagen: no se encontró Google Chrome.</p>'
-        bloques.append(f"""<article>{cuadro}<div><h2>{n}. {esc(p["nombre"])}</h2>
+        if vid:
+            cuadro += f'<video src="{carpeta.name}/{vid}" controls muted loop playsinline></video><a class="bajar" href="{carpeta.name}/{vid}" download>Descargar video</a>'
+        bloques.append(f"""<article><div class="medios">{cuadro}</div><div><h2>{n}. {esc(p["nombre"])}</h2>
 <textarea readonly rows="12">{esc(txt)}</textarea>
 <button type="button">Copiar texto</button></div></article>""")
     pagina = f"""<!doctype html><html lang="es"><head><meta charset="utf-8">
@@ -210,13 +312,15 @@ def visor(carpeta, posts):
 <style>
 body{{font:16px/1.5 system-ui,sans-serif;background:#f6f3ec;color:#17151f;max-width:900px;margin:0 auto;padding:24px}}
 h1{{font-size:26px}} p{{color:#686475}} article{{display:flex;gap:20px;flex-wrap:wrap;background:#fff;
-border-radius:16px;padding:16px;margin:20px 0}} img{{width:260px;border-radius:10px;display:block}}
-article div{{flex:1;min-width:260px}} h2{{font-size:17px;margin:0 0 8px}}
+border-radius:16px;padding:16px;margin:20px 0}} img,video{{width:200px;border-radius:10px;display:block}}
+.medios{{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-start;flex:none}} .bajar{{align-self:flex-end;font-size:14px;color:#f0401f}}
+article>div:last-child{{flex:1;min-width:260px}} h2{{font-size:17px;margin:0 0 8px}}
 textarea{{width:100%;font:14px/1.45 system-ui,sans-serif;border:1px solid #e4dfd3;border-radius:10px;padding:10px;resize:vertical}}
 button{{margin-top:8px;background:#f0401f;color:#fff;border:0;border-radius:10px;padding:10px 16px;font:700 14px system-ui;cursor:pointer}}
 </style></head><body>
 <h1>Publicaciones del {HOY.strftime("%d-%m-%Y")}</h1>
-<p>Haz clic en una imagen para descargarla y usa el botón para copiar su texto. En Instagram y TikTok los
+<p>Haz clic en una imagen para descargarla y usa el botón para copiar su texto. Los videos no tienen sonido:
+agrégales música desde TikTok o Instagram al subirlos. En Instagram y TikTok los
 enlaces del texto no se pueden abrir: pon la dirección del sitio en tu perfil.</p>
 {"".join(bloques)}
 <script>
@@ -241,6 +345,9 @@ def main():
         shutil.rmtree(carpeta)
     carpeta.mkdir()
     posts, textos = [], []
+    binario = armador()
+    if not binario:
+        print("  Sin videos: falta video.swift o el compilador swiftc (solo macOS).")
     with tempfile.TemporaryDirectory() as tmp:
         for n, p in enumerate(elegidos, 1):
             txt = texto(p)
@@ -248,9 +355,10 @@ def main():
             fuente.write_text(tarjeta(p, n, len(elegidos)), encoding="utf-8")
             nombre = f"{n}-{p['id']}.png"
             ok = dibujar(fuente, carpeta / nombre)
-            posts.append((p, txt, nombre if ok else ""))
+            vid = hacer_video(p, n, carpeta, tmp, binario) if binario else ""
+            posts.append((p, txt, nombre if ok else "", vid))
             textos.append(f"===== {n}. {nombre} =====\n{txt}\n")
-            print(f"  {n}. -{p['dcto']}%  {p['nombre'][:60]}" + ("" if ok else "  (sin imagen)"))
+            print(f"  {n}. -{p['dcto']}%  {p['nombre'][:60]}" + ("" if ok else "  (sin imagen)") + ("" if vid else "  (sin video)"))
     (carpeta / "textos.txt").write_text("\n".join(textos), encoding="utf-8")
     visor(carpeta, posts)
 
@@ -258,7 +366,8 @@ def main():
     historial = [h for h in historial if h["fecha"] != hoy] + [{"fecha": hoy, "id": p["id"]} for p in elegidos]
     HISTORIAL.write_text(json.dumps(historial[-400:], ensure_ascii=False, indent=1), encoding="utf-8")
     hechas = sum(1 for x in posts if x[2])
-    print(f"Listo: {len(posts)} publicaciones ({hechas} con imagen) → redes/{carpeta.name}/  ·  abre redes/index.html")
+    videos = sum(1 for x in posts if x[3])
+    print(f"Listo: {len(posts)} publicaciones ({hechas} con imagen, {videos} con video) → redes/{carpeta.name}/  ·  abre redes/index.html")
     if not hechas:
         print("AVISO: no se pudo dibujar ninguna imagen. Revisa que Google Chrome esté instalado.")
 
