@@ -41,6 +41,10 @@ def clp(n):
 
 
 # ---------- Datos ----------
+# Enlaces de afiliado a tiendas cuyo precio no revisamos (p. ej. Mercado Libre):
+# data/afiliados.json = {id de producto: [{"tienda": ..., "url": ...}]}. Se muestran sin precio.
+afiliados = leer("data/afiliados.json") if (RAIZ / "data/afiliados.json").exists() else {}
+
 productos = []
 for p in leer("data/productos.json"):
     if p["categoria"] not in cats:
@@ -377,6 +381,13 @@ for p in productos:
         {nota}
         <strong>{clp(o['precio'])}</strong>
         <a class="btn{'' if i == 0 else ' btn-sec'}" href="{esc(o['href'])}" {EXT}>Ir a la tienda <span aria-hidden="true">↗</span></a></li>"""
+        for x in afiliados.get(p["id"], []):
+            t = tiendas[x["tienda"]]
+            filas += f"""<li class="oferta">
+        <span class="tienda"><i style="background:{t['color']}"></i>{esc(t['nombre'])} <small class="pago">enlace de afiliado</small></span>
+        <span class="dif">No revisamos este precio</span>
+        <strong class="sin-precio">Ver en la tienda</strong>
+        <a class="btn btn-sec" href="{esc(x['url'])}" {EXT}>Ver precio <span aria-hidden="true">↗</span></a></li>"""
         specs = "".join(f"<div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>" for k, v in p.get("specs", {}).items())
         rel = [x for x in productos if x["categoria"] == p["categoria"] and x["id"] != p["id"]][:4]
         rel_html = ""

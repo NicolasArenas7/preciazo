@@ -275,8 +275,10 @@ def a_producto(clave, grupo, consulta):
     if clave not in plano(nombre):
         nombre += " " + clave
     specs = next((a["specs"] for a in grupo if a.get("specs")), {}) or {"Modelo": clave}
+    # El mismo modelo se vende en varios tamaños (televisores, monitores): cada tamaño es una ficha distinta.
+    tam = next((pulgadas(a) for a in grupo if pulgadas(a)), None)
     return {
-        "id": slug(f"{marca}-{clave}"), "auto": True, "nombre": nombre, "marca": marca or "Otras marcas",
+        "id": slug(f"{marca}-{clave}" + (f"-{tam}" if tam and tam not in clave else "")), "auto": True, "nombre": nombre, "marca": marca or "Otras marcas",
         "modelo": clave, "categoria": consulta["categoria"], "emoji": consulta["emoji"],
         # La foto se enlaza desde el servidor de la tienda; no se copia al sitio.
         "imagen": next((por_tienda[t]["imagen"] for t in ("falabella", "sodimac", "paris", "wei", "bip") if t in por_tienda and por_tienda[t].get("imagen")), ""),
