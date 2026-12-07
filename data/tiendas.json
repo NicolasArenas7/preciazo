@@ -1,8 +1,10 @@
 {
-  "falabella": { "nombre": "Falabella", "color": "#aad500", "buscar": "https://www.falabella.com/falabella-cl/search?Ntt={q}" },
-  "ripley": { "nombre": "Ripley", "color": "#7b2d8e", "buscar": "https://simple.ripley.cl/search/{q}" },
-  "paris": { "nombre": "Paris", "color": "#00a3e0", "buscar": "https://www.paris.cl/search/?q={q}" },
-  "mercadolibre": { "nombre": "Mercado Libre", "color": "#ffe600", "buscar": "https://listado.mercadolibre.cl/{q}" },
-  "sodimac": { "nombre": "Sodimac", "color": "#0072ce", "buscar": "https://www.sodimac.cl/sodimac-cl/search?Ntt={q}" },
-  "hites": { "nombre": "Hites", "color": "#e4002b", "buscar": "https://www.hites.com/search/?q={q}" }
+  "falabella": {"nombre": "Falabella", "color": "#aad500", "buscar": "https://www.falabella.com/falabella-cl/search?Ntt={q}"},
+  "ripley": {"nombre": "Ripley", "color": "#7b2d8e", "buscar": "https://simple.ripley.cl/search/{q}"},
+  "paris": {"nombre": "Paris", "color": "#00a3e0", "buscar": "https://www.paris.cl/search/?q={q}"},
+  "mercadolibre": {"nombre": "Mercado Libre", "color": "#ffe600", "buscar": "https://listado.mercadolibre.cl/{q}"},
+  "sodimac": {"nombre": "Sodimac", "color": "#0072ce", "buscar": "https://www.sodimac.cl/sodimac-cl/search?Ntt={q}"},
+  "hites": {"nombre": "Hites", "color": "#e4002b", "buscar": "https://www.hites.com/search/?q={q}"},
+  "wei": {"nombre": "Wei", "color": "#7e57c2", "buscar": "https://www.wei.cl/", "nota": "pagando con transferencia"},
+  "bip": {"nombre": "BIP", "color": "#f5a623", "buscar": "https://bip.cl/", "nota": "pagando con efectivo o transferencia"}
 }
