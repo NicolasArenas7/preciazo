@@ -213,6 +213,12 @@ def pagina(ruta, titulo, desc, cuerpo, jsonld=None, r=None, indexar=True):
         f'<a href="{r}categoria/{c["slug"]}.html"><span aria-hidden="true">{c["emoji"]}</span> {esc(c["nombre"])}</a>'
         for c in cfg["categorias"]
     )
+    medidor = ""
+    if cfg.get("cloudflareAnalytics"):
+        medidor = (
+            "<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" "
+            "data-cf-beacon='{\"token\": \"" + esc(cfg["cloudflareAnalytics"]) + "\"}'></script>"
+        )
     adsense = ""
     if ads["client"]:
         adsense = (
@@ -245,6 +251,7 @@ def pagina(ruta, titulo, desc, cuerpo, jsonld=None, r=None, indexar=True):
 <link rel="stylesheet" href="{r}assets/styles.css">
 {TEMA_JS}
 {adsense}
+{medidor}
 {ld}
 </head>
 <body>
@@ -488,6 +495,8 @@ ESTATICAS = {
 <p>{N} no pide registro ni recopila datos personales de forma directa. Tu preferencia de tema y el aviso de cookies se guardan solo en tu navegador.</p>
 <h2>Publicidad de Google</h2>
 <p>Este sitio muestra anuncios mediante Google AdSense. Google y otros proveedores externos usan cookies para mostrar anuncios basados en tus visitas anteriores a este y a otros sitios web. Puedes desactivar la publicidad personalizada en la <a href="https://adssettings.google.com" target="_blank" rel="noopener">configuración de anuncios de Google</a> y conocer cómo usa Google la información en <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">esta página</a>.</p>
+<h2>Medición de visitas</h2>
+<p>Contamos las visitas con Cloudflare Web Analytics, que no usa cookies ni identifica a cada visitante: solo registra datos agregados, como qué páginas se ven y desde qué sitio llegan las visitas.</p>
 <h2>Enlaces a tiendas</h2>
 <p>Al hacer clic en una oferta sales de {N} y se aplica la política de privacidad de la tienda. Algunos enlaces pueden incluir un identificador de afiliado.</p>
 <h2>Contacto</h2>

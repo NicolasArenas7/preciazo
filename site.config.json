@@ -5,6 +5,7 @@
   "url": "https://www.preciazo.cl",
   "contacto": "contactopreciazocl@gmail.com",
   "modoDemo": false,
+  "cloudflareAnalytics": "4f8f38e858694132a757a546729a70e3",
   "adsense": {
     "client": "ca-pub-1397010816609737",
     "mostrarEspacios": false,
