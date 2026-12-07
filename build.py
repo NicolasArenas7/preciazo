@@ -526,6 +526,8 @@ urls = "".join(
 (DIST / "sitemap.xml").write_text(
     f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>', encoding="utf-8"
 )
+if cfg.get("googleVerificacion"):
+    (DIST / cfg["googleVerificacion"]).write_text("google-site-verification: " + cfg["googleVerificacion"], encoding="utf-8")
 (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
 if ads["client"]:
     (DIST / "ads.txt").write_text(f"google.com, {ads['client'].replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
