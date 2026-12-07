@@ -208,3 +208,6 @@ section { display: grid; gap: 18px; }
 .hist-svg { display: block; width: 100%; height: 120px; }
 .hist-svg polyline { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .hist .visto { margin: 0; }
+
+.oferta .pago{display:block;font-size:.72rem;font-weight:500;opacity:.7;margin-top:2px}
+.precio-pago{font-size:.8rem;opacity:.75;margin:.25rem 0 0}
