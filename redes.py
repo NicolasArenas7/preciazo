@@ -70,10 +70,18 @@ def cargar():
     return sorted(lista, key=lambda p: -p["dcto"])
 
 
+# Tiendas cuyo precio exige efectivo o transferencia: no se usan en publicaciones,
+# porque las imágenes dicen "precios con cualquier medio de pago".
+CON_NOTA = {k for k, v in json.loads((RAIZ / "data/tiendas.json").read_text(encoding="utf-8")).items() if v.get("nota")}
+
+
 def elegir(productos, cuantas, historial):
     limite = (HOY - datetime.timedelta(days=DIAS_SIN_REPETIR)).isoformat()
     recientes = {h["id"] for h in historial if limite <= h["fecha"] < HOY.isoformat()}
-    candidatos = [p for p in productos if p["dcto"] >= DCTO_MINIMO and p["id"] not in recientes]
+    candidatos = [
+        p for p in productos
+        if p["dcto"] >= DCTO_MINIMO and p["id"] not in recientes and not any(o["tienda"] in CON_NOTA for o in p["ofertas"])
+    ]
     elegidos, usadas = [], set()
     # Primero una por categoría, para que el día no sea solo televisores.
     for p in candidatos:

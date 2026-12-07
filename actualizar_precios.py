@@ -11,6 +11,7 @@ tienda, reconoce el mismo modelo en dos o más tiendas y guarda sus precios.
 Uso:  python3 actualizar_precios.py && python3 build.py
 """
 import datetime
+import html
 import json
 import re
 import time
@@ -138,14 +139,49 @@ def paris(q):
                 yield dict(tienda="paris", nombre=it.get("name", ""), marca=(it.get("brand") or {}).get("name", ""), url=it["url"], precio=precio, normal=None, imagen=foto(it.get("image")))
 
 
+# ---------- Tiendas de computación: se lee el listado de una categoría, no la búsqueda ----------
+# Su precio de listado es el de efectivo o transferencia; el sitio lo avisa junto al precio.
+def _texto(x):
+    return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", x))).strip()
+
+
+def wei(url):
+    h = bajar(url + "?view=icon&perpage=40&page=0&order=disponibilidad")
+    for b in (h or "").split('class="box-producto"')[1:]:
+        m = re.search(r'class="box-name">\s*<a href="([^"]+)">\s*(?:<span>(.*?)</span>\s*-)?(.*?)</a>', b, re.S)
+        precio = re.search(r'class="box-price">.*?\$\s*([\d.]+)', b, re.S)
+        img = re.search(r'<img src="([^"?]+)', b)
+        if not m or not precio or not re.search(r"\d+\s+unidad", b):
+            continue  # sin stock o sin precio
+        marca = _texto(m.group(2) or "")
+        nombre = _texto(m.group(3))
+        if marca and nombre.upper().startswith(marca.upper() + " - "):
+            nombre = nombre[len(marca) + 3:]
+        yield dict(tienda="wei", nombre=nombre, marca=marca, url=m.group(1), precio=numero(precio.group(1)), normal=None, imagen=img.group(1) if img else "")
+
+
+def bip(url):
+    h = bajar(url)
+    partes = (h or "").split('class="product-details"')
+    for antes, b in zip(partes, partes[1:]):
+        m = re.search(r'<a href="(https://bip\.cl/[^"]+)"[^>]*>\s*<h5[^>]*>(.*?)</h5>', b, re.S)
+        precio = re.search(r'<h3 class="theme-color">\s*\$\s*([\d.]+)', b)
+        marca = re.search(r'<span class="font-light grid-content">(.*?)</span>', b, re.S)
+        if not m or not precio or "Disponible" not in b.split("</h3>", 1)[-1][:200]:
+            continue
+        img = re.findall(r'<img[^>]*src="(https://[^"]+)"', antes)
+        yield dict(tienda="bip", nombre=_texto(m.group(2)), marca=_texto(marca.group(1)) if marca else "", url=m.group(1), precio=numero(precio.group(1)), normal=None, imagen=img[-1] if img else "")
+
+
 TIENDAS = [falabella, paris, sodimac]
+LISTADOS = {"wei": wei, "bip": bip}  # en data/consultas.json: "wei": [direcciones de categoría]
 
 # ---------- Reconocer el mismo modelo en distintas tiendas ----------
-UNIDAD = re.compile(r"^\d+(GB|TB|MB|MHZ|MTS?|MBPS|DPI|PPM|RMS|LTS|BTU|KG|LT|LITRO|RPM|MAH|HZ|CM|MM|ML|PULG|WATT|MP|GR|PCS|PZ|UHD|FHD|HD|IN|QLED|OLED|LED|PA|KPA|W|V|HRS?|H)\w*$")
+UNIDAD = re.compile(r"^\d+(BIT|GHZ|CORE|TOPS|PLUS|NM|PIN|RGB|GB|TB|MB|MHZ|MTS?|MBPS|DPI|PPM|RMS|LTS|BTU|KG|LT|LITRO|RPM|MAH|HZ|CM|MM|ML|PULG|WATT|MP|GR|PCS|PZ|UHD|FHD|HD|IN|QLED|OLED|LED|PA|KPA|W|V|HRS?|H)\w*$")
 
 
 # Nombres de chip, zócalo o chipset: los comparten productos distintos, no identifican un modelo.
-GENERICO = re.compile(r"^(RTX|GTX|RX|LGA|AM)\d+\w*$|^[ABHXZ]\d{3}M?$|^DDR\d")
+GENERICO = re.compile(r"^(RTX|GTX|RX|LGA|AM|USB|WIFI|PCIE|SATA|GEN|GDDR|DDR|ATX|HDMI|DP|CL|RJ)\d+\w*$|^[ABHXZ]\d{3}[A-Z]{0,2}$|^(I[3579]|R[3579]|M2)\d+\w*$|^\d{4}(XT|TI|KF)\w*$|^GT(710|730|1030)$")
 # Artículos que no son el producto nuevo.
 DESCARTE = re.compile(r"open\s*box|reacondicionad|refurbished|usad[oa]\b|segunda mano", re.I)
 
@@ -158,7 +194,7 @@ def plano(s):
 def es_modelo(k):
     return (
         5 <= len(k) <= 20 and sum(c.isdigit() for c in k) >= 2 and sum(c.isalpha() for c in k) >= 2
-        and not UNIDAD.match(k) and not GENERICO.match(k) and not re.match(r"^\d+X\d+", k)
+        and not UNIDAD.match(k) and not GENERICO.match(k) and not re.match(r"^\d+X(\d|DDR|USB|SATA|M2|HDMI|DP)", k)
     )
 
 
@@ -185,6 +221,17 @@ def pulgadas(art):
     return m.group(1) if m else None
 
 
+def capacidades(art):
+    """Capacidades que nombra el artículo ("16GB", "1TB"), para no unir versiones distintas."""
+    return {m.group(1) + m.group(2).upper() for m in re.finditer(r"(\d+)\s?(GB|TB)\b", art["nombre"], re.I)}
+
+
+def misma_capacidad(g):
+    caps = [capacidades(a) for a in g]
+    caps = [c for c in caps if c]
+    return all(a & b for i, a in enumerate(caps) for b in caps[i + 1:])
+
+
 def agrupar(articulos):
     por_clave = {}
     for a in articulos:
@@ -203,7 +250,7 @@ def agrupar(articulos):
         marcas = {plano(a["marca"]) for a in g if a["marca"]}
         precios = [a["precio"] for a in g]
         tamanos = {pulgadas(a) for a in g} - {None}
-        if len(g) < 2 or len(marcas) > 1 or len(tamanos) > 1 or max(precios) > MAX_RAZON * min(precios):
+        if len(g) < 2 or len(marcas) > 1 or len(tamanos) > 1 or not misma_capacidad(g) or max(precios) > MAX_RAZON * min(precios):
             continue
         usados.update(id(a) for a in g)
         grupos.append((clave, g))
@@ -232,8 +279,9 @@ def a_producto(clave, grupo, consulta):
         "id": slug(f"{marca}-{clave}"), "auto": True, "nombre": nombre, "marca": marca or "Otras marcas",
         "modelo": clave, "categoria": consulta["categoria"], "emoji": consulta["emoji"],
         # La foto se enlaza desde el servidor de la tienda; no se copia al sitio.
-        "imagen": next((por_tienda[t]["imagen"] for t in ("falabella", "sodimac", "paris") if t in por_tienda and por_tienda[t].get("imagen")), ""),
-        "precioNormal": max([a["normal"] or 0 for a in grupo] + [a["precio"] for a in grupo]),
+        "imagen": next((por_tienda[t]["imagen"] for t in ("falabella", "sodimac", "paris", "wei", "bip") if t in por_tienda and por_tienda[t].get("imagen")), ""),
+        # Precio normal: solo el que informa alguna tienda. El precio más alto de otra tienda no cuenta como "normal".
+        "precioNormal": max([a["normal"] or 0 for a in grupo] + [min(a["precio"] for a in grupo)]),
         "actualizado": datetime.date.today().isoformat(), "specs": specs,
         "ofertas": [{"tienda": a["tienda"], "precio": a["precio"], "url": a["url"]} for a in sorted(grupo, key=lambda a: a["precio"])],
     }
@@ -264,6 +312,11 @@ def main():
             encontrados = list(tienda(c["consulta"]))
             articulos += encontrados
             print(f"{c['consulta']:28} {tienda.__name__:10} {len(encontrados):3} artículos")
+        for nombre, leer in LISTADOS.items():
+            encontrados = [a for url in c.get(nombre, []) for a in leer(url)]
+            if c.get(nombre):
+                articulos += encontrados
+                print(f"{c['consulta']:28} {nombre:10} {len(encontrados):3} artículos")
         productos = [a_producto(k, g, c) for k, g in agrupar(articulos)]
         productos.sort(key=lambda p: -(1 - p["ofertas"][0]["precio"] / p["precioNormal"]))
         for p in productos[:MAX_POR_CONSULTA]:

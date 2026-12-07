@@ -70,6 +70,11 @@ if not productos:
 TIENDAS_USADAS = len({o["tienda"] for p in productos for o in p["ofertas"]})
 
 
+def pago(o):
+    """Aviso cuando el precio de la tienda exige un medio de pago (efectivo o transferencia)."""
+    return f' <small class="pago">{esc(o["t"]["nota"])}</small>' if o["t"].get("nota") else ""
+
+
 def figura(p, clase="emoji"):
     """Foto del producto si existe; si no, el ícono de la categoría."""
     if p.get("imagen"):
@@ -368,7 +373,7 @@ for p in productos:
             dif = o["precio"] - m["precio"]
             nota = '<span class="tag-mejor">Mejor precio</span>' if i == 0 else f'<span class="dif">+{clp(dif)}</span>'
             filas += f"""<li class="oferta{' es-mejor' if i == 0 else ''}">
-        <span class="tienda"><i style="background:{o['t']['color']}"></i>{esc(o['t']['nombre'])}</span>
+        <span class="tienda"><i style="background:{o['t']['color']}"></i>{esc(o['t']['nombre'])}{pago(o)}</span>
         {nota}
         <strong>{clp(o['precio'])}</strong>
         <a class="btn{'' if i == 0 else ' btn-sec'}" href="{esc(o['href'])}" {EXT}>Ir a la tienda <span aria-hidden="true">↗</span></a></li>"""
@@ -388,7 +393,7 @@ for p in productos:
     <h1>{esc(p['nombre'])}</h1>
     <p class="lead">{esc(descripcion(p))}</p>
     <div class="prod-precio">
-      <div><small>Mejor precio en {esc(m['t']['nombre'])}</small><strong>{clp(m['precio'])}</strong><s>Normal {clp(p['normal'])}</s></div>
+      <div><small>Mejor precio en {esc(m['t']['nombre'])}</small><strong>{clp(m['precio'])}</strong><s>Normal {clp(p['normal'])}</s>{pago(m)}</div>
       <a class="btn btn-xl" href="{esc(m['href'])}" {EXT}>Ver oferta en {esc(m['t']['nombre'])} <span aria-hidden="true">↗</span></a>
     </div>
     {ahorro}
