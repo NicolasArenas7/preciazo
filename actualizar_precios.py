@@ -308,16 +308,19 @@ def main():
     archivo = RAIZ / "data/productos.json"
     manuales = [p for p in json.loads(archivo.read_text(encoding="utf-8")) if not p.get("auto")] if archivo.exists() else []
     nuevos = {}
+    vistos = {}
     for c in consultas:
         articulos = []
         for tienda in TIENDAS:
             encontrados = list(tienda(c["consulta"]))
             articulos += encontrados
+            vistos[tienda.__name__] = vistos.get(tienda.__name__, 0) + len(encontrados)
             print(f"{c['consulta']:28} {tienda.__name__:10} {len(encontrados):3} artículos")
         for nombre, leer in LISTADOS.items():
             encontrados = [a for url in c.get(nombre, []) for a in leer(url)]
             if c.get(nombre):
                 articulos += encontrados
+                vistos[nombre] = vistos.get(nombre, 0) + len(encontrados)
                 print(f"{c['consulta']:28} {nombre:10} {len(encontrados):3} artículos")
         productos = [a_producto(k, g, c) for k, g in agrupar(articulos)]
         productos.sort(key=lambda p: -(1 - p["ofertas"][0]["precio"] / p["precioNormal"]))
@@ -326,6 +329,11 @@ def main():
         print(f"{'':28} → {len(productos)} modelos en 2 o más tiendas")
     if not nuevos:
         raise SystemExit("No se encontró ningún producto: no se modifica data/productos.json")
+    previos = json.loads(archivo.read_text(encoding="utf-8")) if archivo.exists() else []
+    habia = {o["tienda"] for p in previos if p.get("auto") for o in p["ofertas"]}
+    mudas = sorted(t for t in habia if vistos.get(t, 0) == 0)
+    if mudas:
+        raise SystemExit(f"Sin respuesta de {', '.join(mudas)}: parece un bloqueo. No se modifica data/productos.json")
     antes = len(json.loads(archivo.read_text(encoding="utf-8"))) - len(manuales) if archivo.exists() else 0
     if len(nuevos) < antes / 2:
         raise SystemExit(f"Solo se encontraron {len(nuevos)} productos (había {antes}): parece un bloqueo o un cambio en una tienda. No se modifica data/productos.json")
