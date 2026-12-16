@@ -9,7 +9,7 @@
     "emoji": "📺",
     "imagen": "https://media.falabella.com/falabellaCL/153969064_01/w=480,h=480,fit=pad",
     "precioNormal": 562990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "U8500H"
     },
@@ -21,35 +21,89 @@
       },
       {
         "tienda": "paris",
-        "precio": 299990,
+        "precio": 319990,
         "url": "https://www.paris.cl/crystal-uhd-smart-tv-55-4k-uhd-vision-ai-u8500h-2026-control-por-voz-655358999.html"
       }
     ]
   },
   {
-    "id": "hisense-55q6qv",
+    "id": "samsung-u8000h-55",
     "auto": true,
-    "nombre": "Televisor Hisense 55\" Smart Tv QLED 4k 55Q6QV",
-    "marca": "Hisense",
-    "modelo": "55Q6QV",
+    "nombre": "LED Smart TV 55'' 4K Crystal UHD Vision AI U8000H 2026 Samsung",
+    "marca": "Samsung",
+    "modelo": "U8000H",
     "categoria": "televisores",
     "emoji": "📺",
-    "imagen": "https://media.falabella.com/falabellaCL/145544767_01/w=480,h=480,fit=pad",
-    "precioNormal": 399990,
-    "actualizado": "2026-12-15",
+    "imagen": "https://media.falabella.com/falabellaCL/153969121_01/w=480,h=480,fit=pad",
+    "precioNormal": 504990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "55Q6QV"
+      "Modelo": "U8000H"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 289990,
+        "url": "https://www.falabella.com/falabella-cl/product/153969119/55-crystal-uhd-u8000h-4k-samsung-smart-tv-2026"
+      },
+      {
+        "tienda": "paris",
+        "precio": 329990,
+        "url": "https://www.paris.cl/led-smart-tv-55-4k-crystal-uhd-vision-ai-u8000h-2026-477724999.html"
+      }
+    ]
+  },
+  {
+    "id": "samsung-qn70h-55",
+    "auto": true,
+    "nombre": "55\" Neo QLED QN70H 4K Vision AI Smart TV (2026) Samsung",
+    "marca": "Samsung",
+    "modelo": "QN70H",
+    "categoria": "televisores",
+    "emoji": "📺",
+    "imagen": "https://media.falabella.com/falabellaCL/80768190_1/w=480,h=480,fit=pad",
+    "precioNormal": 819990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "QN70H"
     },
     "ofertas": [
       {
         "tienda": "paris",
-        "precio": 289990,
-        "url": "https://www.paris.cl/televisor-hisense-55-smart-tv-qled-4k-55q6qv-MKC3IDH5AA.html"
+        "precio": 499990,
+        "url": "https://www.paris.cl/55-neo-qled-qn70h-4k-vision-ai-smart-tv-2026-MKNG1NKT6A.html"
       },
       {
         "tienda": "falabella",
+        "precio": 519990,
+        "url": "https://www.falabella.com/falabella-cl/product/80768190/55-neo-qled-qn70h-4k-samsung-vision-ai-smart-tv-2026-control-por-voz"
+      }
+    ]
+  },
+  {
+    "id": "caixun-c55k1fgq",
+    "auto": true,
+    "nombre": "Smart TV 55\" QLED Full HD Google TV Caixun C55K1FGQ",
+    "marca": "Caixun",
+    "modelo": "C55K1FGQ",
+    "categoria": "televisores",
+    "emoji": "📺",
+    "imagen": "https://media.falabella.com/falabellaCL/159824553_01/w=480,h=480,fit=pad",
+    "precioNormal": 439990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "C55K1FGQ"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
         "precio": 299990,
-        "url": "https://www.falabella.com/falabella-cl/product/145544766/QLED-55-55Q6QV-4K-SMART-TV"
+        "url": "https://www.falabella.com/falabella-cl/product/159824552/smart-tv-55-qled-full-hd-google-tv-caixun-c55k1fgq"
+      },
+      {
+        "tienda": "paris",
+        "precio": 299990,
+        "url": "https://www.paris.cl/smart-tv-55-qled-full-hd-google-tv-caixun-c55k1fgq-MK1NEI1X0B.html"
       }
     ]
   },
@@ -63,7 +117,7 @@
     "emoji": "📺",
     "imagen": "https://media.falabella.com/falabellaCL/156011255_01/w=480,h=480,fit=pad",
     "precioNormal": 349990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "U65AR"
     },
@@ -81,29 +135,29 @@
     ]
   },
   {
-    "id": "hisense-55u7esg",
+    "id": "hisense-55q6qv",
     "auto": true,
-    "nombre": "Mini LED Smart TV 55'' 4K UHD Google TV Gamer 144Hz 55U7ESG Hisense",
+    "nombre": "Televisor Hisense 55\" Smart Tv QLED 4k 55Q6QV",
     "marca": "Hisense",
-    "modelo": "55U7ESG",
+    "modelo": "55Q6QV",
     "categoria": "televisores",
     "emoji": "📺",
-    "imagen": "https://media.falabella.com/falabellaCL/80725430_1/w=480,h=480,fit=pad",
-    "precioNormal": 579990,
-    "actualizado": "2026-12-15",
+    "imagen": "https://media.falabella.com/falabellaCL/145544767_01/w=480,h=480,fit=pad",
+    "precioNormal": 399990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "55U7ESG"
+      "Modelo": "55Q6QV"
     },
     "ofertas": [
       {
-        "tienda": "paris",
-        "precio": 439990,
-        "url": "https://www.paris.cl/mini-led-smart-tv-55-4k-uhd-google-tv-gamer-144hz-55u7esg-441967999.html"
+        "tienda": "falabella",
+        "precio": 299990,
+        "url": "https://www.falabella.com/falabella-cl/product/145544766/QLED-55-55Q6QV-4K-SMART-TV"
       },
       {
-        "tienda": "falabella",
-        "precio": 459990,
-        "url": "https://www.falabella.com/falabella-cl/product/80725430/smart-tv-55-qled-mini-led-4k-uhd-google-tv-55u7esg-hisense"
+        "tienda": "paris",
+        "precio": 309990,
+        "url": "https://www.paris.cl/televisor-hisense-55-smart-tv-qled-4k-55q6qv-MKC3IDH5AA.html"
       }
     ]
   },
@@ -117,7 +171,7 @@
     "emoji": "📺",
     "imagen": "https://media.falabella.com/falabellaCL/80758775_1/w=480,h=480,fit=pad",
     "precioNormal": 429990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "QNED65"
     },
@@ -135,33 +189,6 @@
     ]
   },
   {
-    "id": "hisense-55qd68sg",
-    "auto": true,
-    "nombre": "QLED Smart TV 55'' 4K UHD Google Tv 55QD68SG Hisense",
-    "marca": "Hisense",
-    "modelo": "55QD68SG",
-    "categoria": "televisores",
-    "emoji": "📺",
-    "imagen": "https://media.falabella.com/falabellaCL/80748815_1/w=480,h=480,fit=pad",
-    "precioNormal": 409990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "55QD68SG"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 339990,
-        "url": "https://www.falabella.com/falabella-cl/product/80748815/smart-tv-55-hi-qled-4k-uhd-google-tv-55qd68sg-hisense"
-      },
-      {
-        "tienda": "paris",
-        "precio": 339990,
-        "url": "https://www.paris.cl/qled-smart-tv-55-4k-uhd-google-tv-55qd68sg-488459999.html"
-      }
-    ]
-  },
-  {
     "id": "master-g-mgg65ufk5",
     "auto": true,
     "nombre": "Smart TV Led 65\" Google TV 4K UHD Bluetooth MGG65UFK5 Master G",
@@ -171,7 +198,7 @@
     "emoji": "📺",
     "imagen": "https://media.falabella.com/falabellaCL/159775189_01/w=480,h=480,fit=pad",
     "precioNormal": 599990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MGG65UFK5"
     },
@@ -189,33 +216,6 @@
     ]
   },
   {
-    "id": "samsung-u8000h-65",
-    "auto": true,
-    "nombre": "65\" Crystal UHD U8000H 4K Samsung Vision AI Smart TV (2026)",
-    "marca": "Samsung",
-    "modelo": "U8000H",
-    "categoria": "televisores",
-    "emoji": "📺",
-    "imagen": "https://media.falabella.com/falabellaCL/153969231_01/w=480,h=480,fit=pad",
-    "precioNormal": 645990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "U8000H"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 439990,
-        "url": "https://www.falabella.com/falabella-cl/product/153969230/65-crystal-uhd-u8000h-4k-samsung-smart-tv-2026"
-      },
-      {
-        "tienda": "paris",
-        "precio": 439990,
-        "url": "https://www.paris.cl/65-crystal-uhd-u8000h-4k-samsung-vision-ai-smart-tv-2026-MKS0ZX8DVJ.html"
-      }
-    ]
-  },
-  {
     "id": "hisense-65q6qv",
     "auto": true,
     "nombre": "Televisor Hisense 65\" Smart Tv QLED 4k UHD 65Q6QV",
@@ -225,20 +225,47 @@
     "emoji": "📺",
     "imagen": "https://media.falabella.com/falabellaCL/145544769_01/w=480,h=480,fit=pad",
     "precioNormal": 579990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "65Q6QV"
     },
     "ofertas": [
       {
+        "tienda": "paris",
+        "precio": 399990,
+        "url": "https://www.paris.cl/televisor-hisense-65-smart-tv-qled-4k-uhd-65q6qv-MKVSA6H51Q.html"
+      },
+      {
         "tienda": "falabella",
         "precio": 429990,
         "url": "https://www.falabella.com/falabella-cl/product/145544768/QLED-65-65Q6QV-4K-SMART-TV"
+      }
+    ]
+  },
+  {
+    "id": "hisense-65u6esv",
+    "auto": true,
+    "nombre": "Mini LED Smart TV 65'' 4K UHD 65U6ESV Hisense",
+    "marca": "Hisense",
+    "modelo": "65U6ESV",
+    "categoria": "televisores",
+    "emoji": "📺",
+    "imagen": "https://media.falabella.com/falabellaCL/80725429_1/w=480,h=480,fit=pad",
+    "precioNormal": 669990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "65U6ESV"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 499990,
+        "url": "https://www.falabella.com/falabella-cl/product/80725429/smart-tv-65-qled-mini-led-4k-uhd-65u6esv-hisense"
       },
       {
         "tienda": "paris",
-        "precio": 429990,
-        "url": "https://www.paris.cl/televisor-hisense-65-smart-tv-qled-4k-uhd-65q6qv-MKVSA6H51Q.html"
+        "precio": 499990,
+        "url": "https://www.paris.cl/mini-led-smart-tv-65-4k-uhd-65u6esv-441972999.html"
       }
     ]
   },
@@ -252,20 +279,20 @@
     "emoji": "📺",
     "imagen": "https://media.falabella.com/falabellaCL/80748818_1/w=480,h=480,fit=pad",
     "precioNormal": 569990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "65QD68SG"
     },
     "ofertas": [
       {
+        "tienda": "paris",
+        "precio": 439990,
+        "url": "https://www.paris.cl/qled-smart-tv-65-4k-uhd-google-tv-65qd68sg-488466999.html"
+      },
+      {
         "tienda": "falabella",
         "precio": 449990,
         "url": "https://www.falabella.com/falabella-cl/product/80748818/smart-tv-65-hi-qled-4k-uhd-google-tv-65qd68sg-hisense"
-      },
-      {
-        "tienda": "paris",
-        "precio": 449990,
-        "url": "https://www.paris.cl/qled-smart-tv-65-4k-uhd-google-tv-65qd68sg-488466999.html"
       }
     ]
   },
@@ -279,7 +306,7 @@
     "emoji": "📺",
     "imagen": "https://media.falabella.com/falabellaCL/80725431_1/w=480,h=480,fit=pad",
     "precioNormal": 729990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "65U7ESG"
     },
@@ -297,29 +324,56 @@
     ]
   },
   {
+    "id": "hisense-65ur8sg",
+    "auto": true,
+    "nombre": "RGB Mini LED Smart TV 65'' 4K UHD 65UR8SG Hisense",
+    "marca": "Hisense",
+    "modelo": "65UR8SG",
+    "categoria": "televisores",
+    "emoji": "📺",
+    "imagen": "https://media.falabella.com/falabellaCL/80748817_1/w=480,h=480,fit=pad",
+    "precioNormal": 1369990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "65UR8SG"
+    },
+    "ofertas": [
+      {
+        "tienda": "paris",
+        "precio": 1089990,
+        "url": "https://www.paris.cl/rgb-mini-led-smart-tv-65-4k-uhd-65ur8sg-488472999.html"
+      },
+      {
+        "tienda": "falabella",
+        "precio": 1099990,
+        "url": "https://www.falabella.com/falabella-cl/product/80748817/smart-tv-65-rgb-mini-led-4k-uhd-google-tv-65ur8sg-hisense"
+      }
+    ]
+  },
+  {
     "id": "samsung-rt25farads8",
     "auto": true,
-    "nombre": "Refrigerador Top Mount no frost 255 litros RT25FARADS8/ZS plateado Samsung",
+    "nombre": "Refrigerador Top Mount No Frost 256 Litros All Around Cooling RT25FARADS8/ZS Samsung",
     "marca": "Samsung",
     "modelo": "RT25FARADS8",
     "categoria": "refrigeracion",
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/sodimacCL/6482309_001/w=480,h=480,fit=pad",
     "precioNormal": 499990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "RT25FARADS8"
     },
     "ofertas": [
       {
-        "tienda": "paris",
-        "precio": 289990,
-        "url": "https://www.paris.cl/refrigerador-top-mount-rt25farads8zs-256-lt-MKD5FPUE7W.html"
-      },
-      {
         "tienda": "falabella",
         "precio": 295790,
         "url": "https://www.falabella.com/falabella-cl/product/110008243/refrigerador-top-freezer-no-frost-255-litros-inox-rt25farads8-zs"
+      },
+      {
+        "tienda": "paris",
+        "precio": 299990,
+        "url": "https://www.paris.cl/refrigerador-top-mount-no-frost-256-litros-all-around-cooling-rt25farads8zs-757343999.html"
       }
     ]
   },
@@ -333,7 +387,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/sodimacCL/6475140/w=480,h=480,fit=pad",
     "precioNormal": 449990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "RT22FARADS8/ZS",
       "Tipo": "Top mount",
@@ -355,60 +409,6 @@
     ]
   },
   {
-    "id": "lg-gs51mpp",
-    "auto": true,
-    "nombre": "Refrigerador Side by Side No Frost 509 Litros GS51MPP LG",
-    "marca": "LG",
-    "modelo": "GS51MPP",
-    "categoria": "refrigeracion",
-    "emoji": "🧊",
-    "imagen": "https://media.falabella.com/falabellaCL/16700910_1/w=480,h=480,fit=pad",
-    "precioNormal": 879990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "GS51MPP"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 549990,
-        "url": "https://www.paris.cl/refrigerador-side-by-side-no-frost-509-litros-gs51mpp-218673999.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 619990,
-        "url": "https://www.falabella.com/falabella-cl/product/16700910/Refrigerador-Side-By-Side-509-Litros-No-Frost-GS51MPP-LG"
-      }
-    ]
-  },
-  {
-    "id": "electrolux-db60ge",
-    "auto": true,
-    "nombre": "Refrigerador Bottom Freezer No Frost 323 Litros DB60GE Electrolux",
-    "marca": "Electrolux",
-    "modelo": "DB60GE",
-    "categoria": "refrigeracion",
-    "emoji": "🧊",
-    "imagen": "https://media.falabella.com/falabellaCL/17319261_1/w=480,h=480,fit=pad",
-    "precioNormal": 629990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "DB60GE"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 419990,
-        "url": "https://www.falabella.com/falabella-cl/product/17319261/Refrigerador%20Bottom%20Freezer%20322%20Lt%20No%20Frost%20DB60GE%20Electrolux"
-      },
-      {
-        "tienda": "paris",
-        "precio": 429990,
-        "url": "https://www.paris.cl/refrigerador-bottom-freezer-no-frost-323-litros-db60ge-913227999.html"
-      }
-    ]
-  },
-  {
     "id": "mademsa-mi60s",
     "auto": true,
     "nombre": "Refrigerador Bottom Freezer No Frost 285 Litros MI60S Mademsa",
@@ -418,7 +418,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/sodimacCL/7667604_001/w=480,h=480,fit=pad",
     "precioNormal": 519990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MI60S",
       "Ancho": "60.2 cm",
@@ -439,7 +439,7 @@
       },
       {
         "tienda": "paris",
-        "precio": 369990,
+        "precio": 359990,
         "url": "https://www.paris.cl/refrigerador-bottom-freezer-no-frost-293-litros-mi60s-939650999.html"
       }
     ]
@@ -454,7 +454,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/falabellaCL/17357309_1/w=480,h=480,fit=pad",
     "precioNormal": 519990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MI60B",
       "Ancho": "60.2 cm",
@@ -470,7 +470,7 @@
       },
       {
         "tienda": "falabella",
-        "precio": 369990,
+        "precio": 359990,
         "url": "https://www.falabella.com/falabella-cl/product/17357309/Refrigerador%20Bottom%20Freezer%20285%20Lt%20No%20Frost%20MI60B%20Mademsa"
       }
     ]
@@ -485,7 +485,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/falabellaCL/16833641_1/w=480,h=480,fit=pad",
     "precioNormal": 389990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "RT320NV",
       "Ancho": "55 cm",
@@ -516,7 +516,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/sodimacCL/7419767_001/w=480,h=480,fit=pad",
     "precioNormal": 429990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MDRB380FGE50",
       "Ancho": "54.5 cm",
@@ -542,38 +542,59 @@
     ]
   },
   {
-    "id": "samsung-rs57dg4000m9zs",
+    "id": "lg-gs51mpp",
     "auto": true,
-    "nombre": "Refrigerador Side by Side No Frost 583 Litros RS57DG4000M9ZS Gris Samsung",
-    "marca": "Samsung",
-    "modelo": "RS57DG4000M9ZS",
+    "nombre": "Refrigerador Side by Side No Frost 509 Litros GS51MPP LG",
+    "marca": "LG",
+    "modelo": "GS51MPP",
     "categoria": "refrigeracion",
     "emoji": "🧊",
-    "imagen": "https://media.falabella.com/sodimacCL/7665938_001/w=480,h=480,fit=pad",
-    "precioNormal": 949990,
-    "actualizado": "2026-12-15",
+    "imagen": "https://media.falabella.com/falabellaCL/16700910_1/w=480,h=480,fit=pad",
+    "precioNormal": 879990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "RS57DG4000M9ZS",
-      "Ancho": "91.2 cm",
-      "Alto": "178 cm",
-      "Alimentación": "Eléctrica",
-      "Profundidad": "65.4 cm"
+      "Modelo": "GS51MPP"
     },
     "ofertas": [
       {
-        "tienda": "paris",
-        "precio": 579990,
-        "url": "https://www.paris.cl/refrigerador-side-by-side-no-frost-583-litros-rs57dg4000m9zs-gris-918398999.html"
+        "tienda": "falabella",
+        "precio": 629990,
+        "url": "https://www.falabella.com/falabella-cl/product/16700910/Refrigerador-Side-By-Side-509-Litros-No-Frost-GS51MPP-LG"
       },
       {
+        "tienda": "paris",
+        "precio": 649990,
+        "url": "https://www.paris.cl/refrigerador-side-by-side-no-frost-509-litros-gs51mpp-218673999.html"
+      }
+    ]
+  },
+  {
+    "id": "midea-mdrb548fgedx",
+    "auto": true,
+    "nombre": "Refrigerador Bottom Freezer No Frost 401 Litros Negro MDRB548FGEDX Midea",
+    "marca": "Midea",
+    "modelo": "MDRB548FGEDX",
+    "categoria": "refrigeracion",
+    "emoji": "🧊",
+    "imagen": "https://media.falabella.com/sodimacCL/7762224_001/w=480,h=480,fit=pad",
+    "precioNormal": 649990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "MDRB548FGEDX",
+      "Ancho": "59,5 cm",
+      "Alto": "186 cm",
+      "Profundidad": "67 cm"
+    },
+    "ofertas": [
+      {
         "tienda": "falabella",
-        "precio": 590190,
-        "url": "https://www.falabella.com/falabella-cl/product/139653188/refrigerador-2-puertas-side-by-side-no-frost-564-litros-gris-rs57dg4000m9zs"
+        "precio": 469190,
+        "url": "https://www.falabella.com/falabella-cl/product/144883809/refrigerador-bottom-freezer-no-frost-401-litros-negro-mdrb548fgedx"
       },
       {
         "tienda": "sodimac",
-        "precio": 590190,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7665938"
+        "precio": 469190,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7762224"
       }
     ]
   },
@@ -587,7 +608,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/falabellaCL/17238739_1/w=480,h=480,fit=pad",
     "precioNormal": 669990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "RS3P558NECF",
       "Ancho": "91,1 cm",
@@ -613,6 +634,42 @@
     ]
   },
   {
+    "id": "samsung-rs57dg4000m9zs",
+    "auto": true,
+    "nombre": "Refrigerador Side by Side No Frost 583 Litros RS57DG4000M9ZS Gris Samsung",
+    "marca": "Samsung",
+    "modelo": "RS57DG4000M9ZS",
+    "categoria": "refrigeracion",
+    "emoji": "🧊",
+    "imagen": "https://media.falabella.com/sodimacCL/7665938_001/w=480,h=480,fit=pad",
+    "precioNormal": 949990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "RS57DG4000M9ZS",
+      "Ancho": "91.2 cm",
+      "Alto": "178 cm",
+      "Alimentación": "Eléctrica",
+      "Profundidad": "65.4 cm"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 590190,
+        "url": "https://www.falabella.com/falabella-cl/product/139653188/refrigerador-2-puertas-side-by-side-no-frost-564-litros-gris-rs57dg4000m9zs"
+      },
+      {
+        "tienda": "sodimac",
+        "precio": 590190,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7665938"
+      },
+      {
+        "tienda": "paris",
+        "precio": 599990,
+        "url": "https://www.paris.cl/refrigerador-side-by-side-no-frost-583-litros-rs57dg4000m9zs-gris-918398999.html"
+      }
+    ]
+  },
+  {
     "id": "lg-gs66spm",
     "auto": true,
     "nombre": "Refrigerador Side by Side No Frost 638 Litros GS66SPM LG",
@@ -622,7 +679,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/falabellaCL/17364047_1/w=480,h=480,fit=pad",
     "precioNormal": 1499990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "GS66SPM",
       "Ancho": "91,3 cm",
@@ -631,19 +688,73 @@
     },
     "ofertas": [
       {
-        "tienda": "paris",
-        "precio": 969990,
-        "url": "https://www.paris.cl/refrigerador-side-by-side-no-frost-638-litros-gs66spm-939260999.html"
-      },
-      {
         "tienda": "sodimac",
         "precio": 969990,
         "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7702213"
       },
       {
         "tienda": "falabella",
-        "precio": 979990,
+        "precio": 1049990,
         "url": "https://www.falabella.com/falabella-cl/product/17364047/Refrigerador-Side-By-Side-621-Litros-No-Frost-GS66SPM-LG"
+      },
+      {
+        "tienda": "paris",
+        "precio": 1099990,
+        "url": "https://www.paris.cl/refrigerador-side-by-side-no-frost-638-litros-gs66spm-939260999.html"
+      }
+    ]
+  },
+  {
+    "id": "midea-mdrs791fgedx",
+    "auto": true,
+    "nombre": "Refrigerador Side By Side No Frost 592 lts MDRS791FGEDX Midea",
+    "marca": "Midea",
+    "modelo": "MDRS791FGEDX",
+    "categoria": "refrigeracion",
+    "emoji": "🧊",
+    "imagen": "https://media.falabella.com/falabellaCL/146696931_01/w=480,h=480,fit=pad",
+    "precioNormal": 849990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "MDRS791FGEDX"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 549990,
+        "url": "https://www.falabella.com/falabella-cl/product/146696930/Refrigerador-Side-By-Side-No-Frost-592-Litros-Silver-MDRS791FGEDX-Midea"
+      },
+      {
+        "tienda": "paris",
+        "precio": 549990,
+        "url": "https://www.paris.cl/refrigerador-side-by-side-no-frost-592-lts-mdrs791fgedx-MK7YQ7ROYE.html"
+      }
+    ]
+  },
+  {
+    "id": "fensa-dm64s",
+    "auto": true,
+    "nombre": "Refrigerador Fensa 320L No Frost 3 Puertas Inverter DM64S",
+    "marca": "Fensa",
+    "modelo": "DM64S",
+    "categoria": "refrigeracion",
+    "emoji": "🧊",
+    "imagen": "https://media.falabella.com/falabellaCL/139055608_01/w=480,h=480,fit=pad",
+    "precioNormal": 769990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "DM64S"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 499990,
+        "url": "https://www.falabella.com/falabella-cl/product/139055607/Refrigerador-Fensa-298L-No-Frost-3-Puertas-Inverter-Cajon-SuperFresh-DM64S-Inox"
+      },
+      {
+        "tienda": "paris",
+        "precio": 499990,
+        "url": "https://www.paris.cl/refrigerador-fensa-320l-no-frost-3-puertas-inverter-dm64s-MKKQG8M78V.html"
       }
     ]
   },
@@ -657,7 +768,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/falabellaCL/151021808_01/w=480,h=480,fit=pad",
     "precioNormal": 1999990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "GS66SXNC",
       "Ancho": "91,3 cm",
@@ -671,14 +782,14 @@
         "url": "https://www.falabella.com/falabella-cl/product/151021807/refrigerador-side-by-side-635l-con-instaview"
       },
       {
-        "tienda": "sodimac",
+        "tienda": "paris",
         "precio": 1499990,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7703155"
+        "url": "https://www.paris.cl/refrigerador-side-by-side-no-frost-635-litros-gs66sxnc-instaview-970432999.html"
       },
       {
-        "tienda": "paris",
-        "precio": 1519990,
-        "url": "https://www.paris.cl/refrigerador-side-by-side-no-frost-635-litros-gs66sxnc-instaview-970432999.html"
+        "tienda": "sodimac",
+        "precio": 1509990,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7703155"
       }
     ]
   },
@@ -692,7 +803,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/falabellaCL/151021708_01/w=480,h=480,fit=pad",
     "precioNormal": 1299990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "GS66BPM",
       "Ancho": "91,3 cm",
@@ -718,59 +829,29 @@
     ]
   },
   {
-    "id": "midea-mdrs629fge50",
+    "id": "lg-wm20egntspg",
     "auto": true,
-    "nombre": "Refrigerador Side By Side No Frost 461 lts MDRS629FGE50 Midea",
-    "marca": "Midea",
-    "modelo": "MDRS629FGE50",
-    "categoria": "refrigeracion",
-    "emoji": "🧊",
-    "imagen": "https://media.falabella.com/sodimacCL/7907680_001/w=480,h=480,fit=pad",
-    "precioNormal": 579990,
-    "actualizado": "2026-12-15",
+    "nombre": "Lavadora Carga Frontal 20kg WM20EGNTSPG LG",
+    "marca": "LG",
+    "modelo": "WM20EGNTSPG",
+    "categoria": "lavado",
+    "emoji": "🧺",
+    "imagen": "https://media.falabella.com/falabellaCL/152407432_01/w=480,h=480,fit=pad",
+    "precioNormal": 1999990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "MDRS629FGE50"
+      "Modelo": "WM20EGNTSPG"
     },
     "ofertas": [
       {
         "tienda": "falabella",
-        "precio": 409990,
-        "url": "https://www.falabella.com/falabella-cl/product/154971951/refrigerador-side-by-side-no-frost-461-litros-inox-mdrs629fge50"
+        "precio": 779990,
+        "url": "https://www.falabella.com/falabella-cl/product/152407431/lavadora-carga-frontal-20kg-con-aidd-wm20egntspg-lg"
       },
       {
         "tienda": "paris",
-        "precio": 419990,
-        "url": "https://www.paris.cl/refrigerador-side-by-side-no-frost-461-lts-mdrs629fge50-MKRRA6YW72.html"
-      }
-    ]
-  },
-  {
-    "id": "hisense-rs820nv",
-    "auto": true,
-    "nombre": "Refrigerador Side by Side No Frost 635 Litros Silver RS820NV Hisense",
-    "marca": "Hisense",
-    "modelo": "RS820NV",
-    "categoria": "refrigeracion",
-    "emoji": "🧊",
-    "imagen": "https://media.falabella.com/falabellaCL/16896907_1/w=480,h=480,fit=pad",
-    "precioNormal": 859990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "RS820NV",
-      "Ancho": "91 cm",
-      "Alto": "179.5 cm",
-      "Profundidad": "71.7 cm"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 619990,
-        "url": "https://www.falabella.com/falabella-cl/product/16896907/refrigerador-side-by-side-no-frost-652-lts-rs820nv-hisense"
-      },
-      {
-        "tienda": "sodimac",
-        "precio": 619990,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7445857"
+        "precio": 779990,
+        "url": "https://www.paris.cl/lavadora-carga-frontal-20kg-wm20egntspg-lg-MK3OCK6ZSE.html"
       }
     ]
   },
@@ -784,7 +865,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/falabellaCL/154880370_01/w=480,h=480,fit=pad",
     "precioNormal": 449990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WD1I1041BW"
     },
@@ -802,33 +883,6 @@
     ]
   },
   {
-    "id": "electrolux-flwd12au",
-    "auto": true,
-    "nombre": "Lavadora Secadora Carga Frontal 14/8 kg FLWD12AU Electrolux",
-    "marca": "Electrolux",
-    "modelo": "FLWD12AU",
-    "categoria": "lavado",
-    "emoji": "🧺",
-    "imagen": "https://media.falabella.com/falabellaCL/80727876_1/w=480,h=480,fit=pad",
-    "precioNormal": 689990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "FLWD12AU"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 439990,
-        "url": "https://www.paris.cl/lavadora-secadora-carga-frontal-148-kg-flwd12au-429987999.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 459990,
-        "url": "https://www.falabella.com/falabella-cl/product/80727876/lavadora-secadora-carga-frontal-14kg-flwd12au-electrolux"
-      }
-    ]
-  },
-  {
     "id": "electrolux-eflwm12o",
     "auto": true,
     "nombre": "Lavadora Carga Frontal 14 kg EFLWM12O Electrolux",
@@ -838,7 +892,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/sodimacCL/7874022_01/w=480,h=480,fit=pad",
     "precioNormal": 549990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "EFLWM12O"
     },
@@ -850,7 +904,7 @@
       },
       {
         "tienda": "paris",
-        "precio": 369990,
+        "precio": 379990,
         "url": "https://www.paris.cl/lavadora-carga-frontal-14-kg-eflwm12o-429983999.html"
       }
     ]
@@ -865,7 +919,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/falabellaCL/80747724_1/w=480,h=480,fit=pad",
     "precioNormal": 399990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WD1I1041BT"
     },
@@ -892,7 +946,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/sodimacCL/7921489_01/w=480,h=480,fit=pad",
     "precioNormal": 529990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WM12EWVX5S6"
     },
@@ -919,7 +973,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/falabellaCL/80822400_1/w=480,h=480,fit=pad",
     "precioNormal": 549990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WM12MBVX5S6"
     },
@@ -931,7 +985,7 @@
       },
       {
         "tienda": "falabella",
-        "precio": 409990,
+        "precio": 439990,
         "url": "https://www.falabella.com/falabella-cl/product/80822400/lg-lavadora-carga-frontal-12-kg-wm12mbvx5s6"
       }
     ]
@@ -946,7 +1000,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/sodimacCL/559801X_01/w=480,h=480,fit=pad",
     "precioNormal": 499990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WM12WVC4S6",
       "Tipo": "Lavadoras",
@@ -982,7 +1036,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/falabellaCL/151021714_01/w=480,h=480,fit=pad",
     "precioNormal": 499990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WD9WVC4S6"
     },
@@ -994,44 +1048,8 @@
       },
       {
         "tienda": "paris",
-        "precio": 379990,
+        "precio": 399990,
         "url": "https://www.paris.cl/lavadora-secadora-frontal-95-kg-wd9wv4s6-955338999.html"
-      }
-    ]
-  },
-  {
-    "id": "lg-wd12vvc5s6c",
-    "auto": true,
-    "nombre": "Lavadora/Secadora carga frontal 12/7 Kg WD12VVC5S6C LG",
-    "marca": "LG",
-    "modelo": "WD12VVC5S6C",
-    "categoria": "lavado",
-    "emoji": "🧺",
-    "imagen": "https://media.falabella.com/falabellaCL/16731299_1/w=480,h=480,fit=pad",
-    "precioNormal": 699990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "WD12VVC5S6C",
-      "Ancho": "60 cm",
-      "Material": "Motor de Acero Inoxidable",
-      "Alto": "85 cm",
-      "Potencia": "2000 W"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 389990,
-        "url": "https://www.paris.cl/lavadorasecadora-carga-frontal-127-kg-wd12vvc5s6c-EA0912ZDUA.html"
-      },
-      {
-        "tienda": "sodimac",
-        "precio": 426090,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7337221"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 429990,
-        "url": "https://www.falabella.com/falabella-cl/product/16731299/Lavadora-Secadora-12-Kg-7-Kg-Inverter-Wd12Vvc5S6C-Lg"
       }
     ]
   },
@@ -1045,7 +1063,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/sodimacCL/6607233_01/w=480,h=480,fit=pad",
     "precioNormal": 659990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WD11TA046BE/ZS",
       "Tipo": "Lavadoras/Secadoras",
@@ -1081,7 +1099,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/falabellaCL/150729916_01/w=480,h=480,fit=pad",
     "precioNormal": 729990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WD12VVC4S6C"
     },
@@ -1099,38 +1117,38 @@
     ]
   },
   {
-    "id": "samsung-wd14tp04dsx",
+    "id": "lg-wd12vvc5s6c",
     "auto": true,
-    "nombre": "Lavadora-Secadora de Carga Frontal 14/9 kg con AI Control WD14TP04DSX/ZS Samsung",
-    "marca": "Samsung",
-    "modelo": "WD14TP04DSX",
+    "nombre": "Lavadora/Secadora carga frontal 12/7 Kg WD12VVC5S6C LG",
+    "marca": "LG",
+    "modelo": "WD12VVC5S6C",
     "categoria": "lavado",
     "emoji": "🧺",
-    "imagen": "https://media.falabella.com/sodimacCL/6607209_01/w=480,h=480,fit=pad",
-    "precioNormal": 879990,
-    "actualizado": "2026-12-15",
+    "imagen": "https://media.falabella.com/falabellaCL/16731299_1/w=480,h=480,fit=pad",
+    "precioNormal": 699990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "WD14TP04DSX/ZS",
-      "Tipo": "Lavadoras/Secadoras",
+      "Modelo": "WD12VVC5S6C",
       "Ancho": "60 cm",
+      "Material": "Motor de Acero Inoxidable",
       "Alto": "85 cm",
-      "Alimentación": "Eléctrica"
+      "Potencia": "2000 W"
     },
     "ofertas": [
       {
         "tienda": "paris",
-        "precio": 519990,
-        "url": "https://www.paris.cl/lavadora-secadora-14-kg-9-kg-gris-wifi-con-eco-bubbletm-184237999.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 766790,
-        "url": "https://www.falabella.com/falabella-cl/product/110081079/lavadora-secadora-14-9-kg-inox-wd14tp04dsx-zs"
+        "precio": 419990,
+        "url": "https://www.paris.cl/lavadorasecadora-carga-frontal-127-kg-wd12vvc5s6c-EA0912ZDUA.html"
       },
       {
         "tienda": "sodimac",
-        "precio": 766790,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=6607209"
+        "precio": 426090,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7337221"
+      },
+      {
+        "tienda": "falabella",
+        "precio": 439990,
+        "url": "https://www.falabella.com/falabella-cl/product/16731299/Lavadora-Secadora-12-Kg-7-Kg-Inverter-Wd12Vvc5S6C-Lg"
       }
     ]
   },
@@ -1144,7 +1162,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/falabellaCL/150890561_01/w=480,h=480,fit=pad",
     "precioNormal": 849990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WD14BVC2S6",
       "Tipo": "Lavadoras/Secadoras",
@@ -1165,7 +1183,7 @@
       },
       {
         "tienda": "sodimac",
-        "precio": 629990,
+        "precio": 615490,
         "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=6698395"
       }
     ]
@@ -1180,7 +1198,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/sodimacCL/660725X_1/w=480,h=480,fit=pad",
     "precioNormal": 659990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WD11TA046BX/ZS",
       "Tipo": "Lavadoras/Secadoras",
@@ -1207,69 +1225,38 @@
     ]
   },
   {
-    "id": "lg-wd14vvc4s6c",
+    "id": "midea-mf200d115wb",
     "auto": true,
-    "nombre": "Lavadora-Secadora Carga Frontal 14/8 Kg WD14VVC4S6C LG",
-    "marca": "LG",
-    "modelo": "WD14VVC4S6C",
+    "nombre": "Lavadora-Secadora Carga Frontal 11.5/9 Kg MF200D115WB/T Midea",
+    "marca": "Midea",
+    "modelo": "MF200D115WB",
     "categoria": "lavado",
     "emoji": "🧺",
-    "imagen": "https://media.falabella.com/falabellaCL/16471625_1/w=480,h=480,fit=pad",
-    "precioNormal": 829990,
-    "actualizado": "2026-12-15",
+    "imagen": "https://media.falabella.com/sodimacCL/7581998_01/w=480,h=480,fit=pad",
+    "precioNormal": 489990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "WD14VVC4S6C",
-      "Ancho": "600 cm",
-      "Alto": "850 mm",
+      "Modelo": "MF200D115WB/T",
+      "Ancho": "59.5 cm",
+      "Alto": "85 cm",
       "Alimentación": "Eléctrica",
-      "Potencia": "2000 W"
+      "Profundidad": "53.5 cm"
     },
     "ofertas": [
       {
         "tienda": "falabella",
-        "precio": 539990,
-        "url": "https://www.falabella.com/falabella-cl/product/16471625/Lavadora-y-Secadora-14-8-Kg-LG-WD14VVC4S6C-AI-DD"
-      },
-      {
-        "tienda": "paris",
-        "precio": 549990,
-        "url": "https://www.paris.cl/lavadora-secadora-carga-frontal-148-kg-wd14vvc4s6c-955336999.html"
+        "precio": 329990,
+        "url": "https://www.falabella.com/falabella-cl/product/133846424/lavadora-secadora-11-5-9-kg-titanium-mf200d115wb-t"
       },
       {
         "tienda": "sodimac",
-        "precio": 568090,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7197136"
-      }
-    ]
-  },
-  {
-    "id": "oster-ckstaf90d",
-    "auto": true,
-    "nombre": "Freidora de Aire Digital 9 Litros DiamondForce CKSTAF90D Oster",
-    "marca": "Oster",
-    "modelo": "CKSTAF90D",
-    "categoria": "cocina",
-    "emoji": "🍟",
-    "imagen": "https://media.falabella.com/sodimacCL/7053614/w=480,h=480,fit=pad",
-    "precioNormal": 169990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "CKSTAF90D-052",
-      "Ancho": "30.5 cm",
-      "Material": "Acero inoxidable",
-      "Alto": "29.8 cm",
-      "Capacidad": "9 l"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 99990,
-        "url": "https://www.paris.cl/freidora-de-aire-digital-9-litros-diamondforce-ckstaf90d-731648999.html"
+        "precio": 329990,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7581998"
       },
       {
-        "tienda": "sodimac",
-        "precio": 139790,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7053614"
+        "tienda": "paris",
+        "precio": 349990,
+        "url": "https://www.paris.cl/lavadora-secadora-frontal-115-kg-9-kg-wifi-797366999.html"
       }
     ]
   },
@@ -1283,7 +1270,7 @@
     "emoji": "🍟",
     "imagen": "https://media.falabella.com/sodimacCL/7714300/w=480,h=480,fit=pad",
     "precioNormal": 89990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MAF45",
       "Ancho": "34,7 cm",
@@ -1305,33 +1292,6 @@
     ]
   },
   {
-    "id": "oster-ckstaf60wddf",
-    "auto": true,
-    "nombre": "Freidora de Aire Digital 6L Oster 10 Programas CKSTAF60WDDF",
-    "marca": "Oster",
-    "modelo": "CKSTAF60WDDF",
-    "categoria": "cocina",
-    "emoji": "🍟",
-    "imagen": "https://media.falabella.com/falabellaCL/135927765_01/w=480,h=480,fit=pad",
-    "precioNormal": 114990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "CKSTAF60WDDF"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 85990,
-        "url": "https://www.falabella.com/falabella-cl/product/135927764/Freidora-de-Aire-Digital-6L-Oster-10-Programas-CKSTAF60WDDF"
-      },
-      {
-        "tienda": "paris",
-        "precio": 85990,
-        "url": "https://www.paris.cl/freidora-de-aire-digital-6l-oster-10-programas-ckstaf60wddf-MK2JZSSOIG.html"
-      }
-    ]
-  },
-  {
     "id": "oster-ckstaf401mdf",
     "auto": true,
     "nombre": "Freidora de Aire Manual 4 Litros DiamondForce CKSTAF401MDF Oster",
@@ -1341,7 +1301,7 @@
     "emoji": "🍟",
     "imagen": "https://media.falabella.com/sodimacCL/7592132_01/w=480,h=480,fit=pad",
     "precioNormal": 69990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CKSTAF401MDF-052",
       "Ancho": "29.3 cm",
@@ -1377,7 +1337,7 @@
     "emoji": "🍲",
     "imagen": "https://media.falabella.com/falabellaCL/151021710_01/w=480,h=480,fit=pad",
     "precioNormal": 199990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MS3032JAS"
     },
@@ -1395,6 +1355,33 @@
     ]
   },
   {
+    "id": "mademsa-mm20fbh",
+    "auto": true,
+    "nombre": "Microondas Digital 20 Litros 1050W MM20FBH Mademsa",
+    "marca": "Mademsa",
+    "modelo": "MM20FBH",
+    "categoria": "cocina",
+    "emoji": "🍲",
+    "imagen": "https://media.falabella.com/falabellaCL/16670689_1/w=480,h=480,fit=pad",
+    "precioNormal": 106990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "MM20FBH"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 57990,
+        "url": "https://www.falabella.com/falabella-cl/product/16670689/Microondas-Digital-MM20FBH-20-litros-Mademsa"
+      },
+      {
+        "tienda": "paris",
+        "precio": 64990,
+        "url": "https://www.paris.cl/microondas-digital-20-litros-1050w-mm20fbh-541134999.html"
+      }
+    ]
+  },
+  {
     "id": "mademsa-mm28fb",
     "auto": true,
     "nombre": "Microondas Mademsa 28 Litros Digital MM28FB Negro",
@@ -1404,7 +1391,7 @@
     "emoji": "🍲",
     "imagen": "https://media.falabella.com/falabellaCL/16670690_1/w=480,h=480,fit=pad",
     "precioNormal": 128990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MM28FB",
       "Ancho": "49.5 cm",
@@ -1414,14 +1401,14 @@
     },
     "ofertas": [
       {
+        "tienda": "falabella",
+        "precio": 79990,
+        "url": "https://www.falabella.com/falabella-cl/product/16670690/Microondas-Digital-MM28FB-28-litros-Mademsa"
+      },
+      {
         "tienda": "paris",
         "precio": 79990,
         "url": "https://www.paris.cl/microondas-mademsa-28-litros-digital-mm28fb-negro-MK4ED8EO5R.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 84990,
-        "url": "https://www.falabella.com/falabella-cl/product/16670690/Microondas-Digital-MM28FB-28-litros-Mademsa"
       },
       {
         "tienda": "sodimac",
@@ -1440,7 +1427,7 @@
     "emoji": "🍲",
     "imagen": "https://media.falabella.com/sodimacCL/9004815_01/w=480,h=480,fit=pad",
     "precioNormal": 79990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "RMD-CUCINA20",
       "Ancho": "44 cm",
@@ -1471,7 +1458,7 @@
     "emoji": "🍲",
     "imagen": "https://media.falabella.com/falabellaCL/146293385_01/w=480,h=480,fit=pad",
     "precioNormal": 89990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MM20FBM",
       "Ancho": "44 cm",
@@ -1507,7 +1494,7 @@
     "emoji": "🍲",
     "imagen": "https://media.falabella.com/falabellaCL/156977708_01/w=480,h=480,fit=pad",
     "precioNormal": 89990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MM20AB"
     },
@@ -1525,6 +1512,33 @@
     ]
   },
   {
+    "id": "mademsa-mm31fb",
+    "auto": true,
+    "nombre": "Microondas Digital 1450W 31 Litros MM31FB Negro Mademsa",
+    "marca": "Mademsa",
+    "modelo": "MM31FB",
+    "categoria": "cocina",
+    "emoji": "🍲",
+    "imagen": "https://media.falabella.com/falabellaCL/16670691_1/w=480,h=480,fit=pad",
+    "precioNormal": 129990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "MM31FB"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 86990,
+        "url": "https://www.falabella.com/falabella-cl/product/16670691/Microondas-Digital-MM31FB-31-litros-Mademsa"
+      },
+      {
+        "tienda": "paris",
+        "precio": 94990,
+        "url": "https://www.paris.cl/microondas-digital-31-litros-1450w-mm31fb-negro-707897999.html"
+      }
+    ]
+  },
+  {
     "id": "midea-mmop03oae",
     "auto": true,
     "nombre": "Microondas dígital 29 lts Negro MMOP03OAE-MPCBK Midea",
@@ -1534,14 +1548,14 @@
     "emoji": "🍲",
     "imagen": "https://media.falabella.com/sodimacCL/7762380_01/w=480,h=480,fit=pad",
     "precioNormal": 129990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MMOP03OAE"
     },
     "ofertas": [
       {
         "tienda": "paris",
-        "precio": 84990,
+        "precio": 94990,
         "url": "https://www.paris.cl/microondas-digital-29-lts-negro-mmop03oae-mpcbk-midea-MKY9CTAZQO.html"
       },
       {
@@ -1552,87 +1566,29 @@
     ]
   },
   {
-    "id": "mademsa-mm31fb",
+    "id": "mademsa-mek60",
     "auto": true,
-    "nombre": "Microondas Digital 1450W 31 Litros MM31FB Negro Mademsa",
+    "nombre": "Hervidor Eléctrico 1,7L Panel Digital MEK60 Mademsa",
     "marca": "Mademsa",
-    "modelo": "MM31FB",
-    "categoria": "cocina",
-    "emoji": "🍲",
-    "imagen": "https://media.falabella.com/falabellaCL/16670691_1/w=480,h=480,fit=pad",
-    "precioNormal": 129990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "MM31FB"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 89990,
-        "url": "https://www.falabella.com/falabella-cl/product/16670691/Microondas-Digital-MM31FB-31-litros-Mademsa"
-      },
-      {
-        "tienda": "paris",
-        "precio": 89990,
-        "url": "https://www.paris.cl/microondas-digital-31-litros-1450w-mm31fb-negro-707897999.html"
-      }
-    ]
-  },
-  {
-    "id": "midea-20ncj9bk",
-    "auto": true,
-    "nombre": "Microondas Mecánico 20 Lts MMP-20NCJ9BK Negro Midea",
-    "marca": "Midea",
-    "modelo": "20NCJ9BK",
-    "categoria": "cocina",
-    "emoji": "🍲",
-    "imagen": "https://media.falabella.com/falabellaCL/156990620_01/w=480,h=480,fit=pad",
-    "precioNormal": 74990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "20NCJ9BK"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 54990,
-        "url": "https://www.falabella.com/falabella-cl/product/156990619/microondas-mecanico-20-lts-negro-mmp-20ncj9bk"
-      },
-      {
-        "tienda": "paris",
-        "precio": 54990,
-        "url": "https://www.paris.cl/microondas-mecanico-20-lts-mmp-20ncj9bk-negro-215301999.html"
-      }
-    ]
-  },
-  {
-    "id": "oster-bvstkt3101052",
-    "auto": true,
-    "nombre": "Hervidor 1,7 litros BVSTKT3101-052 negro Oster.",
-    "marca": "Oster",
-    "modelo": "BVSTKT3101052",
+    "modelo": "MEK60",
     "categoria": "cocina",
     "emoji": "☕",
-    "imagen": "https://media.falabella.com/sodimacCL/6535755/w=480,h=480,fit=pad",
-    "precioNormal": 17990,
-    "actualizado": "2026-12-15",
+    "imagen": "https://media.falabella.com/falabellaCL/155572633_01/w=480,h=480,fit=pad",
+    "precioNormal": 39990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "BVSTKT3101-052",
-      "Tipo": "Hervidores",
-      "Ancho": "21 cm",
-      "Largo": "17 cm",
-      "Material": "Plástico"
+      "Modelo": "MEK60"
     },
     "ofertas": [
       {
-        "tienda": "paris",
-        "precio": 11990,
-        "url": "https://www.paris.cl/hervidor-bvstkt3101-052-negro-17-lt-MKEXWOV308.html"
+        "tienda": "falabella",
+        "precio": 27990,
+        "url": "https://www.falabella.com/falabella-cl/product/155572632/hervidor-electrico-1-7l-panel-digital-mek60"
       },
       {
-        "tienda": "sodimac",
-        "precio": 11990,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=6535755"
+        "tienda": "paris",
+        "precio": 28990,
+        "url": "https://www.paris.cl/hervidor-electrico-17l-panel-digital-mek60-MK09VISQ8N.html"
       }
     ]
   },
@@ -1646,7 +1602,7 @@
     "emoji": "☕",
     "imagen": "https://media.falabella.com/sodimacCL/3101738/w=480,h=480,fit=pad",
     "precioNormal": 13990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "HA-2000NG",
       "Tipo": "Hervidores",
@@ -1668,37 +1624,6 @@
     ]
   },
   {
-    "id": "mademsa-mek25",
-    "auto": true,
-    "nombre": "Hervidor 1.7 Litros 1850W MEK25 Gris Mademsa",
-    "marca": "Mademsa",
-    "modelo": "MEK25",
-    "categoria": "cocina",
-    "emoji": "☕",
-    "imagen": "https://media.falabella.com/sodimacCL/753471X/w=480,h=480,fit=pad",
-    "precioNormal": 24990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "MEK25",
-      "Ancho": "21.5 cm",
-      "Largo": "15 cm",
-      "Material": "Acero Inoxidable",
-      "Alto": "23 cm"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 17990,
-        "url": "https://www.paris.cl/hervidor-17-litros-1850w-mek25-gris-686554999.html"
-      },
-      {
-        "tienda": "sodimac",
-        "precio": 21390,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=753471X"
-      }
-    ]
-  },
-  {
     "id": "ursus-trotter-klar20pw",
     "auto": true,
     "nombre": "Hervidor Eléctrico 2 Litros KLAR20PW Ursus Trotter",
@@ -1708,7 +1633,7 @@
     "emoji": "☕",
     "imagen": "https://media.falabella.com/falabellaCL/5184153_1/w=480,h=480,fit=pad",
     "precioNormal": 19990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "KLAR20PW"
     },
@@ -1735,7 +1660,7 @@
     "emoji": "☕",
     "imagen": "https://media.falabella.com/falabellaCL/11800827_1/w=480,h=480,fit=pad",
     "precioNormal": 24990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "UT-STARK18",
       "Tipo": "Hervidores",
@@ -1771,7 +1696,7 @@
     "emoji": "☕",
     "imagen": "https://media.falabella.com/falabellaCL/5184152_1/w=480,h=480,fit=pad",
     "precioNormal": 19990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "UT-DUNKEL17P",
       "Tipo": "Hervidores",
@@ -1787,7 +1712,7 @@
       },
       {
         "tienda": "sodimac",
-        "precio": 16990,
+        "precio": 15990,
         "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=6160425"
       }
     ]
@@ -1802,7 +1727,7 @@
     "emoji": "☕",
     "imagen": "https://media.falabella.com/falabellaCL/5744347_1/w=480,h=480,fit=pad",
     "precioNormal": 36990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "UT-HOCH18W",
       "Tipo": "Hervidores",
@@ -1833,7 +1758,7 @@
     "emoji": "☕",
     "imagen": "https://media.falabella.com/sodimacCL/3184919/w=480,h=480,fit=pad",
     "precioNormal": 28990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "TH-6070Vi",
       "Tipo": "Hervidores",
@@ -1864,7 +1789,7 @@
     "emoji": "🌬️",
     "imagen": "https://media.falabella.com/falabellaCL/157493031_01/w=480,h=480,fit=pad",
     "precioNormal": 84990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "SFM18"
     },
@@ -1891,7 +1816,7 @@
     "emoji": "🌬️",
     "imagen": "https://media.falabella.com/falabellaCL/148594550_01/w=480,h=480,fit=pad",
     "precioNormal": 77990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "V16P8R BLACK",
       "Ancho": "46 cm",
@@ -1927,7 +1852,7 @@
     "emoji": "🌬️",
     "imagen": "https://media.falabella.com/falabellaCL/123032195_01/w=480,h=480,fit=pad",
     "precioNormal": 119990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "V20PAV6",
       "Tipo": "Ventiladores de pedestal",
@@ -1954,6 +1879,37 @@
     ]
   },
   {
+    "id": "airolite-v16p6r",
+    "auto": true,
+    "nombre": "Ventilador de pedestal 16\" blanco/gris Airolite V16P6R",
+    "marca": "Airolite",
+    "modelo": "V16P6R",
+    "categoria": "climatizacion",
+    "emoji": "🌬️",
+    "imagen": "https://media.falabella.com/falabellaCL/123032189_01/w=480,h=480,fit=pad",
+    "precioNormal": 56990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "V16P6R",
+      "Tipo": "Ventiladores de pedestal",
+      "Ancho": "44 cm",
+      "Material": "Plástico",
+      "Alto": "134.5 cm"
+    },
+    "ofertas": [
+      {
+        "tienda": "sodimac",
+        "precio": 47990,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=2763869"
+      },
+      {
+        "tienda": "falabella",
+        "precio": 52990,
+        "url": "https://www.falabella.com/falabella-cl/product/123032186/Ventilador-Pedestal-16-Con-Control-Remoto-V16p6r-Airolite"
+      }
+    ]
+  },
+  {
     "id": "wurden-23frw-16",
     "auto": true,
     "nombre": "Ventilador pedestal 16\" wifi Wurden 23FRW",
@@ -1963,7 +1919,7 @@
     "emoji": "🌬️",
     "imagen": "https://media.falabella.com/falabellaCL/883254997_005/w=480,h=480,fit=pad",
     "precioNormal": 69990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "FLD35-23FRW-H",
       "Ancho": "40 cm",
@@ -1979,7 +1935,7 @@
       },
       {
         "tienda": "falabella",
-        "precio": 69990,
+        "precio": 64990,
         "url": "https://www.falabella.com/falabella-cl/product/883254996/Ventilador-de-Pedestal-FLD35-23FRW-H-Wurden"
       }
     ]
@@ -1994,7 +1950,7 @@
     "emoji": "🌬️",
     "imagen": "https://media.falabella.com/falabellaCL/148848622_01/w=480,h=480,fit=pad",
     "precioNormal": 43990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "BASIC25"
     },
@@ -2021,7 +1977,7 @@
     "emoji": "🌬️",
     "imagen": "https://media.falabella.com/falabellaCL/148228867_01/w=480,h=480,fit=pad",
     "precioNormal": 88990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "V18P8R"
     },
@@ -2048,7 +2004,7 @@
     "emoji": "🌬️",
     "imagen": "https://media.falabella.com/falabellaCL/158581135_01/w=480,h=480,fit=pad",
     "precioNormal": 56990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "SF160"
     },
@@ -2066,33 +2022,6 @@
     ]
   },
   {
-    "id": "kendal-kvpcontrol16",
-    "auto": true,
-    "nombre": "Ventilador Pedestal Pie Silencioso Control Remoto Kvpcontrol16 Kendal",
-    "marca": "Kendal",
-    "modelo": "KVPCONTROL16",
-    "categoria": "climatizacion",
-    "emoji": "🌬️",
-    "imagen": "https://media.falabella.com/falabellaCL/148874525_01/w=480,h=480,fit=pad",
-    "precioNormal": 52990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "KVPCONTROL16"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 46990,
-        "url": "https://www.falabella.com/falabella-cl/product/148874523/Ventilador-Pedestal-Pie-Silencioso-Control-Remoto-Kvpcontrol16-Kendal"
-      },
-      {
-        "tienda": "paris",
-        "precio": 46990,
-        "url": "https://www.paris.cl/ventilador-pedestal-pie-silencioso-control-remoto-kvpcontrol16-kendal-MKKPFITP7T.html"
-      }
-    ]
-  },
-  {
     "id": "electrolux-erb80",
     "auto": true,
     "nombre": "Aspiradora Robot 4 en 1 Wi Fi Mapeo Inteligente Autolimpieza ERB80 Electrolux",
@@ -2102,14 +2031,14 @@
     "emoji": "🤖",
     "imagen": "https://media.falabella.com/falabellaCL/80682150_1/w=480,h=480,fit=pad",
     "precioNormal": 379990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "ERB80"
     },
     "ofertas": [
       {
         "tienda": "falabella",
-        "precio": 229990,
+        "precio": 224990,
         "url": "https://www.falabella.com/falabella-cl/product/80682150/Aspiradora-Robot-ERB80-Electrolux"
       },
       {
@@ -2129,7 +2058,7 @@
     "emoji": "🤖",
     "imagen": "https://media.falabella.com/falabellaCL/139993863_01/w=480,h=480,fit=pad",
     "precioNormal": 159990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "ERB40",
       "Ancho": "32 cm",
@@ -2165,7 +2094,7 @@
     "emoji": "🧹",
     "imagen": "https://media.falabella.com/falabellaCL/151128635_01/w=480,h=480,fit=pad",
     "precioNormal": 129990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "ERG018"
     },
@@ -2192,7 +2121,7 @@
     "emoji": "🧹",
     "imagen": "https://media.falabella.com/sodimacCL/4228227_01/w=480,h=480,fit=pad",
     "precioNormal": 119990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "ERGO21",
       "Tipo": "Aspiradoras de arrastre",
@@ -2228,7 +2157,7 @@
     "emoji": "🧹",
     "imagen": "https://media.falabella.com/sodimacCL/7708866/w=480,h=480,fit=pad",
     "precioNormal": 299990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "EMC2500",
       "Ancho": "23 cm",
@@ -2259,7 +2188,7 @@
     "emoji": "🧹",
     "imagen": "https://media.falabella.com/falabellaCL/112055967_01/w=480,h=480,fit=pad",
     "precioNormal": 59990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "HLVA325J10"
     },
@@ -2277,6 +2206,33 @@
     ]
   },
   {
+    "id": "lenovo-w11pro",
+    "auto": true,
+    "nombre": "Notebook X360 Lenovo ThinkPad Yoga Core M3 4GB 128GB SSD 11 6 HD T ctil W11Pro",
+    "marca": "Lenovo",
+    "modelo": "W11PRO",
+    "categoria": "tecnologia",
+    "emoji": "💻",
+    "imagen": "https://media.falabella.com/falabellaCL/157140744_01/w=480,h=480,fit=pad",
+    "precioNormal": 299990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "W11PRO"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 184990,
+        "url": "https://www.falabella.com/falabella-cl/product/157140743/notebook-x360-lenovo-thinkpad-yoga-core-m3-4gb-128gb-ssd-11-6-hd-tactil-w11pro"
+      },
+      {
+        "tienda": "paris",
+        "precio": 189990,
+        "url": "https://www.paris.cl/notebook-x360-lenovo-thinkpad-yoga-core-m3-4gb-128gb-ssd-11-6-hd-t-ctil-w11pro-MKC0JIJGOV.html"
+      }
+    ]
+  },
+  {
     "id": "hp-fc0250la",
     "auto": true,
     "nombre": "Notebook 15-fc0250la AMD Ryzen 5 8GB RAM 512GB SSD 15.6'' FHD 60Hz HP",
@@ -2286,7 +2242,7 @@
     "emoji": "💻",
     "imagen": "https://media.falabella.com/falabellaCL/156832686_01/w=480,h=480,fit=pad",
     "precioNormal": 819990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "FC0250LA"
     },
@@ -2313,7 +2269,7 @@
     "emoji": "💻",
     "imagen": "https://media.falabella.com/falabellaCL/80726511_01/w=480,h=480,fit=pad",
     "precioNormal": 769990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "HU0050LA"
     },
@@ -2331,33 +2287,6 @@
     ]
   },
   {
-    "id": "acer-r7m11",
-    "auto": true,
-    "nombre": "Notebook Aspire Lite AL15-46P-R7M1-1 Ryzen 3 12GB RAM 256GB SSD 15.6'' FHD 60Hz Acer",
-    "marca": "Acer",
-    "modelo": "R7M11",
-    "categoria": "tecnologia",
-    "emoji": "💻",
-    "imagen": "https://media.falabella.com/falabellaCL/80817949_1/w=480,h=480,fit=pad",
-    "precioNormal": 619990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "R7M11"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 479990,
-        "url": "https://www.paris.cl/notebook-aspire-lite-al15-46p-r7m1-1-ryzen-3-12gb-ram-256gb-ssd-156-fhd-60hz-556770999.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 549990,
-        "url": "https://www.falabella.com/falabella-cl/product/80817949/acer-notebook-amd-ryzen-3-12gb-ram-256gb-ssd-pantalla-16"
-      }
-    ]
-  },
-  {
     "id": "blik-air500",
     "auto": true,
     "nombre": "Audífonos Bluetooth Air500 Negro Blik",
@@ -2367,7 +2296,7 @@
     "emoji": "🎧",
     "imagen": "https://media.falabella.com/falabellaCL/146398501_01/w=480,h=480,fit=pad",
     "precioNormal": 19990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "AIR500"
     },
@@ -2394,7 +2323,7 @@
     "emoji": "🔥",
     "imagen": "https://media.falabella.com/falabellaCL/146703811_01/w=480,h=480,fit=pad",
     "precioNormal": 349990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MG24TCSSLBK"
     },
@@ -2406,7 +2335,7 @@
       },
       {
         "tienda": "paris",
-        "precio": 219990,
+        "precio": 239990,
         "url": "https://www.paris.cl/cocina-a-gas-4-quemadores-mfo-mg24tcsslbk-negro-228462999.html"
       }
     ]
@@ -2421,7 +2350,7 @@
     "emoji": "🔥",
     "imagen": "https://media.falabella.com/falabellaCL/17052588_01/w=480,h=480,fit=pad",
     "precioNormal": 279990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CH-540NI",
       "Ancho": "49.5 cm",
@@ -2437,7 +2366,7 @@
       },
       {
         "tienda": "sodimac",
-        "precio": 209990,
+        "precio": 206890,
         "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7549466"
       },
       {
@@ -2455,9 +2384,9 @@
     "modelo": "660DHIN",
     "categoria": "cocina",
     "emoji": "🔥",
-    "imagen": "https://media.falabella.com/falabellaCL/80576961_1/w=480,h=480,fit=pad",
+    "imagen": "https://media.falabella.com/sodimacCL/7810776/w=480,h=480,fit=pad",
     "precioNormal": 559990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CH-660DHIN",
       "Ancho": "59,5 cm",
@@ -2475,11 +2404,6 @@
         "tienda": "sodimac",
         "precio": 404990,
         "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7810776"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 409990,
-        "url": "https://www.falabella.com/falabella-cl/product/80576961/Cocina-Hibrida-4-Quemadores-Doble-Horno-Ch-660DHIN-Sindelen"
       }
     ]
   },
@@ -2493,7 +2417,7 @@
     "emoji": "🔥",
     "imagen": "https://media.falabella.com/falabellaCL/17099073_1/w=480,h=480,fit=pad",
     "precioNormal": 669990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CH-770DHIN",
       "Ancho": "76 cm",
@@ -2529,7 +2453,7 @@
     "emoji": "🔥",
     "imagen": "https://media.falabella.com/falabellaCL/144221173_01/w=480,h=480,fit=pad",
     "precioNormal": 239990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CMC20AXX-2",
       "Ancho": "52.0 cm",
@@ -2565,7 +2489,7 @@
     "emoji": "🔥",
     "imagen": "https://media.falabella.com/falabellaCL/17123776_1/w=480,h=480,fit=pad",
     "precioNormal": 369990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "4QPI24NSCG"
     },
@@ -2583,33 +2507,6 @@
     ]
   },
   {
-    "id": "midea-5qpi30ns",
-    "auto": true,
-    "nombre": "Cocina a Gas 5 Quemadores MCG-5QPI30NS Acero Inoxidable Midea",
-    "marca": "Midea",
-    "modelo": "5QPI30NS",
-    "categoria": "cocina",
-    "emoji": "🔥",
-    "imagen": "https://media.falabella.com/falabellaCL/16864951_1/w=480,h=480,fit=pad",
-    "precioNormal": 419990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "5QPI30NS"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 319990,
-        "url": "https://www.paris.cl/cocina-a-gas-5-quemadores-mcg-5qpi30ns-acero-inoxidable-507886999.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 329990,
-        "url": "https://www.falabella.com/falabella-cl/product/16864951/Cocina-5-Quemadores-Horno-De-86.1Lt-Con-Grill-Gas-Licuado-Mcg-5Qpi30Ns-Midea"
-      }
-    ]
-  },
-  {
     "id": "sindelen-5050ng",
     "auto": true,
     "nombre": "Cocina a Gas 4 Quemadores CH-5050NG 49 cm Sindelen",
@@ -2619,7 +2516,7 @@
     "emoji": "🔥",
     "imagen": "https://media.falabella.com/sodimacCL/749369X_01/w=480,h=480,fit=pad",
     "precioNormal": 219990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CH-5050NG",
       "Ancho": "50 cm",
@@ -2646,29 +2543,29 @@
     ]
   },
   {
-    "id": "electron-ba8220",
+    "id": "midea-5qpi30ns",
     "auto": true,
-    "nombre": "Horno Airfryer 4 en 1 - Electron BA8220 25lts",
-    "marca": "Electron",
-    "modelo": "BA8220",
+    "nombre": "Cocina a Gas 5 Quemadores MCG-5QPI30NS Acero Inoxidable Midea",
+    "marca": "Midea",
+    "modelo": "5QPI30NS",
     "categoria": "cocina",
-    "emoji": "🥘",
-    "imagen": "https://media.falabella.com/falabellaCL/112650705_0001/w=480,h=480,fit=pad",
-    "precioNormal": 139990,
-    "actualizado": "2026-12-15",
+    "emoji": "🔥",
+    "imagen": "https://media.falabella.com/falabellaCL/16864951_1/w=480,h=480,fit=pad",
+    "precioNormal": 419990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "BA8220"
+      "Modelo": "5QPI30NS"
     },
     "ofertas": [
       {
         "tienda": "falabella",
-        "precio": 89990,
-        "url": "https://www.falabella.com/falabella-cl/product/112650704/horno-airfryer-4-en-1-electron-ba8220-25lts"
+        "precio": 329990,
+        "url": "https://www.falabella.com/falabella-cl/product/16864951/Cocina-5-Quemadores-Horno-De-86.1Lt-Con-Grill-Gas-Licuado-Mcg-5Qpi30Ns-Midea"
       },
       {
         "tienda": "paris",
-        "precio": 89990,
-        "url": "https://www.paris.cl/horno-airfryer-4-en-1-electron-ba8220-25lts-MKKF4AG9TH.html"
+        "precio": 339990,
+        "url": "https://www.paris.cl/cocina-a-gas-5-quemadores-mcg-5qpi30ns-acero-inoxidable-507886999.html"
       }
     ]
   },
@@ -2682,7 +2579,7 @@
     "emoji": "🥘",
     "imagen": "https://media.falabella.com/falabellaCL/883403532_1/w=480,h=480,fit=pad",
     "precioNormal": 169990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WEO-100CS",
       "Ancho": "68,2 cm",
@@ -2713,7 +2610,7 @@
     "emoji": "🥘",
     "imagen": "https://media.falabella.com/sodimacCL/7668821_001/w=480,h=480,fit=pad",
     "precioNormal": 59990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "HE-350NG",
       "Ancho": "51 cm",
@@ -2749,7 +2646,7 @@
     "emoji": "🥘",
     "imagen": "https://media.falabella.com/falabellaCL/145411951_0001/w=480,h=480,fit=pad",
     "precioNormal": 29990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "HE-105NG",
       "Ancho": "36 cm",
@@ -2785,7 +2682,7 @@
     "emoji": "💨",
     "imagen": "https://media.falabella.com/falabellaCL/143951383_01/w=480,h=480,fit=pad",
     "precioNormal": 119990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CM6045XV0",
       "Ancho": "60 cm",
@@ -2812,33 +2709,6 @@
     ]
   },
   {
-    "id": "sindelen-606ng",
-    "auto": true,
-    "nombre": "Campana Decorativa Pared Slim CA-606NG Negro 60 cm Sindelen",
-    "marca": "Sindelen",
-    "modelo": "606NG",
-    "categoria": "cocina",
-    "emoji": "💨",
-    "imagen": "https://media.falabella.com/falabellaCL/15945070_1/w=480,h=480,fit=pad",
-    "precioNormal": 69990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "606NG"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 42990,
-        "url": "https://www.paris.cl/campana-decorativa-pared-slim-ca-606ng-negro-60-cm-494695999.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 49990,
-        "url": "https://www.falabella.com/falabella-cl/product/15945070/Campana-Sindelen-CA-606NG-60-cms"
-      }
-    ]
-  },
-  {
     "id": "sindelen-600ain",
     "auto": true,
     "nombre": "Campana Automática CA-600AIN 60 cm Sindelen",
@@ -2848,7 +2718,7 @@
     "emoji": "💨",
     "imagen": "https://media.falabella.com/sodimacCL/7450540_01/w=480,h=480,fit=pad",
     "precioNormal": 149990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CA-600AIN",
       "Ancho": "60 cm",
@@ -2858,18 +2728,18 @@
     },
     "ofertas": [
       {
-        "tienda": "falabella",
-        "precio": 94990,
-        "url": "https://www.falabella.com/falabella-cl/product/125983778/Campana-Automatica-Convencional-60-cm-Inox-CA-600AIN"
-      },
-      {
         "tienda": "paris",
         "precio": 94990,
         "url": "https://www.paris.cl/campana-automatica-ca-600ain-60-cm-690713999.html"
       },
       {
+        "tienda": "falabella",
+        "precio": 99990,
+        "url": "https://www.falabella.com/falabella-cl/product/125983778/Campana-Automatica-Convencional-60-cm-Inox-CA-600AIN"
+      },
+      {
         "tienda": "sodimac",
-        "precio": 94990,
+        "precio": 99990,
         "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7450540"
       }
     ]
@@ -2884,7 +2754,7 @@
     "emoji": "💨",
     "imagen": "https://media.falabella.com/sodimacCL/6580238_01/w=480,h=480,fit=pad",
     "precioNormal": 59990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CA-605BL",
       "Tipo": "Campanas de muro",
@@ -2911,6 +2781,33 @@
     ]
   },
   {
+    "id": "sindelen-606ng",
+    "auto": true,
+    "nombre": "Campana Decorativa Pared Slim CA-606NG Negro 60 cm Sindelen",
+    "marca": "Sindelen",
+    "modelo": "606NG",
+    "categoria": "cocina",
+    "emoji": "💨",
+    "imagen": "https://media.falabella.com/sodimacCL/6612334_01/w=480,h=480,fit=pad",
+    "precioNormal": 59990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "606NG"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 42990,
+        "url": "https://www.falabella.com/falabella-cl/product/110084216/campana-convencional-60-cm-negro-ca-606ng"
+      },
+      {
+        "tienda": "paris",
+        "precio": 42990,
+        "url": "https://www.paris.cl/campana-decorativa-pared-slim-ca-606ng-negro-60-cm-494695999.html"
+      }
+    ]
+  },
+  {
     "id": "sindelen-630pp",
     "auto": true,
     "nombre": "Campana Decorativa Pared CA-630PP 60 cm Sindelen",
@@ -2920,7 +2817,7 @@
     "emoji": "💨",
     "imagen": "https://media.falabella.com/sodimacCL/4090918_01/w=480,h=480,fit=pad",
     "precioNormal": 109990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CA-630PP",
       "Tipo": "Campanas de muro",
@@ -2956,7 +2853,7 @@
     "emoji": "💨",
     "imagen": "https://media.falabella.com/falabellaCL/156785322_01/w=480,h=480,fit=pad",
     "precioNormal": 99990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "630NG"
     },
@@ -2983,7 +2880,7 @@
     "emoji": "💨",
     "imagen": "https://media.falabella.com/falabellaCL/151667301_01/w=480,h=480,fit=pad",
     "precioNormal": 99990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "635PNG"
     },
@@ -3010,7 +2907,7 @@
     "emoji": "🥤",
     "imagen": "https://media.falabella.com/falabellaCL/156302816_01/w=480,h=480,fit=pad",
     "precioNormal": 32990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MBL20",
       "Ancho": "21,6 cm",
@@ -3046,7 +2943,7 @@
     "emoji": "🥤",
     "imagen": "https://media.falabella.com/sodimacCL/7447027_01/w=480,h=480,fit=pad",
     "precioNormal": 37990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MJ-BL6006W",
       "Ancho": "19.5 cm",
@@ -3068,6 +2965,37 @@
     ]
   },
   {
+    "id": "blanik-bmb044",
+    "auto": true,
+    "nombre": "Licuadora 0.6 Litros Verde BMB044 Blanik",
+    "marca": "Blanik",
+    "modelo": "BMB044",
+    "categoria": "cocina",
+    "emoji": "🥤",
+    "imagen": "https://media.falabella.com/falabellaCL/119977847_01/w=480,h=480,fit=pad",
+    "precioNormal": 24990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "BMB044",
+      "Tipo": "Licuadoras",
+      "Ancho": "12 cm",
+      "Largo": "12 cm",
+      "Material": "Plástico"
+    },
+    "ofertas": [
+      {
+        "tienda": "sodimac",
+        "precio": 17790,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=318532X"
+      },
+      {
+        "tienda": "falabella",
+        "precio": 18990,
+        "url": "https://www.falabella.com/falabella-cl/product/119977846/MINI-BLENDER-VERDE"
+      }
+    ]
+  },
+  {
     "id": "thomas-300pb",
     "auto": true,
     "nombre": "Licuadora Personal Inox TH-300PB Thomas",
@@ -3077,7 +3005,7 @@
     "emoji": "🥤",
     "imagen": "https://media.falabella.com/falabellaCL/17113362_1/w=480,h=480,fit=pad",
     "precioNormal": 34990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "300PB"
     },
@@ -3104,7 +3032,7 @@
     "emoji": "🥤",
     "imagen": "https://media.falabella.com/falabellaCL/145411955_01/w=480,h=480,fit=pad",
     "precioNormal": 36990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "L-1600NG",
       "Ancho": "17 cm",
@@ -3131,6 +3059,42 @@
     ]
   },
   {
+    "id": "mademsa-mbl40",
+    "auto": true,
+    "nombre": "Licuadora 1.5 Litros MBL40 Negro Mademsa",
+    "marca": "Mademsa",
+    "modelo": "MBL40",
+    "categoria": "cocina",
+    "emoji": "🥤",
+    "imagen": "https://media.falabella.com/falabellaCL/139773203_01/w=480,h=480,fit=pad",
+    "precioNormal": 34990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "MBL40",
+      "Ancho": "21,6 cm",
+      "Largo": "17,4 cm",
+      "Material": "Jarra: vidrio / Cuchillos: SUS301",
+      "Alto": "36,3 cm"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 26990,
+        "url": "https://www.falabella.com/falabella-cl/product/139773202/licuadora-mademsa-1-5l-con-jarra-de-vidrio-y-6-velocidades-400w-mbl40-negra"
+      },
+      {
+        "tienda": "paris",
+        "precio": 28990,
+        "url": "https://www.paris.cl/licuadora-15-litros-mbl40-negro-686567999.html"
+      },
+      {
+        "tienda": "sodimac",
+        "precio": 29990,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=753468X"
+      }
+    ]
+  },
+  {
     "id": "mademsa-mbl30",
     "auto": true,
     "nombre": "Licuadora 0.6 Lts MBL30 Gris Mademsa",
@@ -3140,7 +3104,7 @@
     "emoji": "🥤",
     "imagen": "https://media.falabella.com/sodimacCL/7486596_01/w=480,h=480,fit=pad",
     "precioNormal": 34990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MBL30",
       "Ancho": "22 cm",
@@ -3167,69 +3131,56 @@
     ]
   },
   {
-    "id": "oster-blst4128",
+    "id": "sindelen-1500ng",
     "auto": true,
-    "nombre": "Licuadora Clásica 1.25 Litros Cobre BLST4128-052 Oster",
-    "marca": "Oster",
-    "modelo": "BLST4128",
+    "nombre": "Licuadora Jarro Plast. Sindelen L-1500ng 750w 1.5lt",
+    "marca": "Sindelen",
+    "modelo": "1500NG",
     "categoria": "cocina",
     "emoji": "🥤",
-    "imagen": "https://media.falabella.com/falabellaCL/112801062_01/w=480,h=480,fit=pad",
-    "precioNormal": 76990,
-    "actualizado": "2026-12-15",
+    "imagen": "https://media.falabella.com/falabellaCL/145401718_01/w=480,h=480,fit=pad",
+    "precioNormal": 21990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "BLST4128-052",
-      "Tipo": "Licuadoras",
-      "Ancho": "24 cm",
-      "Largo": "20 cm",
-      "Material": "Jarra de vidrio"
+      "Modelo": "1500NG"
     },
     "ofertas": [
       {
         "tienda": "falabella",
-        "precio": 61990,
-        "url": "https://www.falabella.com/falabella-cl/product/112801061/Licuadora-clasica-Oster%C2%AE-cobre,-ergonomica,-3-velocidades-BLST4128"
+        "precio": 16990,
+        "url": "https://www.falabella.com/falabella-cl/product/145401717/Licuadora-Jarro-Plast.-Sindelen-L-1500ng-750w-1.5lt"
       },
       {
-        "tienda": "sodimac",
-        "precio": 63390,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=6498671"
+        "tienda": "paris",
+        "precio": 16990,
+        "url": "https://www.paris.cl/licuadora-jarro-plast-sindelen-l-1500ng-750w-15lt-MKQBG54TN8.html"
       }
     ]
   },
   {
-    "id": "mademsa-mbl40",
+    "id": "thomas-165del",
     "auto": true,
-    "nombre": "Licuadora 1.5 Litros MBL40 Negro Mademsa",
-    "marca": "Mademsa",
-    "modelo": "MBL40",
+    "nombre": "Cafetera Espresso LateKaffee 20 TH-165DEL Thomas",
+    "marca": "Thomas",
+    "modelo": "165DEL",
     "categoria": "cocina",
-    "emoji": "🥤",
-    "imagen": "https://media.falabella.com/sodimacCL/753468X_01/w=480,h=480,fit=pad",
-    "precioNormal": 34990,
-    "actualizado": "2026-12-15",
+    "emoji": "☕",
+    "imagen": "https://media.falabella.com/falabellaCL/17248351_1/w=480,h=480,fit=pad",
+    "precioNormal": 259990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "MBL40",
-      "Ancho": "21,6 cm",
-      "Largo": "17,4 cm",
-      "Material": "Jarra: vidrio / Cuchillos: SUS301",
-      "Alto": "36,3 cm"
+      "Modelo": "165DEL"
     },
     "ofertas": [
       {
         "tienda": "paris",
-        "precio": 28990,
-        "url": "https://www.paris.cl/licuadora-15-litros-mbl40-negro-686567999.html"
+        "precio": 149990,
+        "url": "https://www.paris.cl/cafetera-espresso-latekaffee-20-th-165del-932926999.html"
       },
       {
         "tienda": "falabella",
-        "precio": 29990,
-        "url": "https://www.falabella.com/falabella-cl/product/129988972/Licuadora-1.5-Litros-Negro-MBL40"
-      },
-      {
-        "tienda": "sodimac",
-        "precio": 29990,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=753468X"
+        "precio": 159990,
+        "url": "https://www.falabella.com/falabella-cl/product/17248351/Cafetera-Expresso-TH-165DEL-Thomas"
       }
     ]
   },
@@ -3243,7 +3194,7 @@
     "emoji": "☕",
     "imagen": "https://media.falabella.com/falabellaCL/7042510_1/w=480,h=480,fit=pad",
     "precioNormal": 109990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "UT-Kaffee20bar",
       "Tipo": "Cafeteras expresso",
@@ -3270,60 +3221,6 @@
     ]
   },
   {
-    "id": "thomas-165del",
-    "auto": true,
-    "nombre": "Cafetera Espresso LateKaffee 20 TH-165DEL Thomas",
-    "marca": "Thomas",
-    "modelo": "165DEL",
-    "categoria": "cocina",
-    "emoji": "☕",
-    "imagen": "https://media.falabella.com/falabellaCL/17248351_1/w=480,h=480,fit=pad",
-    "precioNormal": 259990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "165DEL"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 159990,
-        "url": "https://www.paris.cl/cafetera-espresso-latekaffee-20-th-165del-932926999.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 169990,
-        "url": "https://www.falabella.com/falabella-cl/product/17248351/Cafetera-Expresso-TH-165DEL-Thomas"
-      }
-    ]
-  },
-  {
-    "id": "oster-bvstdcs51b",
-    "auto": true,
-    "nombre": "Cafetera de Filtro 600W 5 Tazas BVSTDCS51B Negro Oster",
-    "marca": "Oster",
-    "modelo": "BVSTDCS51B",
-    "categoria": "cocina",
-    "emoji": "☕",
-    "imagen": "https://media.falabella.com/falabellaCL/155952347_01/w=480,h=480,fit=pad",
-    "precioNormal": 27980,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "BVSTDCS51B"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 18990,
-        "url": "https://www.paris.cl/cafetera-de-filtro-600w-5-tazas-bvstdcs51b-negro-990680999.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 19980,
-        "url": "https://www.falabella.com/falabella-cl/product/155952346/cafetera-oster-5-tazas-funcion-pausa-y-servir-bvstdcs51b"
-      }
-    ]
-  },
-  {
     "id": "thomas-th130",
     "auto": true,
     "nombre": "Cafetera eléctrica 0,75 litros negro Thomas TH130",
@@ -3333,7 +3230,7 @@
     "emoji": "☕",
     "imagen": "https://media.falabella.com/falabellaCL/16254864_1/w=480,h=480,fit=pad",
     "precioNormal": 19990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "TH-130",
       "Tipo": "Cafeteras con filtro",
@@ -3364,14 +3261,14 @@
     "emoji": "☕",
     "imagen": "https://media.falabella.com/falabellaCL/17418706_1/w=480,h=480,fit=pad",
     "precioNormal": 849990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "EP554790"
     },
     "ofertas": [
       {
         "tienda": "falabella",
-        "precio": 629990,
+        "precio": 609990,
         "url": "https://www.falabella.com/falabella-cl/product/17418706/CAFETERA-ESPRES-FULL-AUTO-EP5547-90"
       },
       {
@@ -3391,7 +3288,7 @@
     "emoji": "☕",
     "imagen": "https://media.falabella.com/falabellaCL/154723873_01/w=480,h=480,fit=pad",
     "precioNormal": 27990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "1800DIN"
     },
@@ -3409,6 +3306,68 @@
     ]
   },
   {
+    "id": "maigas-sc265n",
+    "auto": true,
+    "nombre": "Batidora 5 litros + molino de carne negra Maigas SC265N",
+    "marca": "Maigas",
+    "modelo": "SC265N",
+    "categoria": "cocina",
+    "emoji": "🥣",
+    "imagen": "https://media.falabella.com/falabellaCL/121753965_01/w=480,h=480,fit=pad",
+    "precioNormal": 299000,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "SC-265N",
+      "Ancho": "22 cm",
+      "Largo": "33 cm",
+      "Material": "Aluminio",
+      "Alto": "36 cm"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 149990,
+        "url": "https://www.falabella.com/falabella-cl/product/121753962/Batidora-Lorenzza-Negra-5-LT-+-Molino-de-Carne-10-Velocidades-SC265N"
+      },
+      {
+        "tienda": "sodimac",
+        "precio": 149990,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=6988393"
+      }
+    ]
+  },
+  {
+    "id": "maigas-sc212e",
+    "auto": true,
+    "nombre": "Batidora Vaso 7 l 1300 W Inox SC-212E Maigas",
+    "marca": "Maigas",
+    "modelo": "SC212E",
+    "categoria": "cocina",
+    "emoji": "🥣",
+    "imagen": "https://media.falabella.com/falabellaCL/121752582_01/w=480,h=480,fit=pad",
+    "precioNormal": 189900,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "SC-212E",
+      "Ancho": "24 cm",
+      "Largo": "40 cm",
+      "Material": "Plástico ABS + acero inox",
+      "Alto": "31.5 cm"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 129990,
+        "url": "https://www.falabella.com/falabella-cl/product/121752581/Batidora-Lorenzza-Gris-7-LT-6-Velocidades-SC212E"
+      },
+      {
+        "tienda": "sodimac",
+        "precio": 179990,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=6988342"
+      }
+    ]
+  },
+  {
     "id": "maigas-favb20f",
     "auto": true,
     "nombre": "Batidora de pedestal 20 litros blanco Maigas FAVB20F",
@@ -3418,7 +3377,7 @@
     "emoji": "🥣",
     "imagen": "https://media.falabella.com/falabellaCL/122073605_01/w=480,h=480,fit=pad",
     "precioNormal": 639900,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "FAVB20F",
       "Tipo": "Batidoras de pie",
@@ -3440,29 +3399,60 @@
     ]
   },
   {
-    "id": "thomas-915pnd",
+    "id": "maigas-sc232n",
     "auto": true,
-    "nombre": "Batidora de Pedestal Planetary TH-915PND Thomas",
-    "marca": "Thomas",
-    "modelo": "915PND",
+    "nombre": "Batidora Vaso 4 l 800 W Negro SC-232N Maigas",
+    "marca": "Maigas",
+    "modelo": "SC232N",
     "categoria": "cocina",
     "emoji": "🥣",
-    "imagen": "https://media.falabella.com/falabellaCL/80753737_1/w=480,h=480,fit=pad",
-    "precioNormal": 99990,
-    "actualizado": "2026-12-15",
+    "imagen": "https://media.falabella.com/falabellaCL/121751278_01/w=480,h=480,fit=pad",
+    "precioNormal": 89990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "915PND"
+      "Modelo": "SC-232N",
+      "Ancho": "22 cm",
+      "Largo": "34 cm",
+      "Material": "Plástico ABS",
+      "Alto": "31 cm"
     },
     "ofertas": [
       {
         "tienda": "falabella",
-        "precio": 74990,
-        "url": "https://www.falabella.com/falabella-cl/product/80753737/batidora-planetary-th-915pnd-thomas"
+        "precio": 64990,
+        "url": "https://www.falabella.com/falabella-cl/product/121751277/Batidora-Lorenzza-Negra-4-LT-6-Velocidades-SC232N"
+      },
+      {
+        "tienda": "sodimac",
+        "precio": 79990,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=6988237"
+      }
+    ]
+  },
+  {
+    "id": "maigas-sc265dn",
+    "auto": true,
+    "nombre": "Batidora de pedestal 5 litros negra Lorenzza SC265DN Maigas",
+    "marca": "Maigas",
+    "modelo": "SC265DN",
+    "categoria": "cocina",
+    "emoji": "🥣",
+    "imagen": "https://media.falabella.com/falabellaCL/121753050_01/w=480,h=480,fit=pad",
+    "precioNormal": 179900,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "SC265DN"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 139990,
+        "url": "https://www.falabella.com/falabella-cl/product/121753046/Batidora-Lorenzza-5-LT-Negra-6-Velocidades-SC265DN"
       },
       {
         "tienda": "paris",
-        "precio": 94990,
-        "url": "https://www.paris.cl/batidora-de-pedestal-planetary-th-915pnd-470749999.html"
+        "precio": 139990,
+        "url": "https://www.paris.cl/batidora-de-pedestal-5-litros-negra-lorenzza-sc265dn-MKG4HXRYC5.html"
       }
     ]
   },
@@ -3476,7 +3466,7 @@
     "emoji": "🥣",
     "imagen": "https://media.falabella.com/falabellaCL/145806121_01/w=480,h=480,fit=pad",
     "precioNormal": 14990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "500BL"
     },
@@ -3503,7 +3493,7 @@
     "emoji": "🥣",
     "imagen": "https://media.falabella.com/falabellaCL/145656135_01/w=480,h=480,fit=pad",
     "precioNormal": 11990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "1500BL"
     },
@@ -3530,7 +3520,7 @@
     "emoji": "🥣",
     "imagen": "https://media.falabella.com/falabellaCL/145362636_01/w=480,h=480,fit=pad",
     "precioNormal": 79990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "BP-4500BL",
       "Tipo": "Batidoras de pie",
@@ -3552,91 +3542,6 @@
     ]
   },
   {
-    "id": "sindelen-3005tp",
-    "auto": true,
-    "nombre": "Batidora Manual 5 velocidades + Turbo B-3005TP Sindelen",
-    "marca": "Sindelen",
-    "modelo": "3005TP",
-    "categoria": "cocina",
-    "emoji": "🥣",
-    "imagen": "https://media.falabella.com/falabellaCL/145411188_01/w=480,h=480,fit=pad",
-    "precioNormal": 19990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "3005TP"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 17990,
-        "url": "https://www.falabella.com/falabella-cl/product/145411187/Batidora-Manual-5-velocidades-+-Turbo-B-3005TP"
-      },
-      {
-        "tienda": "paris",
-        "precio": 17990,
-        "url": "https://www.paris.cl/batidora-manual-5-velocidades-turbo-b-3005tp-MKD9DT0Z3E.html"
-      }
-    ]
-  },
-  {
-    "id": "black-decker-mx900",
-    "auto": true,
-    "nombre": "Batidora Black+Decker MX900",
-    "marca": "Black+Decker",
-    "modelo": "MX900",
-    "categoria": "cocina",
-    "emoji": "🥣",
-    "imagen": "https://media.falabella.com/falabellaCL/112055952_01/w=480,h=480,fit=pad",
-    "precioNormal": 39990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "MX900"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 35990,
-        "url": "https://www.falabella.com/falabella-cl/product/112055948/Batidora-Black+Decker-MX900"
-      },
-      {
-        "tienda": "paris",
-        "precio": 39990,
-        "url": "https://www.paris.cl/batidora-blackdecker-mx900-MK78XXCRHW.html"
-      }
-    ]
-  },
-  {
-    "id": "oster-fpsthm360r",
-    "auto": true,
-    "nombre": "Batidora de Mano 7 Velocidades 320W FPSTHM360R Rojo Oster",
-    "marca": "Oster",
-    "modelo": "FPSTHM360R",
-    "categoria": "cocina",
-    "emoji": "🥣",
-    "imagen": "https://media.falabella.com/sodimacCL/7431139/w=480,h=480,fit=pad",
-    "precioNormal": 32990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "FPSTHM360R-052",
-      "Ancho": "23 cm",
-      "Largo": "11.5 cm",
-      "Alto": "22 cm",
-      "Alimentación": "Eléctrica"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 29990,
-        "url": "https://www.paris.cl/batidora-de-mano-7-velocidades-320w-fpsthm360r-rojo-560870999.html"
-      },
-      {
-        "tienda": "sodimac",
-        "precio": 29990,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7431139"
-      }
-    ]
-  },
-  {
     "id": "philips-hr730190",
     "auto": true,
     "nombre": "Procesador De Alimentos Philips Hr7301/90 750w Con Licuadora",
@@ -3646,7 +3551,7 @@
     "emoji": "🥗",
     "imagen": "https://media.falabella.com/falabellaCL/120278640_01/w=480,h=480,fit=pad",
     "precioNormal": 79990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "HR730190"
     },
@@ -3673,7 +3578,7 @@
     "emoji": "🥗",
     "imagen": "https://media.falabella.com/sodimacCL/7627564_01/w=480,h=480,fit=pad",
     "precioNormal": 34990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Material": "Cuerpo: Plástico | Cuchillas: Acero Inoxidable",
       "Capacidad": "710 ml",
@@ -3703,7 +3608,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/falabellaCL/17337307_1/w=480,h=480,fit=pad",
     "precioNormal": 419990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "SFH-202BL",
       "Ancho": "81,8 cm",
@@ -3739,7 +3644,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/falabellaCL/153664530_01/w=480,h=480,fit=pad",
     "precioNormal": 219990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "M100DI"
     },
@@ -3766,7 +3671,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/falabellaCL/152499180_01/w=480,h=480,fit=pad",
     "precioNormal": 239990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "M191V"
     },
@@ -3784,33 +3689,6 @@
     ]
   },
   {
-    "id": "hisense-ft145n1bwf",
-    "auto": true,
-    "nombre": "Freezer Horizontal Hisense 141 Lts Frio Directo FT145N1BWF",
-    "marca": "Hisense",
-    "modelo": "FT145N1BWF",
-    "categoria": "refrigeracion",
-    "emoji": "🧊",
-    "imagen": "https://media.falabella.com/falabellaCL/80748689_1/w=480,h=480,fit=pad",
-    "precioNormal": 219990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "FT145N1BWF"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 139990,
-        "url": "https://www.paris.cl/freezer-horizontal-hisense-141-lts-frio-directo-ft145n1bwf-MKOMAAEM6V.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 159990,
-        "url": "https://www.falabella.com/falabella-cl/product/80748689/congelador-horizontal-141-lts-ft145n1bwf-hisense"
-      }
-    ]
-  },
-  {
     "id": "mademsa-m150di",
     "auto": true,
     "nombre": "Congelador Horizontal Frío Directo 142 Litros M150DI Mademsa",
@@ -3820,7 +3698,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/sodimacCL/7915527_001/w=480,h=480,fit=pad",
     "precioNormal": 249990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "M150DI"
     },
@@ -3832,7 +3710,7 @@
       },
       {
         "tienda": "paris",
-        "precio": 159990,
+        "precio": 169990,
         "url": "https://www.paris.cl/congelador-horizontal-frio-directo-142-litros-m150di-494643999.html"
       }
     ]
@@ -3847,7 +3725,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/falabellaCL/146703178_01/w=480,h=480,fit=pad",
     "precioNormal": 309990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MFV-1600B208FN",
       "Tipo": "Freezers verticales",
@@ -3883,7 +3761,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/falabellaCL/124314483_01/w=480,h=480,fit=pad",
     "precioNormal": 379990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "SFV-205SI",
       "Ancho": "54.5 cm",
@@ -3919,7 +3797,7 @@
     "emoji": "🧊",
     "imagen": "https://media.falabella.com/sodimacCL/6012744_001/w=480,h=480,fit=pad",
     "precioNormal": 209990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MFH-1430B186C",
       "Tipo": "Freezers horizontales",
@@ -3941,6 +3819,33 @@
     ]
   },
   {
+    "id": "midea-mdrc321fee50",
+    "auto": true,
+    "nombre": "Freezer Horizontal No Frost 233 lts MDRC321FEE50 Midea",
+    "marca": "Midea",
+    "modelo": "MDRC321FEE50",
+    "categoria": "refrigeracion",
+    "emoji": "🧊",
+    "imagen": "https://media.falabella.com/falabellaCL/154997400_01/w=480,h=480,fit=pad",
+    "precioNormal": 379990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "MDRC321FEE50"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 269990,
+        "url": "https://www.falabella.com/falabella-cl/product/154997399/freezer-horizontal-no-frost-233-lts-mdrc321fee50"
+      },
+      {
+        "tienda": "paris",
+        "precio": 269990,
+        "url": "https://www.paris.cl/freezer-horizontal-no-frost-233-lts-mdrc321fee50-MKNOEA0MPX.html"
+      }
+    ]
+  },
+  {
     "id": "midea-mdwef1533gbs",
     "auto": true,
     "nombre": "Lavavajillas Frontal 15 Cubiertos MDWEF1533GBS Negro Midea",
@@ -3950,34 +3855,34 @@
     "emoji": "🍽️",
     "imagen": "https://media.falabella.com/sodimacCL/7846630_01/w=480,h=480,fit=pad",
     "precioNormal": 799990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MDWEF1533GBS"
     },
     "ofertas": [
       {
+        "tienda": "paris",
+        "precio": 449990,
+        "url": "https://www.paris.cl/lavavajillas-frontal-15-cubiertos-mdwef1533gbs-negro-323603999.html"
+      },
+      {
         "tienda": "falabella",
         "precio": 489990,
         "url": "https://www.falabella.com/falabella-cl/product/149778189/lavavajillas-15-cubiertos-mdwef1533gbs"
-      },
-      {
-        "tienda": "paris",
-        "precio": 509990,
-        "url": "https://www.paris.cl/lavavajillas-frontal-15-cubiertos-mdwef1533gbs-negro-323603999.html"
       }
     ]
   },
   {
     "id": "thomas-dw13ci",
     "auto": true,
-    "nombre": "Lavavajillas 13 Cubiertos Inox Silver TH-DW13Ci Thomas",
+    "nombre": "Lavavajillas 13 Cubiertos TH-DW13Ci Thomas",
     "marca": "Thomas",
     "modelo": "DW13CI",
     "categoria": "lavado",
     "emoji": "🍽️",
     "imagen": "https://media.falabella.com/falabellaCL/144122761_01/w=480,h=480,fit=pad",
     "precioNormal": 599990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "TH-DW13Ci",
       "Ancho": "60 cm",
@@ -3990,11 +3895,6 @@
         "tienda": "sodimac",
         "precio": 399990,
         "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7751044"
-      },
-      {
-        "tienda": "paris",
-        "precio": 419990,
-        "url": "https://www.paris.cl/lavavajillas-13-cubiertos-inox-silver-th-dw13ci-199149999.html"
       },
       {
         "tienda": "falabella",
@@ -4013,7 +3913,7 @@
     "emoji": "🍽️",
     "imagen": "https://media.falabella.com/sodimacCL/3806545_1/w=480,h=480,fit=pad",
     "precioNormal": 499990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "DW60M6040FW/ZS",
       "Tipo": "Lavavajillas",
@@ -4049,7 +3949,7 @@
     "emoji": "🍽️",
     "imagen": "https://media.falabella.com/sodimacCL/6472362_01/w=480,h=480,fit=pad",
     "precioNormal": 339990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MLV-12SI5203",
       "Tipo": "Lavavajillas",
@@ -4064,50 +3964,14 @@
         "url": "https://www.falabella.com/falabella-cl/product/110004804/lavavajillas-12-cubiertos-inox-mlv-12si5203"
       },
       {
-        "tienda": "paris",
-        "precio": 249990,
-        "url": "https://www.paris.cl/lavavajillas-countertop-12-cubiertos-mlv-12si5203-724228999.html"
-      },
-      {
         "tienda": "sodimac",
         "precio": 249990,
         "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=6472362"
-      }
-    ]
-  },
-  {
-    "id": "thomas-dw16ca",
-    "auto": true,
-    "nombre": "Lavavajillas 16 Cubiertos Inox Dark-Grey TH-DW16CA Thomas",
-    "marca": "Thomas",
-    "modelo": "DW16CA",
-    "categoria": "lavado",
-    "emoji": "🍽️",
-    "imagen": "https://media.falabella.com/falabellaCL/144134677_01/w=480,h=480,fit=pad",
-    "precioNormal": 699990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "TH-DW16CA",
-      "Ancho": "60 cm",
-      "Material": "Cuerpo Acero Inoxidable",
-      "Alto": "85 cm",
-      "Profundidad": "60 cm"
-    },
-    "ofertas": [
-      {
-        "tienda": "sodimac",
-        "precio": 529990,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7751036"
       },
       {
         "tienda": "paris",
-        "precio": 549990,
-        "url": "https://www.paris.cl/lavavajillas-16-cubiertos-inox-dark-grey-th-dw16ca-199151999.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 569990,
-        "url": "https://www.falabella.com/falabella-cl/product/144134676/lavavajillas-16-cubiertos-inox-dark-grey-th-dw16ca"
+        "precio": 279990,
+        "url": "https://www.paris.cl/lavavajillas-countertop-12-cubiertos-mlv-12si5203-724228999.html"
       }
     ]
   },
@@ -4121,7 +3985,7 @@
     "emoji": "🍽️",
     "imagen": "https://media.falabella.com/sodimacCL/7518579_01/w=480,h=480,fit=pad",
     "precioNormal": 209990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MDWTF0602MS",
       "Ancho": "55 cm",
@@ -4156,7 +4020,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/falabellaCL/16973197_1/w=480,h=480,fit=pad",
     "precioNormal": 569990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WD9MVC4S6",
       "Ancho": "60 cm",
@@ -4167,13 +4031,44 @@
     "ofertas": [
       {
         "tienda": "falabella",
-        "precio": 379990,
+        "precio": 389990,
         "url": "https://www.falabella.com/falabella-cl/product/16973197/Lavadora-y-Secadora-9-5-Kg-LG-WD9MVC4S6-AI-DD"
       },
       {
         "tienda": "sodimac",
         "precio": 429990,
         "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7460317"
+      }
+    ]
+  },
+  {
+    "id": "lg-wd14vvc4s6c",
+    "auto": true,
+    "nombre": "Lavadora Secadora 14/8 kg Platinum WD14VVC4S6C LG",
+    "marca": "LG",
+    "modelo": "WD14VVC4S6C",
+    "categoria": "lavado",
+    "emoji": "🧺",
+    "imagen": "https://media.falabella.com/falabellaCL/16471625_1/w=480,h=480,fit=pad",
+    "precioNormal": 829990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "WD14VVC4S6C",
+      "Ancho": "600 cm",
+      "Alto": "850 mm",
+      "Alimentación": "Eléctrica",
+      "Potencia": "2000 W"
+    },
+    "ofertas": [
+      {
+        "tienda": "sodimac",
+        "precio": 568090,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7197136"
+      },
+      {
+        "tienda": "falabella",
+        "precio": 579990,
+        "url": "https://www.falabella.com/falabella-cl/product/16471625/Lavadora-y-Secadora-14-8-Kg-LG-WD14VVC4S6C-AI-DD"
       }
     ]
   },
@@ -4187,7 +4082,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/falabellaCL/160229680_01/w=480,h=480,fit=pad",
     "precioNormal": 699990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "D10KCBC"
     },
@@ -4212,9 +4107,9 @@
     "modelo": "WD12WVC5S6",
     "categoria": "lavado",
     "emoji": "🧺",
-    "imagen": "https://media.falabella.com/sodimacCL/733723X_01/w=480,h=480,fit=pad",
+    "imagen": "https://media.falabella.com/falabellaCL/151021834_01/w=480,h=480,fit=pad",
     "precioNormal": 569990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WD12WVC5S6",
       "Ancho": "60 cm",
@@ -4226,7 +4121,7 @@
       {
         "tienda": "falabella",
         "precio": 409990,
-        "url": "https://www.falabella.com/falabella-cl/product/119465588/lavadora-secadora-12-7-kg-blanco-wd12wvc5s6"
+        "url": "https://www.falabella.com/falabella-cl/product/151021833/lavadora-secadora-12kg7kg-con-aidd"
       },
       {
         "tienda": "sodimac",
@@ -4236,33 +4131,38 @@
     ]
   },
   {
-    "id": "lg-wd14wvc4s6",
+    "id": "midea-md200c110w",
     "auto": true,
-    "nombre": "Lavadora Secadora 14/8 kg Blanco WD14WVC4S6 LG",
-    "marca": "LG",
-    "modelo": "WD14WVC4S6",
+    "nombre": "Secadora Eléctrica Condensación Frontal 11 kg MD200C110W/T Midea",
+    "marca": "Midea",
+    "modelo": "MD200C110W",
     "categoria": "lavado",
     "emoji": "🧺",
-    "imagen": "https://media.falabella.com/sodimacCL/7196482_01/w=480,h=480,fit=pad",
-    "precioNormal": 699990,
-    "actualizado": "2026-12-15",
+    "imagen": "https://media.falabella.com/sodimacCL/7540515_01/w=480,h=480,fit=pad",
+    "precioNormal": 399990,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "WD14WVC4S6",
-      "Ancho": "60 cm",
-      "Alto": "85 cm",
-      "Alimentación": "Eléctrica",
-      "Potencia": "2000 W"
+      "Modelo": "MD200C110W/T",
+      "Ancho": "61,5 cm",
+      "Material": "Metálico",
+      "Alto": "84,5 cm",
+      "Alimentación": "AC/DC"
     },
     "ofertas": [
       {
+        "tienda": "paris",
+        "precio": 369990,
+        "url": "https://www.paris.cl/secadora-condensacion-11-kg-hygiene-dry-titanium-701997999.html"
+      },
+      {
         "tienda": "falabella",
-        "precio": 507490,
-        "url": "https://www.falabella.com/falabella-cl/product/113950764/lavadora-secadora-14-8-kg-blanco-wd14wvc4s6"
+        "precio": 399990,
+        "url": "https://www.falabella.com/falabella-cl/product/130316213/secadora-de-ropa-11-kg-carga-frontal-con-condensacion-titanium-md200c110w-t"
       },
       {
         "tienda": "sodimac",
-        "precio": 507490,
-        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7196482"
+        "precio": 399990,
+        "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=7540515"
       }
     ]
   },
@@ -4276,7 +4176,7 @@
     "emoji": "🧺",
     "imagen": "https://media.falabella.com/falabellaCL/144141898_01/w=480,h=480,fit=pad",
     "precioNormal": 624990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "SME26N5MNBCL0",
       "Ancho": "68.8 cm",
@@ -4312,7 +4212,7 @@
     "emoji": "👕",
     "imagen": "https://media.falabella.com/sodimacCL/6686095/w=480,h=480,fit=pad",
     "precioNormal": 17990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "GCSTBS5001",
       "Tipo": "Planchas a vapor",
@@ -4343,7 +4243,7 @@
     "emoji": "🔥",
     "imagen": "https://media.falabella.com/falabellaCL/16044549_1/w=480,h=480,fit=pad",
     "precioNormal": 149990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "5250NG"
     },
@@ -4370,7 +4270,7 @@
     "emoji": "🔊",
     "imagen": "https://media.falabella.com/falabellaCL/80056539_1/w=480,h=480,fit=pad",
     "precioNormal": 149990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "BASS400"
     },
@@ -4397,7 +4297,7 @@
     "emoji": "🖨️",
     "imagen": "https://media.falabella.com/falabellaCL/17297264_1/w=480,h=480,fit=pad",
     "precioNormal": 376990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MFCT930DW"
     },
@@ -4424,14 +4324,14 @@
     "emoji": "🖨️",
     "imagen": "https://media.falabella.com/sodimacCL/7668333_01/w=480,h=480,fit=pad",
     "precioNormal": 169990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "DCPT230"
     },
     "ofertas": [
       {
         "tienda": "falabella",
-        "precio": 125990,
+        "precio": 129990,
         "url": "https://www.falabella.com/falabella-cl/product/139748127/impresora-multifuncional-inyeccion-a-color-dcpt230-negro"
       },
       {
@@ -4451,7 +4351,7 @@
     "emoji": "🖨️",
     "imagen": "https://media.falabella.com/falabellaCL/17297263_1/w=480,h=480,fit=pad",
     "precioNormal": 279990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "DCPT730DW"
     },
@@ -4478,7 +4378,7 @@
     "emoji": "🖨️",
     "imagen": "https://media.falabella.com/falabellaCL/17297262_1/w=480,h=480,fit=pad",
     "precioNormal": 229990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "DCPT530DW"
     },
@@ -4505,47 +4405,20 @@
     "emoji": "🖨️",
     "imagen": "https://media.falabella.com/sodimacCL/4193466_01/w=480,h=480,fit=pad",
     "precioNormal": 149990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "DCP1617NW"
     },
     "ofertas": [
       {
         "tienda": "falabella",
-        "precio": 125990,
+        "precio": 137990,
         "url": "https://www.falabella.com/falabella-cl/product/110386297/impresora-multifuncional-laser-monocromatica-dcp1617nw-con-wifi"
       },
       {
         "tienda": "paris",
         "precio": 144990,
         "url": "https://www.paris.cl/impresora-multifuncional-dcp1617nw-483325999.html"
-      }
-    ]
-  },
-  {
-    "id": "brother-dcpl2540dw",
-    "auto": true,
-    "nombre": "Multifuncional Láser Brother DCPL2540DW",
-    "marca": "Brother",
-    "modelo": "DCPL2540DW",
-    "categoria": "tecnologia",
-    "emoji": "🖨️",
-    "imagen": "https://media.falabella.com/falabellaCL/8447249_1/w=480,h=480,fit=pad",
-    "precioNormal": 279990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "DCPL2540DW"
-    },
-    "ofertas": [
-      {
-        "tienda": "paris",
-        "precio": 244990,
-        "url": "https://www.paris.cl/multifuncional-laser-brother-dcpl2540dw-483321999.html"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 249990,
-        "url": "https://www.falabella.com/falabella-cl/product/8447249/Impresora-Multifuncional-Laser-DCPL2540DW-Monocromatico-WiFi-Duplex-ADF-Ethernet-Brother"
       }
     ]
   },
@@ -4559,7 +4432,7 @@
     "emoji": "📶",
     "imagen": "https://media.falabella.com/falabellaCL/124372583_01/w=480,h=480,fit=pad",
     "precioNormal": 38990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "AC750"
     },
@@ -4586,7 +4459,7 @@
     "emoji": "📶",
     "imagen": "https://media.falabella.com/falabellaCL/146468417_01/w=480,h=480,fit=pad",
     "precioNormal": 33490,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MW306R"
     },
@@ -4604,6 +4477,33 @@
     ]
   },
   {
+    "id": "tp-link-axe75",
+    "auto": true,
+    "nombre": "Router WiFi 6E Tri-Band TP-Link Archer AXE75 AXE5400 5400 Mbps",
+    "marca": "Tp Link",
+    "modelo": "AXE75",
+    "categoria": "tecnologia",
+    "emoji": "📶",
+    "imagen": "https://media.falabella.com/falabellaCL/154327152_01/w=480,h=480,fit=pad",
+    "precioNormal": 210990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "AXE75"
+    },
+    "ofertas": [
+      {
+        "tienda": "paris",
+        "precio": 165090,
+        "url": "https://www.paris.cl/router-wifi-6e-tri-band-tp-link-archer-axe75-axe5400-5400-mbps-MK7DJ2K7UY.html"
+      },
+      {
+        "tienda": "falabella",
+        "precio": 172490,
+        "url": "https://www.falabella.com/falabella-cl/product/154327151/router-wifi-6e-tri-band-axe75-axe5400-tp-link"
+      }
+    ]
+  },
+  {
     "id": "tp-link-wr820n",
     "auto": true,
     "nombre": "Router Tp Link 300Mbps Multimodo Wifi 2 Antenas Fijas De 5Dbi Tl Wr820N",
@@ -4613,7 +4513,7 @@
     "emoji": "📶",
     "imagen": "https://media.falabella.com/falabellaCL/150848922_01/w=480,h=480,fit=pad",
     "precioNormal": 23990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WR820N"
     },
@@ -4631,70 +4531,43 @@
     ]
   },
   {
-    "id": "tp-link-axe5400",
+    "id": "tp-link-mr3420",
     "auto": true,
-    "nombre": "Router WiFi 6E Tri-Band AXE75 AXE5400 TP-Link",
+    "nombre": "Router WiFi Inalambrico 3G 4G N 300mbps Tl mr3420 Tp Link",
     "marca": "Tp Link",
-    "modelo": "AXE5400",
+    "modelo": "MR3420",
     "categoria": "tecnologia",
     "emoji": "📶",
-    "imagen": "https://media.falabella.com/falabellaCL/154327152_01/w=480,h=480,fit=pad",
-    "precioNormal": 210990,
-    "actualizado": "2026-12-15",
+    "imagen": "https://media.falabella.com/falabellaCL/153581661_01/w=480,h=480,fit=pad",
+    "precioNormal": 58490,
+    "actualizado": "2026-12-16",
     "specs": {
-      "Modelo": "AXE5400"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 172490,
-        "url": "https://www.falabella.com/falabella-cl/product/154327151/router-wifi-6e-tri-band-axe75-axe5400-tp-link"
-      },
-      {
-        "tienda": "paris",
-        "precio": 191890,
-        "url": "https://www.paris.cl/router-wifi-6e-tri-band-axe75-axe5400-tp-link-MK36N69UR7.html"
-      }
-    ]
-  },
-  {
-    "id": "tp-link-axe75",
-    "auto": true,
-    "nombre": "Router WiFi 6E Tri-Band TP-Link Archer AXE75 AXE5400 5400 Mbps",
-    "marca": "Tp Link",
-    "modelo": "AXE75",
-    "categoria": "tecnologia",
-    "emoji": "📶",
-    "imagen": "https://media.falabella.com/falabellaCL/160516226_01/w=480,h=480,fit=pad",
-    "precioNormal": 200190,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "AXE75"
+      "Modelo": "MR3420"
     },
     "ofertas": [
       {
         "tienda": "paris",
-        "precio": 165090,
-        "url": "https://www.paris.cl/router-wifi-6e-tri-band-tp-link-archer-axe75-axe5400-5400-mbps-MK7DJ2K7UY.html"
+        "precio": 49490,
+        "url": "https://www.paris.cl/router-wifi-inalambrico-3g-4g-n-300mbps-tl-mr3420-tp-link-MKQ5TVDIGM.html"
       },
       {
         "tienda": "falabella",
-        "precio": 184190,
-        "url": "https://www.falabella.com/falabella-cl/product/160516225/router-wifi-6e-tri-band-axe75-axe5400-tp-link"
+        "precio": 50490,
+        "url": "https://www.falabella.com/falabella-cl/product/153581660/router-wifi-inalambrico-3g-4g-n-300mbps-tl-mr3420-tp-link"
       }
     ]
   },
   {
     "id": "tp-link-wr840n",
     "auto": true,
-    "nombre": "Repetidor y Router WiFi TP-Link TL-WR840N 300 Mbps para Señal en Casa",
+    "nombre": "Router Repetidor WiFi TP-Link TL-WR840N 300Mbps 2.4GHz Puertos Fast Ethernet",
     "marca": "Tp Link",
     "modelo": "WR840N",
     "categoria": "tecnologia",
     "emoji": "📶",
     "imagen": "https://media.falabella.com/falabellaCL/161254044_01/w=480,h=480,fit=pad",
     "precioNormal": 31950,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "WR840N"
     },
@@ -4702,7 +4575,7 @@
       {
         "tienda": "paris",
         "precio": 27290,
-        "url": "https://www.paris.cl/repetidor-y-router-wifi-tp-link-tl-wr840n-300-mbps-para-senal-en-casa-MKQ0DUXWYY.html"
+        "url": "https://www.paris.cl/router-repetidor-wifi-tp-link-tl-wr840n-300mbps-24ghz-puertos-fast-ethernet-MKV4XS5AMF.html"
       },
       {
         "tienda": "falabella",
@@ -4721,7 +4594,7 @@
     "emoji": "📶",
     "imagen": "https://media.falabella.com/falabellaCL/149728268_01/w=480,h=480,fit=pad",
     "precioNormal": 89990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MR150"
     },
@@ -4748,7 +4621,7 @@
     "emoji": "📶",
     "imagen": "https://media.falabella.com/falabellaCL/159126346_01/w=480,h=480,fit=pad",
     "precioNormal": 110900,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "AX3000V"
     },
@@ -4775,7 +4648,7 @@
     "emoji": "🖥️",
     "imagen": "https://media.falabella.com/falabellaCL/156968771_01/w=480,h=480,fit=pad",
     "precioNormal": 299990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MGMG2742"
     },
@@ -4793,6 +4666,33 @@
     ]
   },
   {
+    "id": "master-g-mgmg2750q",
+    "auto": true,
+    "nombre": "Monitor Gamer 27\" QHD IPS Pivote 90 200Hz 1Ms MGMG2750Q Master G",
+    "marca": "Master G",
+    "modelo": "MGMG2750Q",
+    "categoria": "computacion",
+    "emoji": "🖥️",
+    "imagen": "https://media.falabella.com/falabellaCL/156463789_01/w=480,h=480,fit=pad",
+    "precioNormal": 499990,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "MGMG2750Q"
+    },
+    "ofertas": [
+      {
+        "tienda": "falabella",
+        "precio": 184990,
+        "url": "https://www.falabella.com/falabella-cl/product/156463788/monitor-gamer-27-qhd-ips-pivote-90-180hz-1ms-mgmg2750q"
+      },
+      {
+        "tienda": "paris",
+        "precio": 189990,
+        "url": "https://www.paris.cl/monitor-gamer-27-qhd-ips-pivote-90-200hz-1ms-mgmg2750q-MKKCGBZLQN.html"
+      }
+    ]
+  },
+  {
     "id": "master-g-mgmg2442",
     "auto": true,
     "nombre": "Monitor Gamer 24\" FHD IPS HDR 180Hz 1Ms MGMG2442 Master-G",
@@ -4802,7 +4702,7 @@
     "emoji": "🖥️",
     "imagen": "https://media.falabella.com/falabellaCL/156971209_01/w=480,h=480,fit=pad",
     "precioNormal": 219990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MGMG2442"
     },
@@ -4829,7 +4729,7 @@
     "emoji": "🖥️",
     "imagen": "https://media.falabella.com/falabellaCL/135506681_01/w=480,h=480,fit=pad",
     "precioNormal": 259990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "SRGB120"
     },
@@ -4856,7 +4756,7 @@
     "emoji": "🖥️",
     "imagen": "https://media.falabella.com/falabellaCL/154443932_01/w=480,h=480,fit=pad",
     "precioNormal": 209990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "C24X1F"
     },
@@ -4883,7 +4783,7 @@
     "emoji": "🖥️",
     "imagen": "https://media.falabella.com/falabellaCL/151966947_01/w=480,h=480,fit=pad",
     "precioNormal": 299990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "C27C1F"
     },
@@ -4910,7 +4810,7 @@
     "emoji": "🖥️",
     "imagen": "https://media.falabella.com/falabellaCL/135833404_01/w=480,h=480,fit=pad",
     "precioNormal": 399990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MGMG3240CQ"
     },
@@ -4937,7 +4837,7 @@
     "emoji": "🖥️",
     "imagen": "https://media.falabella.com/falabellaCL/126038600_01/w=480,h=480,fit=pad",
     "precioNormal": 149990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "C24X3F"
     },
@@ -4955,33 +4855,6 @@
     ]
   },
   {
-    "id": "caixun-c32c3q",
-    "auto": true,
-    "nombre": "Monitor Gamer Curvo Caixun 32\" QHD VA 1500R 165Hz HDMI DP USB 1ms C32C3Q",
-    "marca": "Caixun",
-    "modelo": "C32C3Q",
-    "categoria": "computacion",
-    "emoji": "🖥️",
-    "imagen": "https://media.falabella.com/falabellaCL/126296978_01/w=480,h=480,fit=pad",
-    "precioNormal": 359990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "C32C3Q"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 199990,
-        "url": "https://www.falabella.com/falabella-cl/product/126296977/Monitor-Gamer-Curvo-Caixun-32-QHD-VA-1500R-165Hz-HDMI-DP-USB-1ms-C32C3Q"
-      },
-      {
-        "tienda": "paris",
-        "precio": 199990,
-        "url": "https://www.paris.cl/monitor-gamer-curvo-caixun-32-qhd-va-1500r-165hz-hdmi-dp-usb-1ms-c32c3q-MKHHZYUM6O.html"
-      }
-    ]
-  },
-  {
     "id": "redragon-k630w",
     "auto": true,
     "nombre": "Teclado Mecánico Gamer Redragon Dragonborn K630W RGB Switch Brown - Compacto 60% - Blanco - Español",
@@ -4991,7 +4864,7 @@
     "emoji": "⌨️",
     "imagen": "https://media.falabella.com/falabellaCL/135479398_01/w=480,h=480,fit=pad",
     "precioNormal": 54990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "K630W"
     },
@@ -5018,7 +4891,7 @@
     "emoji": "⌨️",
     "imagen": "https://media.falabella.com/falabellaCL/151363394_01/w=480,h=480,fit=pad",
     "precioNormal": 89990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MT706"
     },
@@ -5045,7 +4918,7 @@
     "emoji": "⌨️",
     "imagen": "https://media.falabella.com/falabellaCL/158391631_01/w=480,h=480,fit=pad",
     "precioNormal": 99990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "MT707"
     },
@@ -5072,7 +4945,7 @@
     "emoji": "⌨️",
     "imagen": "https://media.falabella.com/falabellaCL/156082350_01/w=480,h=480,fit=pad",
     "precioNormal": 85990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "K724RGB"
     },
@@ -5099,7 +4972,7 @@
     "emoji": "⌨️",
     "imagen": "https://cl-cenco-pim-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/prd-cl/product-medias/9bcbe0f0-c16b-4041-b56f-a199a0028391/MKO3YN6T1K/MKO3YN6T1K-1/1795464622012-MKO3YN6T1K-1-1.jpg",
     "precioNormal": 19990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "OKW239"
     },
@@ -5126,7 +4999,7 @@
     "emoji": "🖱️",
     "imagen": "https://media.falabella.com/falabellaCL/146684364_01/w=480,h=480,fit=pad",
     "precioNormal": 19990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CW905"
     },
@@ -5153,7 +5026,7 @@
     "emoji": "🖱️",
     "imagen": "https://media.falabella.com/falabellaCL/146682389_01/w=480,h=480,fit=pad",
     "precioNormal": 24990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CW917"
     },
@@ -5180,7 +5053,7 @@
     "emoji": "🎮",
     "imagen": "https://media.falabella.com/falabellaCL/156928933_01/w=480,h=480,fit=pad",
     "precioNormal": 1299990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "90YV0NQ0"
     },
@@ -5198,33 +5071,6 @@
     ]
   },
   {
-    "id": "asus-o12g12",
-    "auto": true,
-    "nombre": "Tarjeta De Video - Asus Dual-rtx5070-o12g - 12 Gb Gdrr7",
-    "marca": "Asus",
-    "modelo": "O12G12",
-    "categoria": "computacion",
-    "emoji": "🎮",
-    "imagen": "https://media.falabella.com/falabellaCL/145109457_01/w=480,h=480,fit=pad",
-    "precioNormal": 1269990,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "O12G12"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 1269990,
-        "url": "https://www.falabella.com/falabella-cl/product/145109456/Tarjeta-de-Video-ASUS-DUAL-RTX5070-O12G-12-GB-GDRR7-(192-bits)"
-      },
-      {
-        "tienda": "paris",
-        "precio": 1269990,
-        "url": "https://www.paris.cl/tarjeta-de-video-asus-dual-rtx5070-o12g-12-gb-gdrr7-MKWKE2K78O.html"
-      }
-    ]
-  },
-  {
     "id": "kingston-kcp432ns68",
     "auto": true,
     "nombre": "Memoria RAM KCP432NS6/8 8 GB DDR4 3200 MHz Kingston",
@@ -5234,7 +5080,7 @@
     "emoji": "🧩",
     "imagen": "https://media.falabella.com/falabellaCL/140966982_01/w=480,h=480,fit=pad",
     "precioNormal": 254929,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "KCP432NS68"
     },
@@ -5261,7 +5107,7 @@
     "emoji": "🧩",
     "imagen": "https://media.falabella.com/falabellaCL/111448735_01/w=480,h=480,fit=pad",
     "precioNormal": 334990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "PL426"
     },
@@ -5288,7 +5134,7 @@
     "emoji": "🧩",
     "imagen": "https://cl-cenco-pim-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/prd-cl/product-medias/e31d6d1c-4735-4187-9b3c-8231aca33e5a/MKI1690I41/MKI1690I41-1/1778080457983-MKI1690I41-1-0.jpg",
     "precioNormal": 144900,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "AX4U320016G16A"
     },
@@ -5315,7 +5161,7 @@
     "emoji": "🧩",
     "imagen": "https://www.wei.cl/img/product/611FF4B259g.jpg",
     "precioNormal": 132407,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "KF432C16BB8"
     },
@@ -5342,7 +5188,7 @@
     "emoji": "🧩",
     "imagen": "https://www.wei.cl/img/product/8FA6A98D89g.jpeg",
     "precioNormal": 269990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "AD5U560016G"
     },
@@ -5354,7 +5200,7 @@
       },
       {
         "tienda": "wei",
-        "precio": 339415,
+        "precio": 317440,
         "url": "https://www.wei.cl/producto/memoria-ram-16gb-ddr5-5600mhz-dimm-cl46-nonecc-1-1v-adata-ad5u560016g-s-8fa6a98d89"
       }
     ]
@@ -5369,7 +5215,7 @@
     "emoji": "🧩",
     "imagen": "https://cl-cenco-pim-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/prd-cl/product-medias/e31d6d1c-4735-4187-9b3c-8231aca33e5a/MKIA7DCAED/MKIA7DCAED-1/1778080701802-MKIA7DCAED-1-0.jpg",
     "precioNormal": 87900,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "SBKD35G"
     },
@@ -5381,7 +5227,7 @@
       },
       {
         "tienda": "wei",
-        "precio": 101712,
+        "precio": 93887,
         "url": "https://www.wei.cl/producto/memory-8gb-ddr4-3200-udimm-black-d35g-ax4u32008g16a-sbkd35g-303fdccde3"
       }
     ]
@@ -5396,7 +5242,7 @@
     "emoji": "🧩",
     "imagen": "https://www.wei.cl/img/product/484A1B5D12g.jpeg",
     "precioNormal": 93217,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "SBKD35"
     },
@@ -5423,7 +5269,7 @@
     "emoji": "⚙️",
     "imagen": "https://media.falabella.com/falabellaCL/155087806_01/w=480,h=480,fit=pad",
     "precioNormal": 540990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "245KF"
     },
@@ -5450,7 +5296,7 @@
     "emoji": "⚙️",
     "imagen": "https://media.falabella.com/falabellaCL/158321203_01/w=480,h=480,fit=pad",
     "precioNormal": 328900,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "BX8071514400"
     },
@@ -5482,7 +5328,7 @@
     "emoji": "⚙️",
     "imagen": "https://media.falabella.com/falabellaCL/145357236_01/w=480,h=480,fit=pad",
     "precioNormal": 341990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "12600KF"
     },
@@ -5509,7 +5355,7 @@
     "emoji": "⚙️",
     "imagen": "https://media.falabella.com/falabellaCL/158370972_01/w=480,h=480,fit=pad",
     "precioNormal": 507726,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "12700KF"
     },
@@ -5536,7 +5382,7 @@
     "emoji": "⚙️",
     "imagen": "https://media.falabella.com/falabellaCL/158370992_01/w=480,h=480,fit=pad",
     "precioNormal": 166177,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "BX8071514100F"
     },
@@ -5563,7 +5409,7 @@
     "emoji": "⚙️",
     "imagen": "https://media.falabella.com/falabellaCL/160569386_01/w=480,h=480,fit=pad",
     "precioNormal": 198990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "BX8071512100"
     },
@@ -5595,7 +5441,7 @@
     "emoji": "⚙️",
     "imagen": "https://www.wei.cl/img/product/3A71X888SOg.jpeg",
     "precioNormal": 163990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "BX8071514100"
     },
@@ -5622,7 +5468,7 @@
     "emoji": "⚙️",
     "imagen": "https://www.wei.cl/img/product/6238B2B793g.jpeg",
     "precioNormal": 379831,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "BX8071512700"
     },
@@ -5640,6 +5486,33 @@
     ]
   },
   {
+    "id": "kingston-xs1000",
+    "auto": true,
+    "nombre": "Disco Duro Externo Kingston Xs1000 1tb Ssd Rápido Negro",
+    "marca": "Kingston",
+    "modelo": "XS1000",
+    "categoria": "computacion",
+    "emoji": "💾",
+    "imagen": "https://media.falabella.com/falabellaCL/140971306_01/w=480,h=480,fit=pad",
+    "precioNormal": 267273,
+    "actualizado": "2026-12-16",
+    "specs": {
+      "Modelo": "XS1000"
+    },
+    "ofertas": [
+      {
+        "tienda": "paris",
+        "precio": 235703,
+        "url": "https://www.paris.cl/disco-duro-externo-kingston-xs1000-1tb-ssd-rapido-negro-MKUSE637IB.html"
+      },
+      {
+        "tienda": "falabella",
+        "precio": 238637,
+        "url": "https://www.falabella.com/falabella-cl/product/140971305/Disco-de-Estado-Solido-Externo-Kingston-XS1000-Red-1-TB"
+      }
+    ]
+  },
+  {
     "id": "crucial-ct1000bx500ssd1",
     "auto": true,
     "nombre": "Disco Crucial De Estado Solido Ssd Bx500 1Tb P/N Ct1000Bx500Ssd1",
@@ -5649,7 +5522,7 @@
     "emoji": "💾",
     "imagen": "https://media.falabella.com/falabellaCL/143711001_01/w=480,h=480,fit=pad",
     "precioNormal": 199990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "CT1000BX500SSD1"
     },
@@ -5676,7 +5549,7 @@
     "emoji": "💾",
     "imagen": "https://www.wei.cl/img/product/HDKING0270g.jpg",
     "precioNormal": 68690,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "SA400S37"
     },
@@ -5702,48 +5575,21 @@
     "categoria": "computacion",
     "emoji": "💾",
     "imagen": "https://www.wei.cl/img/product/97BF3BF803g.jpeg",
-    "precioNormal": 47170,
-    "actualizado": "2026-12-15",
+    "precioNormal": 44045,
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "ASU650SS"
     },
     "ofertas": [
       {
         "tienda": "wei",
-        "precio": 47170,
+        "precio": 44045,
         "url": "https://www.wei.cl/producto/adata-ssd-su650-240gb-retail-asu650ss-240gt-r-97bf3bf803"
       },
       {
         "tienda": "bip",
         "precio": 52990,
         "url": "https://bip.cl/ssd-240gb-25-a-data-ultimate-su650-sata-3d-nand-asu650ss-240gt-r_37679"
-      }
-    ]
-  },
-  {
-    "id": "kingston-xs1000",
-    "auto": true,
-    "nombre": "Disco Duro Externo Kingston Xs1000 1tb Ssd Rápido Negro",
-    "marca": "Kingston",
-    "modelo": "XS1000",
-    "categoria": "computacion",
-    "emoji": "💾",
-    "imagen": "https://media.falabella.com/falabellaCL/161023491_01/w=480,h=480,fit=pad",
-    "precioNormal": 217690,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "XS1000"
-    },
-    "ofertas": [
-      {
-        "tienda": "falabella",
-        "precio": 217690,
-        "url": "https://www.falabella.com/falabella-cl/product/161023481/ssd-externo-kingston-xs1000-1-tb-usb-3-2-gen-2"
-      },
-      {
-        "tienda": "paris",
-        "precio": 235703,
-        "url": "https://www.paris.cl/disco-duro-externo-kingston-xs1000-1tb-ssd-rapido-negro-MKUSE637IB.html"
       }
     ]
   },
@@ -5757,7 +5603,7 @@
     "emoji": "🧩",
     "imagen": "https://www.wei.cl/img/product/C70E1DA6BBg.jpeg",
     "precioNormal": 86116,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "M0EAY0"
     },
@@ -5784,7 +5630,7 @@
     "emoji": "🧩",
     "imagen": "https://www.wei.cl/img/product/A4EA5189AAg.jpeg",
     "precioNormal": 133503,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "M1EAY0"
     },
@@ -5802,33 +5648,6 @@
     ]
   },
   {
-    "id": "gigabyte-p650g",
-    "auto": true,
-    "nombre": "Fuente de Poder GP-P650G 650W 80 PLUS Gold Gigabyte",
-    "marca": "Gigabyte",
-    "modelo": "P650G",
-    "categoria": "computacion",
-    "emoji": "🔌",
-    "imagen": "https://media.falabella.com/falabellaCL/152621747_01/w=480,h=480,fit=pad",
-    "precioNormal": 97090,
-    "actualizado": "2026-12-15",
-    "specs": {
-      "Modelo": "P650G"
-    },
-    "ofertas": [
-      {
-        "tienda": "bip",
-        "precio": 61990,
-        "url": "https://bip.cl/fuente-de-poder-gigabyte-p650g-pcie-51-650w-cables-fijos-certificada-80-plus-gold-atx-31-gp-p650g-pg5_37935"
-      },
-      {
-        "tienda": "falabella",
-        "precio": 73990,
-        "url": "https://www.falabella.com/falabella-cl/product/152621746/fuente-de-poder-gigabyte-gp-p650g-650w-80-plus-gold"
-      }
-    ]
-  },
-  {
     "id": "msi-m051a",
     "auto": true,
     "nombre": "Gabinete MSI PRO Forge M051A Negro Micro-ATX",
@@ -5838,7 +5657,7 @@
     "emoji": "🖥️",
     "imagen": "https://media.falabella.com/falabellaCL/157893380_01/w=480,h=480,fit=pad",
     "precioNormal": 108990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "M051A"
     },
@@ -5865,7 +5684,7 @@
     "emoji": "🎧",
     "imagen": "https://media.falabella.com/falabellaCL/146631730_01/w=480,h=480,fit=pad",
     "precioNormal": 49990,
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "specs": {
       "Modelo": "GT808"
     },
